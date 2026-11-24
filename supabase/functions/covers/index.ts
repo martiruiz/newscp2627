@@ -137,7 +137,14 @@ function imageSize(b: Uint8Array): { width: number; height: number } | null {
 
 // download → Storage "covers/{id/1000}/{id}.{ext}" → public URL (and its size)
 async function store(id: number, imageUrl: string) {
-  const r = await net(imageUrl, { headers: { "User-Agent": UA } }).catch(() => null);
+  // the platforms' image servers sometimes refuse or drop a request from a server: up to 3 tries, 1 s and 3 s apart
+  // (a 404/410 is a removed image: no retry)
+  let r: Response | null = null;
+  for (const wait of [0, 1000, 3000]) {
+    if (wait) await sleep(wait);
+    r = await net(imageUrl, { headers: { "User-Agent": UA } }).catch(() => null);
+    if (r?.ok || r?.status === 404 || r?.status === 410) break;
+  }
   if (!r?.ok) return null;
   const type = (r.headers.get("content-type") || "image/jpeg").split(";")[0];
   const ext = ({ "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp", "image/avif": "avif" } as Record<string, string>)[type];
