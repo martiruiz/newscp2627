@@ -30,6 +30,12 @@
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/659/659873.jpg?v=mwvxesnk"
   },
   {
+    "account": "houseofhighlights",
+    "account_platform": "instagram",
+    "views": 8699587,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/667/667135.jpg?v=mwz1ei5p"
+  },
+  {
     "account": "433",
     "account_platform": "instagram",
     "views": 8240909,
@@ -46,12 +52,6 @@
     "account_platform": "instagram",
     "views": 7860469,
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/659/659881.jpg?v=mwvxes2s"
-  },
-  {
-    "account": "houseofhighlights",
-    "account_platform": "instagram",
-    "views": 7831885,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/667/667135.jpg?v=mwz1ei5p"
   },
   {
     "account": "santosfc",
@@ -92,7 +92,7 @@
   {
     "account": "espn",
     "account_platform": "tiktok",
-    "views": 5800000,
+    "views": 6300000,
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/664/664203.jpg?v=mwz1p3sr"
   },
   {
@@ -174,9 +174,9 @@
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/660/660600.jpg?v=mwvxkzfg"
   },
   {
-    "account": "premierleague",
-    "account_platform": "instagram",
-    "views": 3584138,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/653/653459.jpg?v=mwuiql41"
+    "account": "nfl",
+    "account_platform": "tiktok",
+    "views": 3600000,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/664/664225.jpg?v=mwz1p1d7"
   }
 ]
