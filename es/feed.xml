@@ -6,7 +6,17 @@
     <atom:link href="https://sportscontentplaybook.com/es/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Ideas, tendencias y análisis de contenido deportivo en redes sociales.</description>
     <language>es</language>
-    <lastBuildDate>Fri, 27 Nov 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Ideas de Reels deportivos: cura el clip, no el anuncio</title>
+      <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-curate-clips-not-announcements.html</link>
+      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/sports-reels-ideas-curate-clips-not-announcements.html</guid>
+      <pubDate>Sat, 28 Nov 2026 08:00:00 GMT</pubDate>
+      <dc:creator>Martí Ruiz</dc:creator>
+      <description>Un vídeo de lanzamiento alcanzó 7.659 visualizaciones. Un clip de partido seleccionado en la misma cuenta alcanzó 1,9 millones. Así puedes convertir esa diferencia en una rutina semanal de curación.</description>
+      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-curate-clips-not-announcements.jpg" length="58509" type="image/jpeg"/>
+      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-curate-clips-not-announcements.jpg" medium="image" type="image/jpeg"/>
+    </item>
     <item>
       <title>Tendencias de redes sociales deportivas: YouTube ya te deja elegir la miniatura de tus Shorts</title>
       <link>https://sportscontentplaybook.com/es/blog/sports-social-media-trends-youtube-shorts-thumbnail.html</link>
@@ -296,16 +306,6 @@
       <description>Una sorpresa copera de cuarta categoría, una aficionada que cuenta su primera visita al estadio y una camiseta basada en una leyenda de la ciudad: tres perfiles, un patrón que cualquier club puede copiar.</description>
       <enclosure url="https://sportscontentplaybook.com/assets/blog/football-social-media-content-ideas-stories-only-your-club-owns.jpg" length="229124" type="image/jpeg"/>
       <media:content url="https://sportscontentplaybook.com/assets/blog/football-social-media-content-ideas-stories-only-your-club-owns.jpg" medium="image" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Estrategia de redes sociales deportivas: prepara el contenido del gran día antes del gran día</title>
-      <link>https://sportscontentplaybook.com/es/blog/sports-social-media-strategy-big-day-content.html</link>
-      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/sports-social-media-strategy-big-day-content.html</guid>
-      <pubDate>Thu, 29 Oct 2026 08:00:00 GMT</pubDate>
-      <dc:creator>Martí Ruiz</dc:creator>
-      <description>Los perfiles deportivos que destacaron esta semana no improvisaron. Tenían listos el gráfico de resultado, la edición especial, los clips y la integración del patrocinador antes de que llegara el momento. Aquí tienes el patrón y ocho ideas para copiar.</description>
-      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-social-media-strategy-big-day-content.jpg" length="213952" type="image/jpeg"/>
-      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-social-media-strategy-big-day-content.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
