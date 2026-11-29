@@ -108,12 +108,6 @@
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/648/648020.jpg?v=mwt9p8rt"
   },
   {
-    "account": "bleacherreport",
-    "account_platform": "instagram",
-    "views": 5455621,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/647/647776.jpg?v=mwt9pso9"
-  },
-  {
     "account": "433",
     "account_platform": "instagram",
     "views": 5424438,
@@ -178,5 +172,11 @@
     "account_platform": "tiktok",
     "views": 3600000,
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/664/664225.jpg?v=mwz1p1d7"
+  },
+  {
+    "account": "premierleague",
+    "account_platform": "instagram",
+    "views": 3584138,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/653/653459.jpg?v=mwuiql41"
   }
 ]
