@@ -12,12 +12,6 @@
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/659/659832.jpg?v=mwvxeo6z"
   },
   {
-    "account": "houseofhighlights",
-    "account_platform": "instagram",
-    "views": 12046342,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/647/647926.jpg?v=mwt9p4yb"
-  },
-  {
     "account": "fabriziorom",
     "account_platform": "instagram",
     "views": 9376141,
@@ -178,5 +172,11 @@
     "account_platform": "tiktok",
     "views": 3600000,
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/664/664225.jpg?v=mwz1p1d7"
+  },
+  {
+    "account": "premierleague",
+    "account_platform": "instagram",
+    "views": 3584138,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/653/653459.jpg?v=mwuiql41"
   }
 ]
