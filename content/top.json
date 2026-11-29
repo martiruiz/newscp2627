@@ -168,15 +168,15 @@
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/660/660600.jpg?v=mwvxkzfg"
   },
   {
+    "account": "433",
+    "account_platform": "instagram",
+    "views": 3632597,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/667/667122.jpg?v=mwz1eitl"
+  },
+  {
     "account": "nfl",
     "account_platform": "tiktok",
     "views": 3600000,
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/664/664225.jpg?v=mwz1p1d7"
-  },
-  {
-    "account": "premierleague",
-    "account_platform": "instagram",
-    "views": 3584138,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/653/653459.jpg?v=mwuiql41"
   }
 ]

@@ -6,7 +6,17 @@
     <atom:link href="https://sportscontentplaybook.com/es/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Ideas, tendencias y análisis de contenido deportivo en redes sociales.</description>
     <language>es</language>
-    <lastBuildDate>Sat, 28 Nov 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Ideas de redes sociales para equipos deportivos: escribe el copy de la rivalidad antes del derbi</title>
+      <link>https://sportscontentplaybook.com/es/blog/social-media-ideas-for-sports-teams-rivalry-copy.html</link>
+      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/social-media-ideas-for-sports-teams-rivalry-copy.html</guid>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 GMT</pubDate>
+      <dc:creator>Martí Ruiz</dc:creator>
+      <description>Una frase de tres palabras consiguió 69.100 likes tras una victoria en una rivalidad universitaria de EE. UU. Así puede cualquier club preparar un copy ingenioso para la rivalidad antes del partido, sin pasarse de la raya.</description>
+      <enclosure url="https://sportscontentplaybook.com/assets/blog/social-media-ideas-for-sports-teams-rivalry-copy.jpg" length="235575" type="image/jpeg"/>
+      <media:content url="https://sportscontentplaybook.com/assets/blog/social-media-ideas-for-sports-teams-rivalry-copy.jpg" medium="image" type="image/jpeg"/>
+    </item>
     <item>
       <title>Ideas de Reels deportivos: cura el clip, no el anuncio</title>
       <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-curate-clips-not-announcements.html</link>
@@ -296,16 +306,6 @@
       <description>Instagram está probando vídeos de hasta 90 minutos y una forma de cortarlos en Reels. Así pueden los equipos deportivos preparar diez Reels a partir de cada vídeo largo.</description>
       <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-one-long-video-ten-reels.jpg" length="258052" type="image/jpeg"/>
       <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-one-long-video-ten-reels.jpg" medium="image" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Ideas de contenido para redes sociales de fútbol: cuenta las historias que solo tu club posee</title>
-      <link>https://sportscontentplaybook.com/es/blog/football-social-media-content-ideas-stories-only-your-club-owns.html</link>
-      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/football-social-media-content-ideas-stories-only-your-club-owns.html</guid>
-      <pubDate>Fri, 30 Oct 2026 08:00:00 GMT</pubDate>
-      <dc:creator>Martí Ruiz</dc:creator>
-      <description>Una sorpresa copera de cuarta categoría, una aficionada que cuenta su primera visita al estadio y una camiseta basada en una leyenda de la ciudad: tres perfiles, un patrón que cualquier club puede copiar.</description>
-      <enclosure url="https://sportscontentplaybook.com/assets/blog/football-social-media-content-ideas-stories-only-your-club-owns.jpg" length="229124" type="image/jpeg"/>
-      <media:content url="https://sportscontentplaybook.com/assets/blog/football-social-media-content-ideas-stories-only-your-club-owns.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
