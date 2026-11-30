@@ -1,9 +1,10 @@
 // Cookie notice (GDPR / ePrivacy). Necessary storage (session, preferences, payments) is always on; anonymous usage
-// measurement (js/lead-flow.js SCP_TRACK: a random id in local storage + funnel events, and Metricool's visit counter) only
-// with consent. The choice is kept in local storage ("scp-consent") and can be changed from the footer link
-// "Cookie settings" or anything with [data-cookie-settings]. Accept and Reject weigh the same.
+// measurement only with consent: js/lead-flow.js SCP_TRACK (a random id in local storage + funnel events), Metricool's
+// visit counter, and Google Analytics 4 page views (G-KM10MY25E4). The choice is kept in local storage ("scp-consent")
+// and can be changed from the footer link "Cookie settings" or anything with [data-cookie-settings]. Accept and Reject weigh the same.
 (() => {
   const KEY = "scp-consent";
+  const GA_ID = "G-KM10MY25E4";
   const read = () => { try { return JSON.parse(localStorage.getItem(KEY) || "null"); } catch { return null; } };
   const tx = (t) => (window.tx ? window.tx(t) : t);
   let choice = read();
@@ -18,13 +19,45 @@
     s.onload = () => window.beTracker?.t({ hash: "c2050676d2a43cc6cf8cc574d17f5769" });
     document.head.append(s);
   };
-  if (choice?.analytics) metricool();
+
+  // GA4. Same gate as Metricool: the tag is not loaded, and no page_view is sent, until analytics consent.
+  // gtag('config') sends one page_view for this document. The public site is one HTML file per page (full loads);
+  // there is no client-side route change to track separately. Returning visitors who already accepted are measured
+  // on load. Reject stops further hits and drops the _ga cookies.
+  const ga4 = () => {
+    window[`ga-disable-${GA_ID}`] = false;
+    if (document.querySelector("script[data-ga4]")) return;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function gtag() { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", GA_ID);
+    const s = document.createElement("script");
+    s.async = true;
+    s.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
+    s.dataset.ga4 = "";
+    document.head.append(s);
+  };
+  const gaOff = () => {
+    window[`ga-disable-${GA_ID}`] = true;
+    try {
+      const gone = "expires=Thu, 01 Jan 1970 00:00:00 GMT";
+      const host = location.hostname;
+      for (const part of document.cookie.split(";")) {
+        const name = part.split("=")[0].trim();
+        if (name !== "_ga" && !name.startsWith("_ga_")) continue;
+        document.cookie = `${name}=; ${gone}; path=/`;
+        document.cookie = `${name}=; ${gone}; path=/; domain=${host}`;
+        document.cookie = `${name}=; ${gone}; path=/; domain=.${host}`;
+      }
+    } catch {}
+  };
+  if (choice?.analytics) { metricool(); ga4(); }
 
   function save(analytics) {
     choice = { analytics, at: new Date().toISOString(), v: 1 };
     try { localStorage.setItem(KEY, JSON.stringify(choice)); } catch {}
-    if (!analytics) { try { localStorage.removeItem("scp-lead-cid"); } catch {} }   // the measurement id goes when they say no
-    else metricool();
+    if (!analytics) { try { localStorage.removeItem("scp-lead-cid"); } catch {} gaOff(); }   // the measurement id goes when they say no
+    else { metricool(); ga4(); }
     document.querySelector(".ck")?.remove();
   }
 
