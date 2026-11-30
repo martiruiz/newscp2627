@@ -92,7 +92,7 @@
   document.addEventListener("click", (e) => { if (e.target.closest("[data-cookie-settings]")) { e.preventDefault(); show(true); } });
   const start = () => {
     // "Cookie settings" next to the Cookie Policy link in the footer
-    document.querySelectorAll('.sf-bottom a[href="privacy.html#cookies"]').forEach((a) => {
+    document.querySelectorAll('.sf-bottom a[href="privacy.html#cookies"], .sf-bottom a[href="es/privacy.html#cookies"]').forEach((a) => {
       if (!a.nextElementSibling?.matches("[data-cookie-settings]")) a.insertAdjacentHTML("afterend", `<a href="#" data-cookie-settings>${tx("Cookie settings")}</a>`);
     });
     if (!choice) show();

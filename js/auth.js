@@ -28,7 +28,7 @@ window.SCP_AUTH = (() => {
   const ready = Boolean(config.supabaseUrl && config.supabaseAnonKey && window.supabase);
   const client = ready ? window.supabase.createClient(config.supabaseUrl, config.supabaseAnonKey) : null;
 
-  const pageUrl = (path) => new URL(path, location.href).href;
+  const pageUrl = (path) => new URL(path, document.baseURI).href;   // document.baseURI: the /es/ pages have <base href="../">
 
   // Website language (js/i18n.js): kept in the profile so it follows the member to other devices and sets the
   // language of the e-mails we send. Merges into the saved preferences without touching the rest.

@@ -14,6 +14,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildHelp } from "./help.mjs";
+import { buildStaticEs } from "./static-es.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CHECK_ONLY = process.argv.includes("--check");
@@ -652,6 +653,9 @@ for (const [file, name] of Object.entries(MAIN_PAGES)) {
   write(file, html);
 }
 
+// ---------- The public pages in Spanish at /es/ (blog-tools/static-es.mjs): the home, pricing, contact, legal… ----------
+const staticEs = buildStaticEs({ ROOT, SITE, read, write });
+
 // ---------- /es/blog.html and /es/news.html: the listings with the Spanish articles / news (copies of the English pages) ----------
 fs.mkdirSync(path.join(ROOT, "es"), { recursive: true });
 for (const file of ["blog.html", "news.html"]) {
@@ -689,6 +693,7 @@ ${pages.map((p) => `  <url><loc>${SITE}/${p}</loc><lastmod>${today}</lastmod></u
 ${posts.map((p) => `  <url><loc>${SITE}/blog/${p.slug}.html</loc><lastmod>${p.updated || p.date}</lastmod><image:image><image:loc>${SITE}/assets/blog/${p.image.file}</image:loc><image:title>${esc(p.image.title || p.title)}</image:title><image:caption>${esc(p.image.alt)}</image:caption></image:image></url>`).join("\n")}
 ${(news || []).map((n) => `  <url><loc>${SITE}/news/${n.slug}.html</loc><lastmod>${(n.edited_at || n.published_at || n.created_at).slice(0, 10)}</lastmod></url>`).join("\n")}
 ${help.urls.map((u) => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod></url>`).join("\n")}
+${staticEs.map((u) => `  <url><loc>${u}</loc><lastmod>${today}</lastmod></url>`).join("\n")}
   <url><loc>${SITE}/es/blog.html</loc><lastmod>${today}</lastmod></url>
   <url><loc>${SITE}/es/news.html</loc><lastmod>${today}</lastmod></url>
 ${posts.filter((p) => p.es).map((p) => `  <url><loc>${SITE}/es/blog/${p.slug}.html</loc><lastmod>${p.updated || p.date}</lastmod></url>`).join("\n")}

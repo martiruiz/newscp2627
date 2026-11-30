@@ -22,15 +22,23 @@
   if (!LANGS.includes(lang)) lang = "es";   // Spanish by default; English when chosen (saved in this browser / ?lang=en)
   // Blog / Social News exist in both languages (<html data-page-lang>, /es/… = Spanish, blog-tools/build.mjs): people go to
   // the address of their language; search engines stay on the page they asked for (its other language is in hreflang)
-  const pageLang = root.dataset.pageLang;
-  const pageIn = (l) => { const m = location.pathname.match(/^(.*?\/)(?:es\/)?((?:blog|news)(?:\.html|\/[^/]+\.html)|help\/(?:[^/]+\.html)?)$/); return m ? `${m[1]}${l === "es" ? "es/" : ""}${m[2]}${location.search}${location.hash}` : null; };
-  if (LANGS.includes(pageLang) && pageLang !== lang) {
-    if (/bot|crawl|spider|slurp|bing|yandex|baidu|duckduck|facebookexternalhit|lighthouse|headless/i.test(navigator.userAgent) || !pageIn(lang)) lang = pageLang;
-    else { location.replace(pageIn(lang)); lang = pageLang; }
-  }
   const RKEY = "scp-es-region", REGIONS = ["es", "mx", "ar", "ca"];
   let region = "es";
   try { const r = localStorage.getItem(RKEY); if (REGIONS.includes(r)) region = r; } catch {}
+  const pageLang = root.dataset.pageLang;
+  // the public pages too (/es/, /es/pricing.html…: the list in blog-tools/static-es.mjs)
+  const STATIC = /^\/(?:es\/)?((?:pricing|jobs|book-a-call|contact|signup|sports-content-calendar|content-criteria|free-resources|privacy|terms|sla)\.html|(?:index\.html)?)$/;
+  const staticPage = STATIC.test(location.pathname);
+  const pageIn = (l) => {
+    const s = location.pathname.match(STATIC);
+    if (s) return `/${l === "es" ? "es/" : ""}${s[1] === "index.html" ? "" : s[1]}${location.search}${location.hash}`;
+    const m = location.pathname.match(/^(.*?\/)(?:es\/)?((?:blog|news)(?:\.html|\/[^/]+\.html)|help\/(?:[^/]+\.html)?)$/); return m ? `${m[1]}${l === "es" ? "es/" : ""}${m[2]}${location.search}${location.hash}` : null; };
+  // Mexico / Argentina / Catalan read the English public pages translated as they are drawn (their phrases are keyed in English)
+  const want = lang === "es" && region !== "es" && staticPage ? "en" : lang;
+  if (LANGS.includes(pageLang) && pageLang !== want) {
+    if (/bot|crawl|spider|slurp|bing|yandex|baidu|duckduck|facebookexternalhit|lighthouse|headless/i.test(navigator.userAgent) || !pageIn(want)) lang = pageLang;
+    else { location.replace(pageIn(want)); lang = pageLang; }
+  }
   window.SCP_LANG = lang;
   window.SCP_REGION = region;
   window.SCP_LOC = lang === "es" ? { es: "es-ES", mx: "es-MX", ar: "es-AR", ca: "ca-ES" }[region] : "en-GB";
@@ -178,7 +186,8 @@
     const wait = (p) => Promise.race([Promise.resolve(p).catch(() => {}), new Promise((r) => setTimeout(r, 1500))]);   // never stuck on the network
     await wait(window.SCP_beforeLangSwitch?.());   // e.g. the profile saves its pending changes first
     if (opts.save !== false) await wait(window.SCP_saveLang?.(next, nextRegion));
-    if (pageLang && pageIn(next)) { const t = new URL(pageIn(next), location.href); t.searchParams.delete("lang"); location.assign(t.toString()); return; }
+    const to = next === "es" && nextRegion !== "es" && staticPage ? "en" : next;   // as on load (above)
+    if (pageLang && pageIn(to)) { const t = new URL(pageIn(to), location.href); t.searchParams.delete("lang"); location.assign(t.toString()); return; }
     const u = new URL(location.href);
     if (u.searchParams.has("lang")) { u.searchParams.set("lang", next); location.replace(u.toString()); }
     else location.reload();   // a link with #anchor would only scroll with location.replace: reload the page

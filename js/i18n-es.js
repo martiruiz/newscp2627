@@ -2930,4 +2930,15 @@ window.SCP_ES = {
   "Posts Instagram marks as a paid partnership with a brand: their numbers may include paid reach.": "Posts que Instagram marca como colaboración pagada con una marca: sus cifras pueden incluir alcance pagado.",
   "See how clubs work with their sponsors": "Mira cómo trabajan los clubes con sus patrocinadores",
   "Keep in mind the numbers aren't only organic": "Ten en cuenta que las cifras no son solo orgánicas",
+  // ---------- Titles and descriptions of the public pages (also the Spanish pages at /es/, blog-tools/static-es.mjs) ----------
+  "Job offers in sports digital marketing: social media, content, design, video and partnerships at clubs, leagues, brands and agencies.": "Ofertas de empleo en marketing digital deportivo: redes sociales, contenido, diseño, vídeo y patrocinios en clubes, ligas, marcas y agencias.",
+  "Contact the Sports Content Playbook team or book a demo to see how our sports social media tools help you find better content and track competitors.": "Contacta con el equipo de Sports Content Playbook o reserva una demo para ver cómo nuestras herramientas para redes sociales deportivas te ayudan a encontrar mejor contenido y seguir a tu competencia.",
+  "Free Sports Content Calendar 2026-27 — Sports Content Playbook": "Calendario de contenido deportivo 2026-27 gratis — Sports Content Playbook",
+  "Free download: 28 key dates from Oct 2026 to May 2027 across 9 sports, with a content angle for each. Know what to post before the moment arrives.": "Descarga gratis: 28 fechas clave de octubre de 2026 a mayo de 2027 en 9 deportes, con un enfoque de contenido para cada una. Sabe qué publicar antes de que llegue el momento.",
+  "Content Selection Criteria — Sports Content Playbook": "Criterios de selección de contenido — Sports Content Playbook",
+  "How Sports Content Playbook selects the posts in its Content Library: the 10 excellence criteria.": "Cómo elige Sports Content Playbook los posts de su Biblioteca de contenido: los 10 criterios de excelencia.",
+  "Free sports content resources — Sports Content Playbook": "Recursos gratuitos de contenido deportivo — Sports Content Playbook",
+  "Free guides, calendars and templates for sports social media teams. Download them and put them to work this week.": "Guías, calendarios y plantillas gratuitas para equipos de redes sociales deportivas. Descárgalas y ponlas en marcha esta semana.",
+  "Service Level Agreement — Sports Content Playbook": "Acuerdo de nivel de servicio (SLA) — Sports Content Playbook",
+  "Sports Content Playbook's service level agreement: availability, support hours and response times.": "El acuerdo de nivel de servicio de Sports Content Playbook: disponibilidad, horario de soporte y tiempos de respuesta.",
 };

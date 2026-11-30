@@ -191,7 +191,7 @@ window.SCP_EUR = (v) => `€${Math.round(Number(v)).toLocaleString(window.SCP_LO
   // Mark the current page in the nav
   const page = location.pathname.split("/").pop() || "index.html";
   $$(".nav-links a").forEach((a) => {
-    if (a.getAttribute("href") === page) a.setAttribute("aria-current", "page");
+    if (((a.getAttribute("href") || "").replace(/^es\//, "") || "index.html") === page) a.setAttribute("aria-current", "page");   // also the /es/ pages' links
   });
 
   // Horizontal carousels (features)
