@@ -255,6 +255,14 @@
     await draw();
   }
 
+  // the account: Supabase sends the sign-in e-mail and creates the account when it doesn't exist (own client: the admin stays signed in)
+  const signInMail = async (v, create) => {
+    const c = window.supabase.createClient(cfg.supabaseUrl, cfg.supabaseAnonKey, { auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false, storageKey: "scp-new-client" } });
+    const { error } = await c.auth.signInWithOtp({ email: v.email, options: { shouldCreateUser: create, emailRedirectTo: new URL("../content-library.html", location.href).href,
+      data: create ? { first_name: v.first || null, last_name: v.last || null, lang: v.lang } : undefined } });
+    if (error) throw new Error(/rate|limit|seconds/i.test(error.message) ? "Supabase's e-mail limit was reached: wait a few minutes and try again." : error.message);
+  };
+
   // ---------- New client: sign a client up by hand (supabase/admin-new-client.sql) ----------
   // Access now (no card): their SCP account (created here: Supabase sends them a sign-in e-mail) + the plan granted by hand
   // until a date (or no end), with the reason. Payment link: a single-use private link they open to pay by card (Stripe).
@@ -313,15 +321,6 @@
     $("[data-x]", m.el).onclick = () => m.close();
     sync();
 
-    // the account: Supabase sends the sign-in e-mail and creates the account when it doesn't exist (own client: the admin stays signed in)
-    const signInMail = async (v, create) => {
-      const cfg = window.SCP_CONFIG || {};
-      const c = window.supabase.createClient(cfg.supabaseUrl, cfg.supabaseAnonKey, { auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false, storageKey: "scp-new-client" } });
-      const { error } = await c.auth.signInWithOtp({ email: v.email, options: { shouldCreateUser: create, emailRedirectTo: new URL("../content-library.html", location.href).href,
-        data: create ? { first_name: v.first || null, last_name: v.last || null, lang: v.lang } : undefined } });
-      if (error) throw new Error(/rate|limit|seconds/i.test(error.message) ? "Supabase's e-mail limit was reached: wait a few minutes and try again." : error.message);
-    };
-
     go.onclick = async () => {
       if (!f.reportValidity()) return;
       const v = Object.fromEntries(new FormData(f));
@@ -358,65 +357,163 @@
     };
   }
 
+  // ---------- Subscriber card (memberships.sql admin_subscriber + admin-subscriber-edit.sql) ----------
+  // Header (who, state, actions) · 4 figures · details and plan (editable: names, e-mail, and the plan / end date of a
+  // manual access; a Stripe subscription's plan changes in Stripe) · one activity timeline · rarely used tools under "More".
+  const PERM_GROUPS = [["library", "Library", "ideas"], ["ai", "AI", "sparkles"], ["planner", "Planner", "calendar"]];
+  const AUDIT_LABEL = { "access.granted": "Manual access granted", "access.revoked": "Manual access revoked", "access.changed": "Manual access changed",
+    "client.onboarded": "Client signed up by hand", "account.updated": "Details edited", "account.email_changed": "E-mail changed", "signin_email.sent": "Sign-in e-mail sent" };
+  const LIVE_SUB = /^(active|trialing|past_due|unpaid|paused|incomplete)$/;
+
+  const ymd = (v) => (v ? new Date(v).toLocaleDateString("en-CA", { timeZone: "Europe/Madrid" }) : "");   // the date input's value, Madrid time
   async function subscriberCard(user, refresh) {
     const m = A.modal({ title: "Subscriber", size: "lg", body: "Loading…" });
-    const draw = async () => {
-      const d = await rpc("admin_subscriber", { p_user: user });
+    let d, editing = false;
+    const draw = async (reload = true) => {
+      if (reload) { await loadPlans().catch(() => null); d = await rpc("admin_subscriber", { p_user: user }); }
       const s = d.subscription, e = d.entitlements || {}, acc = d.account || {};
-      m.body.innerHTML = `
-        <div class="ms-sub-head"><div><h2>${esc([acc.first_name, acc.last_name].filter(Boolean).join(" ") || acc.email)}</h2><p class="muted">${esc(acc.email)} · account since ${day(acc.created_at)}${d.memberpress ? " · from MemberPress" : ""}</p></div>
-          <div class="ms-row"><button class="btn btn-sm" type="button" data-live>Check in Stripe</button><button class="btn btn-sm" type="button" data-rec>Reconcile</button></div></div>
-        <div class="ms-grid2">
-          <section class="panel panel-pad"><h3>Subscription</h3>${s ? `<dl class="ms-dl">
-            <dt>Plan</dt><dd>${esc(s.plan_name || s.plan_key)} ${badge(s.status)}</dd>
-            <dt>Price</dt><dd>${s.amount != null ? `${money(s.amount, s.currency)} / ${s.billing_interval}` : "—"}</dd>
-            <dt>Started</dt><dd>${day(s.started_at)}</dd>
-            <dt>Period</dt><dd>${day(s.current_period_start)} → ${day(s.current_period_end)}</dd>
-            ${s.trial_end ? `<dt>Trial end</dt><dd>${day(s.trial_end)}</dd>` : ""}
-            ${s.cancel_at_period_end ? `<dt>Cancellation</dt><dd>scheduled for ${day(s.cancel_at || s.current_period_end)}</dd>` : ""}
-            ${s.pending_plan_key ? `<dt>Scheduled change</dt><dd>${esc(s.pending_plan_key)} on ${day(s.pending_change_at)}</dd>` : ""}
-            <dt>Origin</dt><dd>${esc(s.origin)} · ${esc(s.source)}</dd>
-            <dt>Stripe</dt><dd><code>${esc(s.stripe_customer_id || "—")}</code><br><code>${esc(s.stripe_subscription_id || "—")}</code></dd></dl>` : `<p class="muted">No subscription.</p>`}
-            <div data-live-out></div></section>
-          <section class="panel panel-pad"><h3>Access now</h3><p>${(e.entitlements || []).map((k) => `<span class="chip">${esc(k)}</span>`).join(" ") || `<span class="muted">No premium access</span>`}</p>
-            <p class="muted ms-small">AI: ${e.ai_unlimited ? "unlimited" : `${num(e.monthly_left)} of ${num(e.monthly_limit)} left`} · packs ${num(e.pack_left)} · ${num(d.ai_usage?.unlocks)} analyses unlocked (${num(d.ai_usage?.last_30_days)} in 30 days)</p>
-            <h3>Manual access (no money moves)</h3>
-            ${(d.grants || []).map((g) => `<div class="ms-grant${g.revoked_at ? " is-off" : ""}"><b>${esc(g.plan_key || g.entitlement)}</b> · ${g.ends_at ? `until ${day(g.ends_at)}` : "no end date"} · ${esc(g.reason)}${g.revoked_at ? " · revoked" : ` <button class="btn btn-sm btn-ghost" type="button" data-revoke="${g.id}">Revoke</button>`}</div>`).join("") || `<p class="muted ms-small">None.</p>`}
-            <form class="ms-inline" data-grant><select class="select" name="what">${(plansCache || []).map((p) => `<option value="plan:${esc(p.key)}">Plan: ${esc(p.name)}</option>`).join("")}${["library.access", "ai.analyze_posts", "planner.access"].map((k) => `<option value="ent:${k}">Permission: ${k}</option>`).join("")}</select>
-              <input class="input" type="date" name="ends" title="Ends on (optional)"><input class="input" name="reason" placeholder="Reason (required)" required><button class="btn btn-sm" type="submit">Grant</button></form>
-            <label class="ms-check ms-small"><input type="checkbox" data-trialx ${d.customer?.trial_exception ? "checked" : ""}> Allow one more free trial (exception)</label></section>
+      const planName = (k) => (plansCache || []).find((p) => p.key === k)?.name || k;
+      const liveSub = s && LIVE_SUB.test(s.status) ? s : null;
+      const grant = (d.grants || []).find((g) => g.plan_key && !g.revoked_at && (!g.ends_at || new Date(g.ends_at) > new Date()));
+      const name = [acc.first_name, acc.last_name].filter(Boolean).join(" ");
+      const org = (d.notes || []).map((n) => /^Organisation:\s*([^·]+)/.exec(n.note)?.[1]?.trim()).find(Boolean);
+      const initials = (name || acc.email || "?").split(/[\s@.]+/).filter(Boolean).slice(0, 2).map((w) => w[0].toUpperCase()).join("");
+      const state = liveSub ? badge(liveSub.status) : grant ? `<span class="ms-badge is-ok">Manual access</span>` : `<span class="ms-badge is-off">No access</span>`;
+      const plan = liveSub ? liveSub.plan_name || liveSub.plan_key : grant ? planName(grant.plan_key) : "—";
+      const until = liveSub ? (liveSub.cancel_at_period_end ? liveSub.cancel_at || liveSub.current_period_end : liveSub.current_period_end) : grant?.ends_at;
+      const daysLeft = until ? Math.max(0, Math.ceil((new Date(until) - Date.now()) / 864e5)) : null;
+      const paid = (d.invoices || []).filter((i) => i.status === "paid");
+      const perms = e.entitlements || [];
+      const groups = PERM_GROUPS.map(([k, label, ic]) => [label, ic, perms.filter((p) => p.startsWith(`${k}.`))]).filter((g) => g[2].length);
+      const other = perms.filter((p) => !PERM_GROUPS.some(([k]) => p.startsWith(`${k}.`)));
+      // one timeline: billing events (not the "granted" ones, the audit has them), e-mails, notes, audit
+      const acts = [
+        ...(d.events || []).filter((ev) => !/^(granted|grant_changed)$/.test(ev.kind)).map((ev) => ({ at: ev.created_at, ic: "billing", text: `${esc(ev.kind.replace(/_/g, " "))}${ev.to_plan ? ` · ${esc(planName(ev.to_plan))}` : ""}`, by: "Stripe / system" })),
+        ...(d.emails || []).map((x) => ({ at: x.created_at, ic: "mail", text: `${esc(x.template.replace(/_/g, " "))} ${st(x.status)}${x.error ? ` · ${esc(x.error)}` : ""}`, by: "" })),
+        ...(d.notes || []).map((n) => ({ at: n.created_at, ic: "edit", text: esc(n.note), by: n.author, note: true })),
+        ...(d.audit || []).filter((a) => a.action !== "note.added").map((a) => {
+          const x = a.details || {};
+          const extra = a.action === "access.changed" ? ` · ${esc(planName(x.from_plan))} → ${esc(planName(x.to_plan))}${x.ends_at ? ` · until ${day(x.ends_at)}` : ""}`
+            : a.action === "access.granted" ? `${x.ends_at ? ` · until ${day(x.ends_at)}` : ""}${x.reason ? ` · ${esc(x.reason)}` : ""}`
+            : a.action === "account.email_changed" ? ` · ${esc(x.from || "")} → ${esc(x.to || "")}` : a.action === "access.revoked" && x.reason ? ` · ${esc(x.reason)}` : "";
+          return { at: a.created_at, ic: /email|signin/.test(a.action) ? "mail" : /access|onboarded/.test(a.action) ? "crown" : "account", text: `<span>${esc(AUDIT_LABEL[a.action] || a.action.replace(/[._]/g, " "))}</span>${extra}`, by: a.actor || "Stripe / system" };
+        }),
+      ].sort((a, b) => new Date(b.at) - new Date(a.at)).slice(0, 40);
+      const field = (label, nameAttr, value, input, missing) => `<div class="ms-sc-field${nameAttr === "email" ? " is-wide" : ""}"><span class="ms-sc-label">${label}</span>
+        ${editing && input ? input : `<span class="ms-sc-value${missing ? " is-missing" : ""}">${missing ? "Missing" : esc(value || "—")}</span>`}</div>`;
+      const planInput = grant && !liveSub ? `<select class="select" name="plan">${(plansCache || []).filter((p) => !p.archived_at || p.key === grant.plan_key).map((p) => `<option value="${esc(p.key)}"${p.key === grant.plan_key ? " selected" : ""}>${esc(p.name)}</option>`).join("")}</select>` : null;
+
+      m.body.innerHTML = `<div class="ms-sc">
+        <header class="ms-sc-head">
+          <div class="ms-sc-avatar">${esc(initials)}</div>
+          <div class="ms-sc-who"><h2>${esc(name || acc.email)}</h2>
+            <p class="muted">${esc(acc.email)}${org ? ` · ${esc(org)}` : ""} · client since ${day(acc.created_at)}${d.memberpress ? " · from MemberPress" : ""}</p></div>
+          <div class="ms-sc-state">${state}</div>
+          <div class="ms-sc-actions">
+            <button class="btn btn-sm" type="button" data-signin>${icon("mail")}Send sign-in e-mail</button>
+            ${d.customer || s ? `<button class="btn btn-sm" type="button" data-live>${icon("external")}Check in Stripe</button>` : ""}
+          </div>
+        </header>
+        <div data-live-out></div>
+
+        <div class="ms-sc-figures">
+          <div class="ms-sc-fig"><span>Plan</span><b>${esc(plan)}</b><small>${liveSub ? `${money(liveSub.amount, liveSub.currency)} / ${esc(liveSub.billing_interval || "")}` : grant ? "Manual access · no money moves" : "&nbsp;"}</small></div>
+          <div class="ms-sc-fig"><span>${liveSub && !liveSub.cancel_at_period_end ? "Renews on" : "Access until"}</span><b>${until ? day(until) : grant ? "No end date" : "—"}</b><small>${daysLeft != null ? `${num(daysLeft)} days left` : "&nbsp;"}</small></div>
+          <div class="ms-sc-fig"><span>AI analyses</span><b>${e.ai_unlimited ? "Unlimited" : `${num(e.monthly_left)} / ${num(e.monthly_limit)}`}</b><small>${num(d.ai_usage?.last_30_days)} used in 30 days</small></div>
+          <div class="ms-sc-fig"><span>Payments</span><b>${paid.length ? money(paid.reduce((t, i) => t + Number(i.total || 0), 0), paid[0].currency) : "None"}</b><small>${paid.length ? `${num(paid.length)} paid invoice(s)` : "&nbsp;"}</small></div>
         </div>
-        <section class="panel panel-pad"><h3>Invoices</h3><table class="data"><thead><tr><th>Date</th><th>Number</th><th>Total</th><th>Status</th><th></th></tr></thead><tbody>
-          ${(d.invoices || []).map((i) => `<tr><td>${day(i.created_at)}</td><td>${esc(i.number || i.id)}</td><td>${money(i.total, i.currency)}</td><td>${st(i.status)}</td><td>${i.hosted_invoice_url ? `<a href="${esc(i.hosted_invoice_url)}" target="_blank" rel="noopener">Open</a>` : ""}</td></tr>`).join("") || `<tr><td colspan="5" class="muted">No invoices.</td></tr>`}</tbody></table></section>
-        <div class="ms-grid2">
-          <section class="panel panel-pad"><h3>Timeline</h3><ol class="ms-timeline">${(d.events || []).map((ev) => `<li><b>${esc(ev.kind.replace(/_/g, " "))}</b> ${ev.to_plan ? esc(ev.to_plan) : ""} ${ev.status ? badge(ev.status) : ""}<small>${dt(ev.created_at)}</small></li>`).join("") || `<li class="muted">No events.</li>`}</ol></section>
-          <section class="panel panel-pad"><h3>E-mails</h3><ol class="ms-timeline">${(d.emails || []).map((x) => `<li>${esc(x.template.replace(/_/g, " "))} ${st(x.status)}<small>${dt(x.created_at)}${x.error ? ` · ${esc(x.error)}` : ""}</small></li>`).join("") || `<li class="muted">None.</li>`}</ol>
-            <h3>Notes</h3>${(d.notes || []).map((n) => `<p class="ms-note">${esc(n.note)}<small>${esc(n.author || "")} · ${dt(n.created_at)}</small></p>`).join("")}
-            <form class="ms-inline" data-note><input class="input" name="note" placeholder="Internal note" required><button class="btn btn-sm" type="submit">Add</button></form>
-            <h3>Audit</h3><ol class="ms-timeline">${(d.audit || []).slice(0, 20).map((a) => `<li>${esc(a.action)}<small>${esc(a.actor || "Stripe / system")} · ${dt(a.created_at)}</small></li>`).join("") || `<li class="muted">Nothing yet.</li>`}</ol></section>
-        </div>`;
+
+        <section class="ms-sc-card${editing ? " is-editing" : ""}">
+          <form data-edit>
+            <div class="ms-sc-card-head"><h3>Details and plan</h3>
+              ${editing ? `<div class="ms-row"><button class="btn btn-sm btn-ghost" type="button" data-cancel>Cancel</button><button class="btn btn-sm btn-primary" type="submit">Save</button></div>`
+                : `<button class="btn btn-sm" type="button" data-editon>${icon("edit")}Edit</button>`}</div>
+            <div class="ms-sc-fields">
+              ${field("First name", "first", acc.first_name, `<input class="input" name="first" value="${esc(acc.first_name || "")}" autocomplete="off">`, !acc.first_name)}
+              ${field("Last name", "last", acc.last_name, `<input class="input" name="last" value="${esc(acc.last_name || "")}" autocomplete="off">`, !acc.last_name)}
+              ${field("Plan", "plan", plan, planInput)}
+              ${field("E-mail", "email", acc.email, `<input class="input" type="email" name="email" value="${esc(acc.email || "")}" required autocomplete="off">`)}
+              ${field(liveSub ? "Renews on" : "Access until", "ends", until ? day(until) : grant ? "No end date" : "—", grant && !liveSub ? `<input class="input" type="date" name="ends" value="${ymd(grant.ends_at)}" title="Empty = no end date">` : null)}
+            </div>
+            ${editing && liveSub ? `<p class="muted ms-small">The plan of a paid subscription is changed in Stripe.</p>` : ""}
+          </form>
+          ${perms.length ? `<div class="ms-sc-perms"><span class="ms-sc-label">What they can use</span><div>
+            ${groups.map(([label, ic, keys]) => `<span class="ms-sc-perm" title="${esc(keys.join("\n"))}">${icon(ic)}<span>${label}</span> · ${keys.length}</span>`).join("")}
+            ${other.map((k) => `<span class="ms-sc-perm">${esc(k)}</span>`).join("")}</div></div>` : `<p class="muted ms-small">No premium access.</p>`}
+        </section>
+
+        ${(d.invoices || []).length ? `<section class="ms-sc-card"><h3>Invoices</h3><table class="data"><thead><tr><th>Date</th><th>Number</th><th>Total</th><th>Status</th><th></th></tr></thead><tbody>
+          ${d.invoices.map((i) => `<tr><td>${day(i.created_at)}</td><td>${esc(i.number || i.id)}</td><td>${money(i.total, i.currency)}</td><td>${st(i.status)}</td><td>${i.hosted_invoice_url ? `<a href="${esc(i.hosted_invoice_url)}" target="_blank" rel="noopener">Open</a>` : ""}</td></tr>`).join("")}</tbody></table></section>` : ""}
+
+        <section class="ms-sc-card"><h3>Activity</h3>
+          <form class="ms-inline" data-note><input class="input" name="note" placeholder="Add an internal note" required><button class="btn btn-sm" type="submit">Add</button></form>
+          <ol class="ms-sc-activity">${acts.map((a) => `<li class="${a.note ? "is-note" : ""}"><i>${icon(a.ic)}</i><div>${a.text}<small>${a.by ? `${esc(a.by)} · ` : ""}${dt(a.at)}</small></div></li>`).join("") || `<li class="muted">Nothing yet.</li>`}</ol>
+        </section>
+
+        <details class="ms-sc-more"><summary>More options</summary>
+          <div class="ms-sc-more-body">
+            ${s ? `<dl class="ms-dl"><dt>Stripe subscription</dt><dd>${esc(s.plan_name || s.plan_key)} ${badge(s.status)} · since ${day(s.started_at)}${s.trial_end ? ` · trial until ${day(s.trial_end)}` : ""}${s.pending_plan_key ? ` · changes to ${esc(s.pending_plan_key)} on ${day(s.pending_change_at)}` : ""}</dd>
+              <dt>Stripe ids</dt><dd><code>${esc(s.stripe_customer_id || "—")}</code> <code>${esc(s.stripe_subscription_id || "—")}</code></dd></dl>
+              <div class="ms-row"><button class="btn btn-sm" type="button" data-rec>Reconcile with Stripe</button></div>` : ""}
+            <h3>Manual access</h3>
+            ${(d.grants || []).map((g) => `<div class="ms-grant${g.revoked_at ? " is-off" : ""}"><b>${esc(g.plan_key ? planName(g.plan_key) : g.entitlement)}</b> · ${g.ends_at ? `until ${day(g.ends_at)}` : "no end date"} · ${esc(g.reason)}${g.revoked_at ? " · revoked" : ` <button class="btn btn-sm btn-ghost" type="button" data-revoke="${g.id}">Revoke</button>`}</div>`).join("") || `<p class="muted ms-small">None.</p>`}
+            <form class="ms-inline" data-grant><select class="select" name="what">${(plansCache || []).filter((p) => !p.archived_at).map((p) => `<option value="plan:${esc(p.key)}">Plan: ${esc(p.name)}</option>`).join("")}${["library.access", "ai.analyze_posts", "planner.access"].map((k) => `<option value="ent:${k}">Permission: ${k}</option>`).join("")}</select>
+              <input class="input" type="date" name="ends" title="Ends on (optional)"><input class="input" name="reason" placeholder="Reason (required)" required minlength="3"><button class="btn btn-sm" type="submit">Grant</button></form>
+            <label class="ms-check ms-small"><input type="checkbox" data-trialx ${d.customer?.trial_exception ? "checked" : ""}> Allow one more free trial (exception)</label>
+          </div></details>
+      </div>`;
+      if (editing) $("[name=first]", m.body)?.focus();
     };
     m.body.onclick = async (e) => {
       const b = e.target.closest("button");
       if (!b) return;
       try {
+        if (b.matches("[data-editon]")) { editing = true; return draw(false); }
+        if (b.matches("[data-cancel]")) { editing = false; return draw(false); }
+        if (b.matches("[data-signin]")) {
+          if (!(await A.confirmDialog({ title: "Send the sign-in e-mail?", text: `Supabase sends a link to sign in to ${d.account.email}.`, confirm: "Send" }))) return;
+          await busy(b, async () => { await signInMail({ email: d.account.email }, false); await rpc("admin_log_signin_email", { p_user: user }); });
+          A.toast("Sign-in e-mail sent."); return draw();
+        }
         if (b.matches("[data-live]")) {
           const r = await busy(b, () => fn("stripe-admin", { action: "subscriber", user }));
           $("[data-live-out]", m.body).innerHTML = r.customer ? `<div class="ms-live"><p><a href="${esc(r.customer.url)}" target="_blank" rel="noopener">Open customer in Stripe ${icon("external")}</a> · ${esc(r.customer.email || "")} · ${String(r.customer.currency || "").toUpperCase()}</p>
             ${r.subscriptions.map((s) => `<p>${badge(s.status)} <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.id)}</a> · ${money(s.amount, s.currency)} / ${esc(s.interval)} · renews ${day(s.current_period_end)}${s.cancel_at_period_end ? " · cancel scheduled" : ""}</p>`).join("")}</div>` : `<p class="muted">No Stripe customer.</p>`;
         }
         if (b.matches("[data-rec]")) { const r = await busy(b, () => fn("stripe-admin", { action: "reconcile", user })); A.toast(r.differences.length ? `${r.differences.length} difference(s) fixed from Stripe.` : "SCP matches Stripe."); await draw(); refresh?.(); }
-        if (b.dataset.revoke) { const why = prompt("Reason for revoking"); if (!why) return; await rpc("admin_revoke_grant", { p_grant: b.dataset.revoke, p_reason: why }); await draw(); }
+        if (b.dataset.revoke) { const why = prompt("Reason for revoking"); if (!why) return; await rpc("admin_revoke_grant", { p_grant: b.dataset.revoke, p_reason: why }); await draw(); refresh?.(); }
       } catch (err) { fail(err); }
     };
     m.body.onsubmit = async (e) => {
       e.preventDefault();
       const f = e.target, v = Object.fromEntries(new FormData(f));
+      const notInstalled = (err) => (/^Run supabase\/memberships\.sql/.test(err.message) ? new Error("Run supabase/admin-subscriber-edit.sql in Supabase first.") : err);
       try {
+        if (f.matches("[data-edit]")) {
+          const acc = d.account, btn = $("[type=submit]", f);
+          const grant = (d.grants || []).find((g) => g.plan_key && !g.revoked_at && (!g.ends_at || new Date(g.ends_at) > new Date()));
+          const email = (v.email || "").trim().toLowerCase();
+          const endsIso = v.ends ? new Date(`${v.ends}T23:59:59`).toISOString() : null;
+          const names = (v.first || "").trim() !== (acc.first_name || "") || (v.last || "").trim() !== (acc.last_name || "");
+          const mail = email && email !== (acc.email || "").toLowerCase();
+          const plan = grant && "plan" in v && (v.plan !== grant.plan_key || (v.ends || "") !== ymd(grant.ends_at));
+          if (mail && !(await A.confirmDialog({ title: "Change the e-mail?", text: `From now on they sign in with ${email}. It also changes in Stripe if they have a customer there. A sign-in e-mail is sent to the new address.`, confirm: "Change e-mail" }))) return;
+          await busy(btn, async () => {
+            if (names) await rpc("admin_update_profile", { p_user: user, p_first: v.first || "", p_last: v.last || "" }).catch((err) => { throw notInstalled(err); });
+            if (plan) await rpc("admin_change_grant", { p_grant: grant.id, p_plan: v.plan, p_ends: endsIso }).catch((err) => { throw notInstalled(err); });
+            if (mail) {
+              await fn("stripe-admin", { action: "update_email", user, email });
+              await signInMail({ email }, false).then(() => rpc("admin_log_signin_email", { p_user: user })).catch((err) => A.toast(`E-mail changed, but the sign-in e-mail couldn't go out: ${err.message}`, "err"));
+            }
+          });
+          editing = false;
+          A.toast(names || plan || mail ? "Saved." : "Nothing to change.");
+          await draw(); if (names || plan || mail) refresh?.();
+        }
         if (f.matches("[data-grant]")) {
           const [kind, val] = v.what.split(":");
           await rpc("admin_grant_access", { p_user: user, p_plan: kind === "plan" ? val : null, p_entitlement: kind === "ent" ? val : null, p_ends: v.ends ? new Date(`${v.ends}T23:59:59`).toISOString() : null, p_reason: v.reason });
-          A.toast("Access granted (logged)."); await draw();
+          A.toast("Access granted (logged)."); await draw(); refresh?.();
         }
         if (f.matches("[data-note]")) { await rpc("admin_add_billing_note", { p_user: user, p_note: v.note }); await draw(); }
       } catch (err) { fail(err); }
