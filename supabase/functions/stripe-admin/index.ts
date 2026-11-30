@@ -7,6 +7,7 @@
 //   reconcile { user? }               → re-read from Stripe and fix SCP (one member or everyone); differences reported
 //   verify_import { batch }           → MemberPress: check each Stripe subscription exists in THIS account and matches
 //   create_accounts { batch }         → MemberPress: create SCP accounts (no password, no e-mail sent) for active rows
+//   update_email { user, email }      → subscriber card: change the member's e-mail (account, profile, Stripe customer)
 // Nothing here charges a customer or changes an existing subscription's price.
 import { audit, cents, CORS, isoOf, json, rest, rpc, setting, stripe, superadmin } from "../_shared/stripe.ts";
 import { syncSubscription } from "../_shared/sync.ts";
@@ -132,6 +133,28 @@ async function createAccounts(batch: string, actor: string) {
   return { created, existed };
 }
 
+// subscriber card: the member's e-mail, everywhere it's used to sign in or to bill (account, profile, Stripe customer).
+// Confirmed straight away (no confirmation e-mail); the card then sends a sign-in e-mail to the new address.
+async function updateEmail(user: string, email: string, actor: string) {
+  email = String(email || "").trim().toLowerCase();
+  if (!/^\S+@\S+\.\S+$/.test(email)) throw new Error("Invalid e-mail");
+  const head = { apikey: env("SUPABASE_SERVICE_ROLE_KEY"), Authorization: `Bearer ${env("SUPABASE_SERVICE_ROLE_KEY")}`, "Content-Type": "application/json" };
+  const cur = await fetch(`${env("SUPABASE_URL")}/auth/v1/admin/users/${user}`, { headers: head });
+  if (!cur.ok) throw new Error("Account not found");
+  const before = (await cur.json()).email;
+  if (before === email) return { email };
+  const res = await fetch(`${env("SUPABASE_URL")}/auth/v1/admin/users/${user}`, { method: "PUT", headers: head, body: JSON.stringify({ email, email_confirm: true }) });
+  if (!res.ok) {
+    const d = await res.json().catch(() => ({}));
+    throw new Error(/already|exists|registered/i.test(d.msg || d.message || d.error_description || "") ? "Another account already uses this e-mail" : d.msg || d.message || `Auth: ${res.status}`);
+  }
+  await rest(`profiles?id=eq.${user}`, { method: "PATCH", body: JSON.stringify({ email }) });
+  const [c] = await rest(`stripe_customers?select=customer_id&user_id=eq.${user}`);
+  if (c && env("STRIPE_SECRET_KEY").startsWith("sk_")) await stripe.customers.update(c.customer_id, { email });
+  await audit(actor, "account.email_changed", user, email, { from: before, to: email, stripe_customer: c?.customer_id || null });
+  return { email };
+}
+
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response(null, { headers: CORS });
   if (req.method !== "POST") return json({ error: "Method not allowed" }, 405);
@@ -140,6 +163,7 @@ Deno.serve(async (req) => {
   const body = await req.json().catch(() => ({}));
   try {
     if (body.action === "mode") return json({ mode: env("STRIPE_SECRET_KEY").startsWith("sk_live") ? "live" : env("STRIPE_SECRET_KEY").startsWith("sk_test") ? "test" : "none", timezone: await setting("timezone") });
+    if (body.action === "update_email") return json(await updateEmail(body.user, body.email, admin.id));
     if (!env("STRIPE_SECRET_KEY").startsWith("sk_") && body.action !== "create_accounts") return json({ error: "Stripe isn't connected (STRIPE_SECRET_KEY)." }, 409);
     switch (body.action) {
       case "sync_plan": return json(await syncPlan(body.plan, admin.id));

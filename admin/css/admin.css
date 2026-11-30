@@ -677,6 +677,52 @@ body { background: radial-gradient(60% 40% at 50% 0%, rgba(240, 184, 74, 0.06), 
 .ms-timeline { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 8px; font-size: 13px; max-height: 280px; overflow: auto; }
 .ms-timeline small, .ms-note small { display: block; color: var(--dim); font-size: 11.5px; }
 .ms-note { margin: 6px 0; padding: 8px 10px; border-radius: 8px; background: var(--panel-2); font-size: 13px; }
+/* subscriber card (memberships.js subscriberCard) */
+.ms-sc { display: grid; gap: 14px; }
+.ms-sc-head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 4px 14px; align-items: center; }
+.ms-sc-avatar { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; font-family: var(--display); font-weight: 700; font-size: 18px; color: var(--accent-ink); background: linear-gradient(135deg, var(--accent-light), var(--accent)); }
+.ms-sc-who h2 { font-family: var(--display); font-size: 22px; font-weight: 700; line-height: 1.2; }
+.ms-sc-who p { font-size: 13px; margin-top: 2px; overflow-wrap: anywhere; }
+.ms-sc-actions { grid-column: 2 / -1; display: flex; gap: 8px; flex-wrap: wrap; margin-top: 6px; }
+.ms-sc-actions svg { width: 15px; height: 15px; margin-right: 6px; }
+.ms-sc-figures { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.ms-sc-fig { display: grid; gap: 2px; padding: 12px 14px; border-radius: 12px; background: var(--panel-2); border: 1px solid var(--border); min-width: 0; }
+.ms-sc-fig span { font-size: 11.5px; color: var(--dim); text-transform: uppercase; letter-spacing: 0.06em; }
+.ms-sc-fig b { font-family: var(--display); font-size: 18px; line-height: 1.25; overflow-wrap: anywhere; }
+.ms-sc-fig small { font-size: 12px; color: var(--muted); }
+.ms-sc-card { padding: 16px 18px; border-radius: 12px; border: 1px solid var(--border); background: var(--panel-2); }
+.ms-sc-card.is-editing { border-color: rgba(240, 184, 74, 0.5); }
+.ms-sc-card h3 { font-size: 14px; font-weight: 600; margin: 0 0 10px; }
+.ms-sc-card-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
+.ms-sc-card-head h3 { margin: 0; }
+.ms-sc-card-head .ms-row { margin: 0; }
+.ms-sc-card-head svg { width: 14px; height: 14px; margin-right: 6px; }
+.ms-sc-fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 16px; }
+.ms-sc-field { display: grid; gap: 4px; min-width: 0; }
+.ms-sc-field.is-wide { grid-column: span 2; }
+.ms-sc-label { font-size: 12px; color: var(--dim); }
+.ms-sc-value { font-size: 14px; overflow-wrap: anywhere; }
+.ms-sc-value.is-missing { color: var(--accent); font-style: italic; }
+.ms-sc-field .input, .ms-sc-field .select { height: 36px; }
+.ms-sc-perms { display: grid; gap: 6px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
+.ms-sc-perms > div { display: flex; flex-wrap: wrap; gap: 6px; }
+.ms-sc-perm { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 100px; font-size: 12.5px; font-weight: 600; color: var(--accent); background: var(--accent-soft); }
+.ms-sc-perm svg { width: 14px; height: 14px; }
+.ms-sc-activity { list-style: none; margin: 4px 0 0; padding: 0; max-height: 320px; overflow: auto; }
+.ms-sc-activity li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 10px; padding: 9px 0; border-top: 1px solid var(--border); font-size: 13px; }
+.ms-sc-activity i { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--panel-3); color: var(--muted); }
+.ms-sc-activity i svg { width: 14px; height: 14px; }
+.ms-sc-activity li.is-note i { background: var(--accent-soft); color: var(--accent); }
+.ms-sc-activity small { display: block; color: var(--dim); font-size: 11.5px; margin-top: 2px; }
+.ms-sc-more { border-radius: 12px; border: 1px solid var(--border); }
+.ms-sc-more summary { cursor: pointer; padding: 12px 18px; font-size: 13.5px; font-weight: 600; color: var(--muted); }
+.ms-sc-more-body { padding: 0 18px 14px; }
+@media (max-width: 760px) {
+  .ms-sc-head { grid-template-columns: auto minmax(0, 1fr); }
+  .ms-sc-state, .ms-sc-actions { grid-column: 1 / -1; }
+  .ms-sc-figures, .ms-sc-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 420px) { .ms-sc-fields { grid-template-columns: 1fr; } .ms-sc-field.is-wide { grid-column: auto; } }
 .ms-tpl { display: grid; gap: 2px; width: 100%; text-align: left; padding: 10px 12px; border-radius: 10px; border: 1px solid transparent; margin-top: 6px; color: var(--text); background: transparent; cursor: pointer; text-transform: capitalize; }
 .ms-tpl small { color: var(--dim); font-size: 12px; text-transform: none; }
 .ms-tpl:hover, .ms-tpl.is-on { background: var(--panel-2); border-color: var(--border); }
