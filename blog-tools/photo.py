@@ -68,6 +68,7 @@ def main(post_path, src):
     out = ROOT / "assets" / "blog" / post["image"]["file"]
     out.parent.mkdir(parents=True, exist_ok=True)
     cover.save(out, "JPEG", quality=86, optimize=True, progressive=True, exif=exif_for(post))
+    cover.save(out.with_suffix(".webp"), "WEBP", quality=80, method=6)  # lighter copy for the cards (blog-tools/build.mjs)
     print(f"photo cover → {out.relative_to(ROOT)}")
 
 

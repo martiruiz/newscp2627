@@ -415,7 +415,7 @@ window.SCP_ES = {
 
   // ---------- Pricing ----------
   "Pricing – Sports Social Media Tools for Clubs | SCP": "Precios – Herramientas de redes sociales para clubes deportivos | SCP",
-  "User-based pricing for the sports content creation tool used by clubs and brands. Daily sports social media content ideas from €19/month.": "Precios por usuario de la herramienta de contenido deportivo que usan clubes y marcas. Ideas diarias de contenido para redes desde 19 €/mes.",
+  "User-based pricing for the sports content creation tool used by clubs and brands. Daily sports social media content ideas from €9/month.": "Precios por usuario de la herramienta de contenido deportivo que usan clubes y marcas. Ideas diarias de contenido para redes desde 9 €/mes.",
   "Private membership": "Membresía privada",
   "Your membership": "Tu membresía",
   "A membership prepared for you. This page is only reachable through your private link.": "Una membresía preparada para ti. Solo se puede acceder a esta página con tu enlace privado.",

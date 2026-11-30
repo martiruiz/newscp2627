@@ -427,7 +427,7 @@ window.SCP_ES_CA = {
  "We couldn't find an account with that email. Sign up first.": "No hi ha cap compte amb aquest email. Registra't primer.",
  "Check your inbox — we've sent you a link to continue.": "Revisa la teva safata d'entrada: t'hem enviat un enllaç per continuar.",
  "Pricing – Sports Social Media Tools for Clubs | SCP": "Preus – Eines de xarxes socials per a clubs esportius | SCP",
- "User-based pricing for the sports content creation tool used by clubs and brands. Daily sports social media content ideas from €19/month.": "Preus per usuari de l'eina de contingut esportiu que fan servir clubs i marques. Idees diàries de contingut per a xarxes des de 19 €/mes.",
+ "User-based pricing for the sports content creation tool used by clubs and brands. Daily sports social media content ideas from €9/month.": "Preus per usuari de l'eina de contingut esportiu que fan servir clubs i marques. Idees diàries de contingut per a xarxes des de 9 €/mes.",
  "Private membership": "Membresia privada",
  "Your membership": "La teva membresia",
  "A membership prepared for you. This page is only reachable through your private link.": "Una membresia preparada per a tu. Només es pot accedir a aquesta pàgina amb el teu enllaç privat.",

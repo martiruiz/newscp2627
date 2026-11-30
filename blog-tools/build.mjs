@@ -6,7 +6,7 @@
 //   - news/<slug>.html   one page per published Social News item (content/news.json, from the admin) + the latest ones
 //                        written into news.html (NEWS:START / NEWS:END) so Google and AI crawlers read them without JS
 //   - the main pages' title / description (Admin → SEO) and missing canonical, social preview and schema
-//   - sitemap.xml, feed.xml / es/feed.xml (RSS), robots.txt (AI crawlers allowed / blocked in Admin → SEO), llms.txt, Organization schema on the home
+//   - sitemap.xml, feed.xml / es/feed.xml (RSS), robots.txt (AI crawlers allowed / blocked in Admin → SEO), llms.txt / llms-full.txt, Organization schema on the home
 // Checks each post: word count for its type, all 15 keywords present, CTAs.
 //
 // Usage: node blog-tools/build.mjs [--check]   (--check validates without writing)
@@ -43,6 +43,14 @@ const alternates = (path) => `
 // brings back an old "?v=" (and the browser's old copy with it) ----------
 const SITE_V = new Map([...read("index.html").matchAll(/(?:href|src)="((?:css|js)\/[\w.-]+\.(?:css|js))\?v=([\w-]+)"/g)].map((m) => [m[1], m[2]]));
 const withSiteVersions = (html) => html.replace(/(href|src)="((?:css|js)\/[\w.-]+\.(?:css|js))(?:\?v=[\w-]+)?"/g, (all, attr, file) => (SITE_V.has(file) ? `${attr}="${file}?v=${SITE_V.get(file)}"` : all));
+
+// the cards' cover: its WebP copy (made by cover.py / photo.py) where the browser takes it, the JPG otherwise
+const coverBg = (file) => {
+  const jpg = `assets/blog/${esc(file)}`, webp = jpg.replace(/\.jpe?g$/i, ".webp");
+  return webp !== jpg && fs.existsSync(path.join(ROOT, webp))
+    ? `background-image: url('${jpg}'); background-image: image-set(url('${webp}') type('image/webp'), url('${jpg}') type('image/jpeg'))`
+    : `background-image: url('${jpg}')`;
+};
 
 // ---------- Load posts ----------
 const dir = path.join(ROOT, "content/blog");
@@ -426,7 +434,7 @@ for (const p of posts) {
 function card(src, lang = "en") {
   const p = lang === "es" ? inEs(src) : src, href = `${lang === "es" && src.es ? "es/" : ""}blog/${esc(p.slug)}.html`;
   return `        <article class="blog-card" data-cat="${esc(p.type)}">
-          <a class="blog-img" href="${href}" style="background-image: url('assets/blog/${esc(p.image.file)}')" aria-label="${esc(p.title)}"></a>
+          <a class="blog-img" href="${href}" style="${coverBg(p.image.file)}" aria-label="${esc(p.title)}"></a>
           <div class="blog-body">
             <time datetime="${p.date}">${fmtDate(p.date, lang)}</time>
             <h2><a href="${href}">${esc(p.title)}</a></h2>
@@ -609,6 +617,7 @@ const ORG = { name: seo.org_name || "Sports Content Playbook", description: seo.
 const orgLd = [{ "@context": "https://schema.org", "@type": "Organization", "@id": `${SITE}/#org`, name: ORG.name, url: `${SITE}/`, logo: ORG.logo, description: ORG.description, ...(ORG.sameAs.length ? { sameAs: ORG.sameAs } : {}), ...(seo.email ? { email: seo.email } : {}) },
   { "@context": "https://schema.org", "@type": "WebSite", "@id": `${SITE}/#website`, name: ORG.name, url: `${SITE}/`, publisher: { "@id": `${SITE}/#org` }, inLanguage: ["es", "en"] }];
 replaceBetween("index.html", "<!-- SEO-LD:START -->", "<!-- SEO-LD:END -->", `  <script type="application/ld+json">${JSON.stringify(orgLd)}</script>`);
+const PLANS = readJson("content/plans.json", []);   // the public plans (blog-tools/sync-db.mjs)
 const KEY_PAGES = [["Home", "", "What Sports Content Playbook is and how it works"], ["Content Library", "content-library.html", "Real posts from sports clubs, leagues and brands, filtered by sport, platform, format and performance"],
   ["Pricing", "pricing.html", "Plans and prices"], ["SCP Knowledge Base", "help/", "Guides and answers on how to use Sports Content Playbook"], ["Blog", "blog.html", "Sports social media trends, content ideas and news"], ["Social News", "news.html", "Daily updates from Instagram, TikTok, YouTube, X and AI explained for sports teams"], ["Jobs", "jobs.html", "Job offers in sports digital marketing: social media, content, design, video and partnerships"],
   ["Book a demo", "book-a-call.html", "A 30-minute call with the team"], ["Contact", "contact.html", "How to reach us"]];
@@ -623,7 +632,26 @@ ${KEY_PAGES.map(([t, u, d]) => `- [${t}](${SITE}/${u}): ${d}`).join("\n")}
 ## Blog
 
 ${posts.map((p) => `- [${p.title}](${SITE}/blog/${p.slug}.html): ${p.excerpt}`).join("\n")}
-${help.articles.length ? `\n## SCP Knowledge Base\n\n${help.articles.map((a) => `- [${a.en.title}](${SITE}/help/${a.slug}.html): ${a.en.summary}`).join("\n")}\n` : ""}${news?.length ? `\n## Latest Social News\n\n${news.slice(0, 30).map((n) => `- [${n.title}](${SITE}/news/${n.slug}.html): ${cut(newsDesc(n), 160)}`).join("\n")}\n` : ""}`);
+${help.articles.length ? `\n## SCP Knowledge Base\n\n${help.articles.map((a) => `- [${a.en.title}](${SITE}/help/${a.slug}.html): ${a.en.summary}`).join("\n")}\n` : ""}${news?.length ? `\n## Latest Social News\n\n${news.slice(0, 30).map((n) => `- [${n.title}](${SITE}/news/${n.slug}.html): ${cut(newsDesc(n), 160)}`).join("\n")}\n` : ""}${PLANS.length ? `\n## Plans and prices\n\nPer user, billed monthly or yearly, with a ${PLANS[0].trial_days || 7}-day free trial (${SITE}/pricing.html):\n\n${PLANS.map((p) => `- ${p.name}: €${Number(p.price_month)}/month or €${Number(p.price_year)}/year. ${p.description || ""}`.trim()).join("\n")}\n` : ""}
+## En español
+
+- [Inicio](${SITE}/es/): Ideas de contenido deportivo y herramientas para redes sociales de clubes, ligas y marcas
+- [Precios](${SITE}/es/pricing.html): Planes y precios
+- [Centro de ayuda](${SITE}/es/help/): Guías y respuestas sobre Sports Content Playbook
+- [Blog](${SITE}/es/blog.html): Tendencias, ideas de contenido y noticias de redes sociales deportivas
+- [Social News](${SITE}/es/news.html): Novedades diarias de Instagram, TikTok, YouTube, X e IA para equipos deportivos
+- [Reserva una demo](${SITE}/es/book-a-call.html): Una llamada de 30 minutos con el equipo
+
+${posts.filter((p) => p.es).map((p) => `- [${inEs(p).title}](${SITE}/es/blog/${p.slug}.html): ${inEs(p).excerpt}`).join("\n")}
+${help.articles.filter((a) => a.es?.title).map((a) => `- [${a.es.title}](${SITE}/es/help/${a.slug}.html): ${a.es.summary || ""}`).join("\n")}
+`);
+// llms-full.txt: the whole text of the blog and the Knowledge Base in one file, for AI assistants that read a site at once
+write("llms-full.txt", `# ${ORG.name}: full text
+
+> ${ORG.description}
+
+${posts.map((p) => `## ${p.title}\n\n${SITE}/blog/${p.slug}.html · ${p.date}\n\n${plain(p.body_html || "")}\n`).join("\n")}
+${help.articles.map((a) => `## ${a.en.title}\n\n${SITE}/help/${a.slug}.html\n\n${(a.en.body || []).map((b) => `### ${b.h}\n\n${plain(b.html || "")}`).join("\n\n")}\n`).join("\n")}`);
 
 // ---------- The website's main pages (Admin → SEO → Page check): title and description chosen there (seo.pages), and
 // whatever Google needs that a page lacks — canonical, social preview, WebPage schema — written between SEO-META markers ----------
@@ -635,7 +663,7 @@ for (const [file, name] of Object.entries(MAIN_PAGES)) {
   html = html.replace(/\n?\s*<!-- SEO-META:START -->[\s\S]*?<!-- SEO-META:END -->/, "");
   if (o.title) html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(o.title)}</title>`);
   if (o.description) html = /<meta name="description"[^>]*>/.test(html) ? html.replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${esc(o.description)}">`) : html.replace("</title>", `</title>\n  <meta name="description" content="${esc(o.description)}">`);
-  const head = html.slice(0, html.indexOf("</head>")), has = (re) => re.test(head);
+  const head = html.slice(0, html.indexOf("</head>")).replace(/<!-- PAGE-LD:START -->[\s\S]*?<!-- PAGE-LD:END -->/, ""), has = (re) => re.test(head);   // (PAGE-LD: blog-tools/static-es.mjs)
   const url = `${SITE}/${file === "index.html" ? "" : file}`, title = (head.match(/<title>([\s\S]*?)<\/title>/) || [, ""])[1].trim(), desc = (head.match(/<meta name="description" content="([^"]*)"/) || [, ""])[1];
   const tags = [
     !has(/rel="canonical"/) && `<link rel="canonical" href="${url}">`,
@@ -685,7 +713,7 @@ write("content/latest.json", `${JSON.stringify({
 }, null, 2)}\n`);
 
 // ---------- Sitemap & robots ----------
-const pages = ["", "pricing.html", "blog.html", "news.html", "jobs.html", "book-a-call.html", "contact.html", "signup.html"];
+const pages = ["", "pricing.html", "blog.html", "news.html", "jobs.html", "book-a-call.html", "contact.html", "signup.html", "free-resources.html", "sports-content-calendar.html", "content-criteria.html", "privacy.html", "terms.html", "sla.html"];
 const today = new Date().toISOString().slice(0, 10);
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">

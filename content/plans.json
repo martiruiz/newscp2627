@@ -1,0 +1,26 @@
+[
+  {
+    "key": "library",
+    "name": "Starter",
+    "price_month": "9.00",
+    "price_year": "90.00",
+    "description": "The sports content library: clubs, leagues and competitions, with search and saved boards.",
+    "trial_days": 7
+  },
+  {
+    "key": "library_planner",
+    "name": "Plus",
+    "price_month": "19.00",
+    "price_year": "190.00",
+    "description": "The library plus posts by content creators and the Content Plan.",
+    "trial_days": 7
+  },
+  {
+    "key": "all_access",
+    "name": "Pro",
+    "price_month": "49.00",
+    "price_year": "490.00",
+    "description": "Everything SCP offers: library, AI analysis and Content Plan.",
+    "trial_days": 7
+  }
+]

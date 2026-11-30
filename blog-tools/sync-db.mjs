@@ -76,6 +76,11 @@ if (mode === "export") {
       fs.writeFileSync(path.join(ROOT, "content/top.json"), `${JSON.stringify(top, null, 2)}\n`);
       console.log(`${top.length} top posts of the week exported`);
     } catch (e) { console.log(`Top posts skipped: ${e.message}`); }
+    // the public plans and their prices, for the structured data of the home and pricing (blog-tools/static-es.mjs)
+    try {
+      const plans = await rest("plans?select=key,name,price_month,price_year,description,trial_days&active=eq.true&visibility=eq.public&archived_at=is.null&order=sort");
+      fs.writeFileSync(path.join(ROOT, "content/plans.json"), `${JSON.stringify(plans, null, 2)}\n`);
+    } catch (e) { console.log(`Plans skipped: ${e.message}`); }
     const [seo] = await rest("seo_settings?select=data&id=eq.1");
     fs.writeFileSync(path.join(ROOT, "content/seo.json"), `${JSON.stringify(seo?.data || {}, null, 2)}\n`);
   } catch (e) { if (!missing(e)) throw e; console.log("supabase/seo.sql isn't run yet: news pages and SEO settings skipped."); }

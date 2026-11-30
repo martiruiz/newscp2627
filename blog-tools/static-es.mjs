@@ -103,7 +103,37 @@ function translate(html, lookup) {
   return { html: out, missing: [...missing] };
 }
 
+// ---- structured data of the home and pricing, in each page's own language: the FAQ that is on the page (FAQPage) and
+// the product with the public plans' prices (SoftwareApplication; content/plans.json, from blog-tools/sync-db.mjs) ----
+const LD_PAGES = ["index.html", "pricing.html"];
+const plainText = (h) => decode(h.replace(/<(script|style|svg)[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").replace(/ ([,.;:!?)])/g, "$1").trim();
+function faqs(html) {
+  const a = html.indexOf('data-faq-pane="faq"');
+  if (a < 0) return [];
+  const b = html.indexOf("data-faq-pane=", a + 20);
+  return html.slice(a, b > 0 ? b : undefined).split('<div class="acc-item').slice(1).map((item) => {
+    const q = plainText((item.match(/<span class="faq-q">([\s\S]*?)<\/span>/) || [, ""])[1]);
+    const ans = plainText(item.slice(item.indexOf('class="acc-panel"') + 17).split(/<h3\b/)[0].replace(/^[^>]*>/, ""));
+    return q && ans ? [q, ans] : null;
+  }).filter(Boolean);
+}
+function pageLd(html, lang, { SITE, plans, pricingUrl }) {
+  const desc = decode((html.match(/<meta name="description" content="([^"]*)"/) || [, ""])[1]);
+  const q = faqs(html);
+  const ld = [];
+  if (plans.length) ld.push({ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "Sports Content Playbook", url: `${SITE}/`,
+    applicationCategory: "BusinessApplication", operatingSystem: "Web", inLanguage: lang, description: desc, publisher: { "@id": `${SITE}/#org` },
+    offers: plans.map((p) => ({ "@type": "Offer", name: p.name, price: p.price_month, priceCurrency: "EUR", url: pricingUrl,
+      priceSpecification: { "@type": "UnitPriceSpecification", price: p.price_month, priceCurrency: "EUR", billingDuration: "P1M", referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitText: "user" } } })) });
+  if (q.length) ld.push({ "@context": "https://schema.org", "@type": "FAQPage", inLanguage: lang,
+    mainEntity: q.map(([n, t]) => ({ "@type": "Question", name: n, acceptedAnswer: { "@type": "Answer", text: t } })) });
+  return `<!-- PAGE-LD:START -->\n  <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>\n  <!-- PAGE-LD:END -->`;
+}
+const withLd = (html, block) => html.replace(/\n?\s*<!-- PAGE-LD:START -->[\s\S]*?<!-- PAGE-LD:END -->/, "").replace("</head>", `  ${block}\n</head>`);
+
 export function buildStaticEs({ ROOT, SITE, read, write }) {
+  const plansFile = path.join(ROOT, "content/plans.json");
+  const plans = fs.existsSync(plansFile) ? JSON.parse(fs.readFileSync(plansFile, "utf8")) : [];
   const lookup = dictionary(ROOT);
   const addr = (file, es) => `${SITE}/${es ? "es/" : ""}${file === "index.html" ? "" : file}`;
   const hreflang = (file, canonical) => `<!-- HREFLANG:START -->${canonical ? `\n  <link rel="canonical" href="${addr(file, false)}">` : ""}
@@ -121,6 +151,7 @@ export function buildStaticEs({ ROOT, SITE, read, write }) {
   for (const file of STATIC_ES) {
     let en = read(file).replace(/<html lang="en"[^>]*>/, '<html lang="en" data-page-lang="en">');
     en = withHreflang(en, file);
+    if (LD_PAGES.includes(file)) en = withLd(en, pageLd(en, "en", { SITE, plans, pricingUrl: addr("pricing.html", false) }));
     write(file, en);
     const { html: es0, missing } = translate(en, lookup);
     const here = file === "index.html" ? "es/" : `es/${file}`;
@@ -134,6 +165,10 @@ export function buildStaticEs({ ROOT, SITE, read, write }) {
       // legal pages hold both languages: the Spanish one shows
       .replace(/(<[^>]*data-lang-block="en")(?![^>]*\shidden)([^>]*)>/g, "$1$2 hidden>")
       .replace(/(<[^>]*data-lang-block="es"[^>]*?)\s+hidden(?=[\s>])/g, "$1");
+    // the home's latest posts: the Spanish cards in the page itself (not only in the <template> js/main.js swaps in)
+    const esCards = (es.match(/<!-- HOME-BLOG-ES:START -->([\s\S]*?)<!-- HOME-BLOG-ES:END -->/) || [])[1];
+    if (esCards) es = es.replace(/(<!-- HOME-BLOG:START -->)[\s\S]*?(<!-- HOME-BLOG:END -->)/, (m, a, b) => `${a}${esCards}${b}`);
+    if (LD_PAGES.includes(file)) es = withLd(es, pageLd(es, "es", { SITE, plans, pricingUrl: addr("pricing.html", true) }));
     write(`es/${file}`, es);
     const head = es.slice(0, es.indexOf("</head>"));
     const t = (head.match(/<title>([\s\S]*?)<\/title>/) || [, ""])[1].trim(), d = (head.match(/<meta name="description" content="([^"]*)"/) || [, ""])[1];
