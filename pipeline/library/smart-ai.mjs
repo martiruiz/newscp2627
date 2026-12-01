@@ -1,9 +1,9 @@
 // Smart filters — the AI request for one post (caption + Instagram image) and the parsing of its answer.
 // Shared by smart-classify.mjs (eval, batches). The system prompt is identical for every post and marked for prompt
 // caching, so after the first request it's billed at ~10% (and the Batch API halves everything again).
-import fs from "node:fs";
 import { francAll } from "franc";
 import { AI_CATEGORIES, AI_VALUES, canonicalBrand } from "./taxonomy.mjs";
+import examples from "./smart-examples.json" with { type: "json" };   // imported (not read) so the Edge Function smart-cron can bundle it
 
 export const VERSION = "v7.8-all";
 export const MODEL = process.env.AI_CLASSIFY_MODEL || "claude-haiku-5-5";
@@ -41,12 +41,7 @@ How to use the image: use it ONLY for matchday_graphic (is it a designed graphic
 - language: the language most of the CAPTION's words are written in — ignore any text inside the image, @handles, #hashtags and links (they are not words). Catalan, Basque, Galician, Bosnian, Croatian, Serbian… are in the list: use them, never "Other" for a listed language. A caption made only of emojis, @handles and #hashtags → "Emoji only". Arabic script → "Arabic"; French words → "French"; and so on. "Emoji only" only if the caption has no words at all; "Other" only for a language that is not in the list.`;
 
 // Your criteria: borderline cases you decided in Admin → Smart filters → Compare (library/smart-examples.json)
-const EXAMPLES = (() => {
-  try {
-    const list = JSON.parse(fs.readFileSync(new URL("./smart-examples.json", import.meta.url), "utf8"));
-    return list.map((e, i) => `${i + 1}. [${e.format}] "${e.caption}" → ${Object.entries(e.labels).map(([k, v]) => `${k}: ${Array.isArray(v) ? (v.length ? v.join(", ") : "(empty)") : v || "(empty)"}`).join(" · ")}`).join("\n");
-  } catch { return ""; }
-})();
+const EXAMPLES = examples.map((e, i) => `${i + 1}. [${e.format}] "${e.caption}" → ${Object.entries(e.labels).map(([k, v]) => `${k}: ${Array.isArray(v) ? (v.length ? v.join(", ") : "(empty)") : v || "(empty)"}`).join(" · ")}`).join("\n");
 const SYSTEM_FULL = EXAMPLES ? `${SYSTEM}
 
 Examples of the platform's criteria for borderline cases (only the filters that were in doubt are shown; "(empty)" means the right answer was no label):

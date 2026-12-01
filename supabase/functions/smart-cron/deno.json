@@ -1,0 +1,3 @@
+{
+  "imports": { "franc": "npm:franc@6.2.0" }
+}
