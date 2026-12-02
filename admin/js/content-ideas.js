@@ -252,7 +252,7 @@
     if (error && /gone_at/.test(error.message)) { G = false; ({ count, error } = await flagged(A.db.from("content_ideas").select("id", { count: "exact", head: true }))); }
     if (error || !count) { box.hidden = true; return; }
     box.hidden = false;
-    box.innerHTML = `<span><b>${num(count)} post${count === 1 ? "" : "s"}</b> ${G ? `the platform no longer shows (deleted, private or with embedding switched off). They're still in the Content Library: keep them or delete them.` : `no longer exist${count === 1 ? "s" : ""} on Instagram or Facebook (deleted or made private). They're already hidden from the Content Library.`}</span>
+    box.innerHTML = `<span><b>${num(count)} post${count === 1 ? "" : "s"}</b> ${G ? `the platform no longer shows (deleted, private or with embedding switched off). They're still in the Content Library: keep them or delete them. TikTok, X, Facebook and YouTube posts still missing after 3 days are deleted automatically at night; Instagram ones only by hand.` : `no longer exist${count === 1 ? "s" : ""} on Instagram or Facebook (deleted or made private). They're already hidden from the Content Library.`}</span>
       <span class="brk-btns"><button class="btn btn-sm" type="button" data-review-broken>Review</button>
       <button class="btn btn-danger btn-sm" type="button" data-delete-broken>${icon("trash")}Delete all</button></span>
       <div class="brk-list" hidden data-broken-list></div>`;
@@ -465,7 +465,11 @@
       if (!b) { const row = e.target.closest(".brk-row"); if (row && !e.target.closest("a")) preview(row); return; }
       const holder = b.closest("[data-id]"), id = holder.dataset.id;
       const q = A.db.from("content_ideas");
-      const { error: e2 } = b.matches("[data-keep]") ? await q.update(G ? { unavailable_at: null, gone_at: null } : { unavailable_at: null }).eq("id", Number(id)) : await q.delete().eq("id", Number(id));
+      // Keep: never deleted by the night recheck either (gone_ok_at, supabase/gone-auto-delete.sql; without it, as before)
+      const keep = (extra) => A.db.from("content_ideas").update(G ? { unavailable_at: null, gone_at: null, ...extra } : { unavailable_at: null }).eq("id", Number(id));
+      let e2;
+      if (b.matches("[data-keep]")) { ({ error: e2 } = await keep({ gone_ok_at: new Date().toISOString() })); if (e2 && /gone_ok_at/.test(e2.message)) ({ error: e2 } = await keep({})); }
+      else ({ error: e2 } = await q.delete().eq("id", Number(id)));
       if (e2) return A.toast(A.errMsg(e2), "err");
       $$(`[data-id="${id}"]`, box).forEach((el) => el.remove());
       gone++; count--; redrawPagers();

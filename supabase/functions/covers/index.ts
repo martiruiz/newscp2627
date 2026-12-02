@@ -166,6 +166,25 @@ function imageSize(b: Uint8Array): { width: number; height: number } | null {
   return null;
 }
 
+// a flagged post looked at again (supabase/gone-auto-delete.sql): { gone } only when the platform says so plainly, its
+// image when it's there again, null when unsure. Never Instagram (its embed answers the same for a deleted post and for an
+// account with embedding switched off) nor LinkedIn.
+async function recheck(url: string): Promise<{ gone?: boolean; image?: string } | null> {
+  if (/instagram\.com|linkedin\.com/.test(url)) return null;
+  if (/facebook\.com\//.test(url)) {   // the same test as fb-shape
+    const video = /\/(reel|videos?)\//.test(url);
+    const html = await page(`https://www.facebook.com/plugins/${video ? "video" : "post"}.php?href=${encodeURIComponent(url)}&show_text=false&width=500`);
+    if (/This Facebook post is no longer available|Video Unavailable/.test(html)) return { gone: true };
+    if (!html) return null;
+  } else if (/youtube\.com|youtu\.be/.test(url)) {   // 404: the video isn't there (401/403, private or not embeddable: unsure)
+    const r = await net(`https://www.youtube.com/oembed?format=json&url=${encodeURIComponent(url)}`).catch(() => null);
+    if (r?.status === 404) return { gone: true };
+    if (!r?.ok) return null;
+  }
+  const c = await coverFor(url);   // TikTok and X answer "removed" themselves
+  return c?.broken ? { gone: true } : c?.image ? { image: c.image } : /facebook\.com|youtube\.com|youtu\.be/.test(url) ? {} : null;
+}
+
 // download → Storage "covers/{id/1000}/{id}.{ext}" → public URL (and its size)
 async function store(id: number, imageUrl: string) {
   // the platforms' image servers sometimes refuse or drop a request from a server: up to 3 tries, 1 s and 3 s apart
@@ -201,7 +220,44 @@ Deno.serve(async (req) => {
   const secret = req.headers.get("x-cron-secret") || "";   // the vault secret "cron_secret", checked against the vault itself (as views-cron)
   const cron = !!secret && (await rest("rpc/cron_secret_ok", { method: "POST", body: JSON.stringify({ p_secret: secret }) }).catch(() => false)) === true;
   if (!cron && !(await superadmin(req))) return json({ error: "Only superadmins" }, 403);
-  const { ids, meta, queue, backlog, media } = await req.json().catch(() => ({ ids: [] }));
+  const { ids, meta, queue, backlog, media, gone, dry } = await req.json().catch(() => ({ ids: [] }));
+  // gone: the night recheck of the posts flagged as unavailable more than 3 days ago (pg_cron "scp-gone",
+  // supabase/gone-auto-delete.sql). Still there → unflagged, with its cover. "Not there" on two different nights →
+  // deleted (a copy of its link goes to gone_deleted). Unsure → left as it is. dry: true (superadmins) only says what it would do.
+  if (gone) {
+    const t0 = Date.now();
+    const out = { checked: 0, back: 0, missed: 0, deleted: 0, unsure: 0, would: [] as { id: number; url: string; verdict: string }[] };
+    while (Date.now() - t0 < 45000) {
+      const rows = (dry
+        ? await rest("rpc/gone_candidates", { method: "POST", body: JSON.stringify({ p_n: 20, p_offset: out.checked }) })
+        : await rest("rpc/claim_gone_checks", { method: "POST", body: JSON.stringify({ p_n: 10 }) })) as { id: number; url: string; gone_misses: number; title?: string }[] || [];
+      if (!rows.length) break;
+      await pool(rows, 3, async (p) => {
+        out.checked++;
+        const r = await recheck(p.url || "").catch(() => null);
+        const verdict = r?.gone ? (p.gone_misses >= 1 ? "delete" : "miss") : r ? "back" : "unsure";
+        if (dry) { out.would.push({ id: p.id, url: p.url, verdict }); return; }
+        if (verdict === "delete") {
+          await rest("gone_deleted", { method: "POST", headers: { Prefer: "resolution=ignore-duplicates" }, body: JSON.stringify({ id: p.id, url: p.url, title: p.title ?? null }) });
+          await rest(`content_ideas?id=eq.${p.id}&cover_url=is.null&gone_ok_at=is.null`, { method: "DELETE" });
+          out.deleted++;
+        } else if (verdict === "miss") {
+          await rest(`content_ideas?id=eq.${p.id}`, { method: "PATCH", body: JSON.stringify({ gone_misses: 1 }) });
+          out.missed++;
+        } else if (verdict === "back") {
+          const now = new Date().toISOString();
+          const yt = /youtube\.com|youtu\.be/.test(p.url || "");
+          const st = r?.image ? (yt ? { url: r.image } : await store(p.id, r.image).catch(() => null)) : null;
+          await rest(`content_ideas?id=eq.${p.id}`, { method: "PATCH", body: JSON.stringify({ gone_at: null, unavailable_at: null, gone_misses: 0,
+            ...(st?.url ? { cover_url: yt ? st.url : `${st.url}?v=${Date.now().toString(36)}`, cover_at: now } : {}) }) });
+          out.back++;
+        } else out.unsure++;
+        await sleep(300);
+      });
+      if (dry && out.checked >= 60) break;
+    }
+    return json({ ...out, would: dry ? out.would : undefined, secs: Math.round((Date.now() - t0) / 1000) });
+  }
   // the post's video (or image) itself, streamed to Admin, which takes the first frame (up to 60 MB)
   if (media) {
     const [p] = await rest(`content_ideas?select=url&id=eq.${Number(media)}`).catch(() => []);
