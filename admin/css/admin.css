@@ -2121,6 +2121,13 @@ tr[data-row].is-open td:first-child { box-shadow: inset 3px 0 0 var(--accent, #f
 .notice-broken .brk-cv-msg:empty { display: none; }
 .notice-broken .brk-cv-msg.is-bad { color: #ff8a8a; }
 @media (max-width: 760px) { .notice-broken .brk-cv { grid-template-columns: 1fr; } }
+/* the review list in pages of 300, with "Retry covers on this page" */
+.notice-broken .brk-pager { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 4px 2px; font-size: 12.5px; color: var(--muted); }
+.notice-broken .brk-pager:first-child { position: sticky; top: 0; z-index: 1; padding: 6px 4px; background: var(--panel, #241a33); border-radius: 8px; }
+.notice-broken .brk-pager .btn svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.notice-broken .brk-pager-msg { color: var(--text); }
+.notice-broken .brk-acts .btn.is-busy svg { animation: brk-spin .9s linear infinite; }
+@keyframes brk-spin { to { transform: rotate(360deg); } }
 
 /* My Club → "Scrape" inside the chip of an Instagram account with no posts yet */
 .mcl-acc:has(.mcl-scrape) { padding-right: 4px; }

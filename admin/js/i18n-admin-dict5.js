@@ -864,4 +864,18 @@ window.SCPA_DICT = Object.assign(window.SCPA_DICT || {}, {
   "E-mail changed, but the sign-in e-mail couldn't go out: {a}": ["Email cambiado, pero el email de acceso no se ha podido enviar: {a}", "Correu canviat, però el correu d'accés no s'ha pogut enviar: {a}"],
   "Another account already uses this e-mail": ["Otra cuenta ya usa este email", "Un altre compte ja fa servir aquest correu"],
   "Supabase's e-mail limit was reached: wait a few minutes and try again.": ["Se ha llegado al límite de emails de Supabase: espera unos minutos y vuelve a intentarlo.", "S'ha arribat al límit de correus de Supabase: espera uns minuts i torna-ho a provar."],
+  // Content ideas → posts the platform no longer shows: pages and "Retry cover"
+  "Retry cover": ["Reintentar portada", "Reintenta la portada"],
+  "Look for its cover again on the platform": ["Volver a buscar su portada en la plataforma", "Torna a buscar-ne la portada a la plataforma"],
+  "Retry covers on this page": ["Reintentar las portadas de esta página", "Reintenta les portades d'aquesta pàgina"],
+  "Next →": ["Siguiente →", "Següent →"],
+  "Page {a} of {b} · {c}–{d} of {e}": ["Página {a} de {b} · {c}–{d} de {e}", "Pàgina {a} de {b} · {c}–{d} de {e}"],
+  "Cover found.": ["Portada encontrada.", "Portada trobada."],
+  "The platform says the post is gone or private.": ["La plataforma dice que el post ya no existe o es privado.", "La plataforma diu que el post ja no existeix o és privat."],
+  "No image found on the platform (it may be blocking us).": ["No se ha encontrado la imagen en la plataforma (puede que nos esté bloqueando).", "No s'ha trobat la imatge a la plataforma (potser ens està bloquejant)."],
+  "No posts without cover on this page.": ["No hay posts sin portada en esta página.", "No hi ha posts sense portada en aquesta pàgina."],
+  "Retrying covers… {a} / {b} · {c} found": ["Reintentando portadas… {a} / {b} · {c} encontradas", "Reintentant portades… {a} / {b} · {c} trobades"],
+  "Done: {a} of {b} covers found.": ["Hecho: {a} de {b} portadas encontradas.", "Fet: {a} de {b} portades trobades."],
+  "Stopped: {a} of {b} covers found.": ["Parado: {a} de {b} portadas encontradas.", "Aturat: {a} de {b} portades trobades."],
+  "Stop": ["Parar", "Atura"],
 });

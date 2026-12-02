@@ -261,17 +261,41 @@
     const posts = new Map();
     const when = (d) => (d ? new Date(d).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) : "");
     const IMG = `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg>`;
-    const acts = `<span class="brk-acts"><button class="btn btn-sm" type="button" data-cover title="Add its cover">${IMG}Cover</button><button class="btn btn-sm" type="button" data-keep>${icon(G ? "check" : "undo")}${G ? "Keep" : "Recover"}</button><button class="btn btn-danger btn-sm" type="button" data-del aria-label="Delete">${icon("trash")}</button></span>`;
-    $("[data-review-broken]", box).addEventListener("click", async () => {
+    const RETRY = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 4v5h-5"/></svg>`;
+    const acts = `<span class="brk-acts"><button class="btn btn-sm" type="button" data-retry title="Look for its cover again on the platform">${RETRY}Retry cover</button><button class="btn btn-sm" type="button" data-cover title="Add its cover">${IMG}Cover</button><button class="btn btn-sm" type="button" data-keep>${icon(G ? "check" : "undo")}${G ? "Keep" : "Recover"}</button><button class="btn btn-danger btn-sm" type="button" data-del aria-label="Delete">${icon("trash")}</button></span>`;
+    // in pages of 300, newest first. offset: where this page starts; a post kept or deleted here leaves the list, so the
+    // next page starts that many posts earlier (none is skipped)
+    const PAGE = 300;
+    let offset = 0, shown = 0, gone = 0, pageIds = [], stop = null;
+    const pager = (top) => {
+      const pages = Math.max(1, Math.ceil(count / PAGE)), at = Math.min(pages, Math.floor(offset / PAGE) + 1);
+      return `<div class="brk-pager">
+          <button class="btn btn-sm" type="button" data-page="prev"${offset > 0 ? "" : " disabled"}>← Previous</button>
+          <span>Page ${num(at)} of ${num(pages)} · ${num(offset + 1)}–${num(offset + shown)} of ${num(count)}</span>
+          <button class="btn btn-sm" type="button" data-page="next"${offset + shown - gone < count ? "" : " disabled"}>Next →</button>
+          ${top ? `<button class="btn btn-sm" type="button" data-retry-page>${RETRY}Retry covers on this page</button><span class="brk-pager-msg" data-retry-msg></span>` : ""}</div>`;
+    };
+    async function showPage(from) {
       const list = $("[data-broken-list]", box);
-      if (!list.hidden) { list.hidden = true; return; }
-      const { data } = await flagged(A.db.from("content_ideas").select(`id,title,url,account,account_platform,cover_url,published_at,unavailable_at${G ? ",gone_at" : ""}`)).order(G ? "gone_at" : "unavailable_at", { ascending: false, nullsFirst: false }).limit(300);
-      (data || []).forEach((p) => posts.set(String(p.id), p));
-      list.innerHTML = (data || []).map((p) => `<div class="brk-row" data-id="${p.id}" role="button" tabindex="0" aria-expanded="false">
+      stop?.(); offset = Math.max(0, from); gone = 0;
+      list.innerHTML = `<p class="muted"><span class="spinner sm"></span> Loading…</p>`;
+      list.hidden = false;
+      const { data, error } = await flagged(A.db.from("content_ideas").select(`id,title,url,account,account_platform,cover_url,published_at,unavailable_at${G ? ",gone_at" : ""}`))
+        .order(G ? "gone_at" : "unavailable_at", { ascending: false, nullsFirst: false }).order("id", { ascending: false }).range(offset, offset + PAGE - 1);
+      if (error) { list.innerHTML = `<p class="error-text">${esc(A.errMsg(error))}</p>`; return; }
+      shown = data.length; pageIds = data.map((p) => p.id);
+      data.forEach((p) => posts.set(String(p.id), p));
+      list.innerHTML = pager(true) + data.map((p) => `<div class="brk-row" data-id="${p.id}" role="button" tabindex="0" aria-expanded="false">
           <span class="brk-th"${p.cover_url ? ` style="background-image:url('${esc(p.cover_url)}')"` : ""}></span>
           <span class="brk-tx"><b>${esc(p.title || p.url)}</b><small>${esc([p.account, p.account_platform, when(p.published_at)].filter(Boolean).join(" · "))}</small></span>${acts}</div>`).join("")
-        + (count > 300 ? `<small>Showing the latest 300 of ${num(count)}.</small>` : "");
-      list.hidden = false;
+        + (count > PAGE ? pager(false) : "");
+      list.scrollTop = 0;
+    }
+    const redrawPagers = () => { const msg = $("[data-retry-msg]", box)?.outerHTML; $$(".brk-pager", box).forEach((el, i) => { el.outerHTML = pager(i === 0); }); if (msg) $("[data-retry-msg]", box).outerHTML = msg; };
+    $("[data-review-broken]", box).addEventListener("click", async () => {
+      const list = $("[data-broken-list]", box);
+      if (!list.hidden) { stop?.(); list.hidden = true; return; }
+      showPage(0);
     });
     const preview = (row) => {
       const open = row.nextElementSibling?.matches(".brk-pv");
@@ -329,22 +353,58 @@
         cvMsg(id, G ? "Cover added." : "Cover added. Press Recover to show the post in the library again.");
       } catch (err) { cvMsg(id, A.errMsg(err), true); }
     }
-    // the platform again (same function as the import): found → cover saved; gone → stays hidden
+    // the platform again (same function as the import, up to 12 posts a call): found → cover saved; gone → stays flagged
+    async function coversCall(ids) {
+      // a post already tried (cover_at) is skipped by the function (claim_cover_jobs): it's put back in line first
+      const { error } = await A.db.from("content_ideas").update({ cover_at: null, cover_claimed_at: null }).in("id", ids).is("cover_url", null);
+      if (error) throw error;
+      const cfg = window.SCP_CONFIG || {};
+      const session = (await A.db.auth.getSession()).data.session;
+      const r = await fetch(`${cfg.supabaseUrl}/functions/v1/covers`, { method: "POST", headers: { "Content-Type": "application/json", apikey: cfg.supabaseAnonKey, Authorization: `Bearer ${session?.access_token}` }, body: JSON.stringify({ ids }) }).catch(() => null);
+      const d = r ? await r.json().catch(() => ({})) : {};
+      if (!r?.ok) throw new Error(d.error || "The covers function didn't answer.");
+      if (d.done) {   // the covers found: shown on their rows
+        const { data } = await A.db.from("content_ideas").select("id,cover_url").in("id", ids).not("cover_url", "is", null);
+        (data || []).forEach((x) => setRowCover(x.id, x.cover_url));
+      }
+      return d;
+    }
     async function findCover(id, btn) {
       btn.disabled = true; cvMsg(id, "Looking for it…");
       try {
-        const cfg = window.SCP_CONFIG || {};
-        const session = (await A.db.auth.getSession()).data.session;
-        const r = await fetch(`${cfg.supabaseUrl}/functions/v1/covers`, { method: "POST", headers: { "Content-Type": "application/json", apikey: cfg.supabaseAnonKey, Authorization: `Bearer ${session?.access_token}` }, body: JSON.stringify({ ids: [id] }) }).catch(() => null);
-        const d = r ? await r.json().catch(() => ({})) : {};
-        if (!r?.ok) throw new Error(d.error || "The covers function didn't answer.");
-        if (d.done) {
-          const { data } = await A.db.from("content_ideas").select("cover_url").eq("id", id).single();
-          if (data?.cover_url) setRowCover(id, data.cover_url);
-          cvMsg(id, G ? "Found it: the post exists and its cover is saved." : "Found it: the post exists and its cover is saved. Press Recover to show it in the library again.");
-        } else cvMsg(id, d.removed ? "The platform says the post is gone or private. Upload an image if you know it's there." : "No image found on the platform (it may be blocking us). Upload an image instead.", true);
+        const d = await coversCall([id]);
+        if (d.done) cvMsg(id, G ? "Found it: the post exists and its cover is saved." : "Found it: the post exists and its cover is saved. Press Recover to show it in the library again.");
+        else cvMsg(id, d.removed ? "The platform says the post is gone or private. Upload an image if you know it's there." : "No image found on the platform (it may be blocking us). Upload an image instead.", true);
       } catch (err) { cvMsg(id, A.errMsg(err), true); }
       btn.disabled = false;
+    }
+    // "Retry cover" on a row: the same search, the answer in a toast
+    async function retryOne(id, btn) {
+      btn.disabled = true; btn.classList.add("is-busy");
+      try {
+        const d = await coversCall([id]);
+        A.toast(d.done ? "Cover found." : d.removed ? "The platform says the post is gone or private." : "No image found on the platform (it may be blocking us).", d.done ? undefined : "err");
+      } catch (err) { A.toast(A.errMsg(err), "err"); }
+      btn.disabled = false; btn.classList.remove("is-busy");
+    }
+    // "Retry covers on this page": the page's posts without a cover, 12 per call, one call at a time; it can be stopped
+    async function retryPage(btn) {
+      const msg = (t) => { const el = $("[data-retry-msg]", box); if (el) el.textContent = t; };
+      if (stop) return stop();
+      const ids = pageIds.filter((id) => posts.has(String(id)) && !posts.get(String(id)).cover_url);
+      if (!ids.length) return msg("No posts without cover on this page.");
+      let cancel = false, found = 0, tried = 0;
+      stop = () => { cancel = true; };
+      btn.innerHTML = `Stop`;
+      for (const part of A.chunk(ids, 12)) {
+        if (cancel) break;
+        msg(`Retrying covers… ${num(tried)} / ${num(ids.length)} · ${num(found)} found`);
+        try { found += (await coversCall(part)).done || 0; } catch (err) { msg(A.errMsg(err)); break; }
+        tried += part.length;
+      }
+      stop = null;
+      if ($("[data-retry-page]", box) === btn) btn.innerHTML = `${RETRY}Retry covers on this page`;
+      msg(`${cancel ? "Stopped" : "Done"}: ${num(found)} of ${num(tried)} covers found.`);
     }
     box.addEventListener("change", (e) => { if (e.target.matches("[data-cv-file]")) { const id = Number(e.target.closest(".brk-cv").dataset.id); uploadCover(id, e.target.files[0]); e.target.value = ""; } });
     box.addEventListener("dragover", (e) => { const d = e.target.closest?.("[data-cv-drop]"); if (d) { e.preventDefault(); d.classList.add("is-over"); } });
@@ -358,6 +418,12 @@
       e.preventDefault(); uploadCover(Number(cvBox.dataset.id), f);
     };
     $("[data-broken-list]", box).addEventListener("click", async (e) => {
+      const pg = e.target.closest("[data-page]");
+      if (pg) return showPage(pg.dataset.page === "next" ? offset + shown - gone : offset - PAGE);
+      const rp = e.target.closest("[data-retry-page]");
+      if (rp) return retryPage(rp);
+      const rt = e.target.closest("[data-retry]");
+      if (rt) return retryOne(Number(rt.closest("[data-id]").dataset.id), rt);
       const find = e.target.closest("[data-cv-find]");
       if (find) return findCover(Number(find.closest(".brk-cv").dataset.id), find);
       if (e.target.closest(".brk-cv")) return;
@@ -370,6 +436,7 @@
       const { error: e2 } = b.matches("[data-keep]") ? await q.update(G ? { unavailable_at: null, gone_at: null } : { unavailable_at: null }).eq("id", Number(id)) : await q.delete().eq("id", Number(id));
       if (e2) return A.toast(A.errMsg(e2), "err");
       $$(`[data-id="${id}"]`, box).forEach((el) => el.remove());
+      gone++; count--; redrawPagers();
       A.toast(b.matches("[data-keep]") ? (G ? "Kept: no longer flagged." : "Back in the Content Library.") : "Post deleted.");
       A.resetCatalog();
     });
