@@ -261,8 +261,8 @@
     const posts = new Map();
     const when = (d) => (d ? new Date(d).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) : "");
     const IMG = `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg>`;
-    const RETRY = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 4v5h-5"/></svg>`;
-    const acts = `<span class="brk-acts"><button class="btn btn-sm" type="button" data-retry title="Look for its cover again on the platform">${RETRY}Retry cover</button><button class="btn btn-sm" type="button" data-cover title="Add its cover">${IMG}Cover</button><button class="btn btn-sm" type="button" data-keep>${icon(G ? "check" : "undo")}${G ? "Keep" : "Recover"}</button><button class="btn btn-danger btn-sm" type="button" data-del aria-label="Delete">${icon("trash")}</button></span>`;
+    const FRAME = `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="m17 10 5-3v10l-5-3"/></svg>`;
+    const acts = `<span class="brk-acts"><button class="btn btn-sm" type="button" data-retry title="Take the first frame of the post's video (or its first image) and save it as the cover">${FRAME}Video frame</button><button class="btn btn-sm" type="button" data-cover title="Add its cover">${IMG}Cover</button><button class="btn btn-sm" type="button" data-keep>${icon(G ? "check" : "undo")}${G ? "Keep" : "Recover"}</button><button class="btn btn-danger btn-sm" type="button" data-del aria-label="Delete">${icon("trash")}</button></span>`;
     // in pages of 300, newest first. offset: where this page starts; a post kept or deleted here leaves the list, so the
     // next page starts that many posts earlier (none is skipped)
     const PAGE = 300;
@@ -273,7 +273,7 @@
           <button class="btn btn-sm" type="button" data-page="prev"${offset > 0 ? "" : " disabled"}>← Previous</button>
           <span>Page ${num(at)} of ${num(pages)} · ${num(offset + 1)}–${num(offset + shown)} of ${num(count)}</span>
           <button class="btn btn-sm" type="button" data-page="next"${offset + shown - gone < count ? "" : " disabled"}>Next →</button>
-          ${top ? `<button class="btn btn-sm" type="button" data-retry-page>${RETRY}Retry covers on this page</button><span class="brk-pager-msg" data-retry-msg></span>` : ""}</div>`;
+          ${top ? `<button class="btn btn-sm" type="button" data-retry-page title="The first frame of each video (or its first image) as the cover, for the posts of this page without one">${FRAME}Video frames on this page</button><span class="brk-pager-msg" data-retry-msg></span>` : ""}</div>`;
     };
     async function showPage(from) {
       const list = $("[data-broken-list]", box);
@@ -337,10 +337,17 @@
       cvMsg(id, "Uploading…");
       try {
         const img = await new Promise((ok, ko) => { const i = new Image(); i.onload = () => ok(i); i.onerror = ko; i.src = URL.createObjectURL(file); });
-        const k = Math.min(1, 1080 / img.naturalWidth), cv = document.createElement("canvas");
-        cv.width = Math.round(img.naturalWidth * k); cv.height = Math.round(img.naturalHeight * k);
-        cv.getContext("2d").drawImage(img, 0, 0, cv.width, cv.height);
+        await saveCover(id, img, img.naturalWidth, img.naturalHeight);
         URL.revokeObjectURL(img.src);
+        cvMsg(id, G ? "Cover added." : "Cover added. Press Recover to show the post in the library again.");
+      } catch (err) { cvMsg(id, A.errMsg(err), true); }
+    }
+    // a picture (an image or a video's frame) → JPEG (max 1080 px wide) → Storage → the post's cover and shape
+    async function saveCover(id, src, w, h) {
+        if (!w || !h) throw new Error("The image is empty.");
+        const k = Math.min(1, 1080 / w), cv = document.createElement("canvas");
+        cv.width = Math.round(w * k); cv.height = Math.round(h * k);
+        cv.getContext("2d").drawImage(src, 0, 0, cv.width, cv.height);
         const blob = await new Promise((ok) => cv.toBlob(ok, "image/jpeg", 0.85));
         const path = `${Math.floor(id / 1000)}/${id}-m.jpg`;
         const up = await A.db.storage.from("covers").upload(path, blob, { contentType: "image/jpeg", upsert: true, cacheControl: "31536000" });
@@ -350,8 +357,34 @@
         if (error) throw error;
         await A.db.rpc("apply_media_shape", { p_rows: [{ id, width: cv.width, height: cv.height }] }).catch(() => {});
         setRowCover(id, url);
-        cvMsg(id, G ? "Cover added." : "Cover added. Press Recover to show the post in the library again.");
-      } catch (err) { cvMsg(id, A.errMsg(err), true); }
+    }
+    // the post's video from its platform (Edge Function "covers", { media }) → its first frame → the cover. A post without
+    // a video gives its first image. → "ok" | "removed" | "none"
+    async function frameCover(id) {
+      const cfg = window.SCP_CONFIG || {};
+      const session = (await A.db.auth.getSession()).data.session;
+      const r = await fetch(`${cfg.supabaseUrl}/functions/v1/covers`, { method: "POST", headers: { "Content-Type": "application/json", apikey: cfg.supabaseAnonKey, Authorization: `Bearer ${session?.access_token}` }, body: JSON.stringify({ media: id }) }).catch(() => null);
+      if (!r) throw new Error("The covers function didn't answer.");
+      if (!r.ok) {
+        const d = await r.json().catch(() => ({}));
+        if (d.removed) return "removed";
+        if (d.none || r.status === 404) return "none";
+        throw new Error(d.error || `covers: ${r.status}`);
+      }
+      const blob = await r.blob(), src = URL.createObjectURL(blob);
+      try {
+        if (/^image\//.test(blob.type)) {
+          const img = await new Promise((ok, ko) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ko(new Error("The image couldn't be read.")); i.src = src; });
+          await saveCover(id, img, img.naturalWidth, img.naturalHeight);
+        } else {
+          const v = document.createElement("video");
+          v.muted = true; v.playsInline = true; v.preload = "auto";
+          await new Promise((ok, ko) => { v.onloadeddata = ok; v.onerror = () => ko(new Error("The video couldn't be read.")); v.src = src; });
+          await new Promise((ok) => { v.onseeked = ok; v.currentTime = 0.05; });   // the first frame (0 s can be still empty)
+          await saveCover(id, v, v.videoWidth, v.videoHeight);
+        }
+      } finally { URL.revokeObjectURL(src); }
+      return "ok";
     }
     // the platform again (same function as the import, up to 12 posts a call): found → cover saved; gone → stays flagged
     async function coversCall(ids) {
@@ -378,16 +411,15 @@
       } catch (err) { cvMsg(id, A.errMsg(err), true); }
       btn.disabled = false;
     }
-    // "Retry cover" on a row: the same search, the answer in a toast
+    // "Video frame" on a row: the first frame of the post's video (or its first image) as the cover, the answer in a toast
+    const FRAME_MSG = { ok: "Cover saved from the video's first frame.", removed: "The platform says the post is gone or private.", none: "No video or image found on the platform (it may be blocking us)." };
     async function retryOne(id, btn) {
       btn.disabled = true; btn.classList.add("is-busy");
-      try {
-        const d = await coversCall([id]);
-        A.toast(d.done ? "Cover found." : d.removed ? "The platform says the post is gone or private." : "No image found on the platform (it may be blocking us).", d.done ? undefined : "err");
-      } catch (err) { A.toast(A.errMsg(err), "err"); }
+      try { const res = await frameCover(id); A.toast(FRAME_MSG[res], res === "ok" ? undefined : "err"); }
+      catch (err) { A.toast(A.errMsg(err), "err"); }
       btn.disabled = false; btn.classList.remove("is-busy");
     }
-    // "Retry covers on this page": the page's posts without a cover, 12 per call, one call at a time; it can be stopped
+    // "Video frames on this page": the page's posts without a cover, one at a time; it can be stopped
     async function retryPage(btn) {
       const msg = (t) => { const el = $("[data-retry-msg]", box); if (el) el.textContent = t; };
       if (stop) return stop();
@@ -396,15 +428,15 @@
       let cancel = false, found = 0, tried = 0;
       stop = () => { cancel = true; };
       btn.innerHTML = `Stop`;
-      for (const part of A.chunk(ids, 12)) {
+      for (const id of ids) {
         if (cancel) break;
-        msg(`Retrying covers… ${num(tried)} / ${num(ids.length)} · ${num(found)} found`);
-        try { found += (await coversCall(part)).done || 0; } catch (err) { msg(A.errMsg(err)); break; }
-        tried += part.length;
+        msg(`Taking video frames… ${num(tried)} / ${num(ids.length)} · ${num(found)} saved`);
+        try { if ((await frameCover(id)) === "ok") found++; } catch { /* this one can't be read: the next */ }
+        tried++;
       }
       stop = null;
-      if ($("[data-retry-page]", box) === btn) btn.innerHTML = `${RETRY}Retry covers on this page`;
-      msg(`${cancel ? "Stopped" : "Done"}: ${num(found)} of ${num(tried)} covers found.`);
+      if ($("[data-retry-page]", box) === btn) btn.innerHTML = `${FRAME}Video frames on this page`;
+      msg(`${cancel ? "Stopped" : "Done"}: ${num(found)} of ${num(tried)} covers saved.`);
     }
     box.addEventListener("change", (e) => { if (e.target.matches("[data-cv-file]")) { const id = Number(e.target.closest(".brk-cv").dataset.id); uploadCover(id, e.target.files[0]); e.target.value = ""; } });
     box.addEventListener("dragover", (e) => { const d = e.target.closest?.("[data-cv-drop]"); if (d) { e.preventDefault(); d.classList.add("is-over"); } });

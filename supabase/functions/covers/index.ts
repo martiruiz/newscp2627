@@ -5,6 +5,8 @@
 // A post imported with its image link from the scraping (content_ideas.cover_source, supabase/import-cover-source.sql)
 // takes that image first, without asking the platform (6 at a time); the others ask their platform (3 at a time).
 // Instagram's extra data (type, size, length, views) from the post's page: POST { ids, meta: true }, a separate pass.
+// POST { media: id } → the post's video (or, without one, its first image) as it is, for Admin → Content ideas to take the
+// video's first frame as the cover in the browser (no video tools here). Only the post's own media, never another address.
 // SUPABASE_URL, SUPABASE_ANON_KEY and SUPABASE_SERVICE_ROLE_KEY are provided by Supabase; the every-minute run carries the vault's cron_secret.
 const env = (k: string) => Deno.env.get(k) ?? "";
 const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "authorization, apikey, content-type", "Access-Control-Allow-Methods": "POST, OPTIONS" };
@@ -113,6 +115,35 @@ async function coverFor(url: string): Promise<Cover> {
   return null;
 }
 
+// the video of a post (the smallest MP4 that's there) or, without one, its image: { video } | { image } | { broken } | null
+const unjson = (s?: string) => s?.replace(/\\+\//g, "/").replace(/\\+u0026/g, "&").replace(/\\u0025/g, "%");
+async function mediaFor(url: string): Promise<{ video?: string; image?: string; broken?: boolean } | null> {
+  let m;
+  if ((m = /instagram\.com\/(?:[\w.]+\/)?(p|reel|tv)\/([\w-]+)/.exec(url))) {
+    const html = await page(`https://www.instagram.com/${m[1]}/${m[2]}/embed/captioned/`);
+    if (html.includes("may be broken")) return { broken: true };
+    const video = unjson(/video_url\\*"\s*:\s*\\*"(https:.*?)\\*"/.exec(html)?.[1]);
+    if (video) return { video };
+  }
+  if ((m = /(?:twitter|x)\.com\/[^/]+\/status\/(\d+)/.exec(url))) {
+    const token = ((Number(m[1]) / 1e15) * Math.PI).toString(36).replace(/(0+|\.)/g, "");
+    const r = await net(`https://cdn.syndication.twimg.com/tweet-result?id=${m[1]}&token=${token}&lang=en`).catch(() => null);
+    if (r?.status === 404) return { broken: true };
+    const j = r?.ok ? await r.json().catch(() => null) : null;
+    const mp4 = ((j?.mediaDetails || [])[0]?.video_info?.variants || []).filter((v: { content_type: string }) => v.content_type === "video/mp4")
+      .sort((a: { bitrate?: number }, b: { bitrate?: number }) => (a.bitrate || 0) - (b.bitrate || 0))[0];
+    if (mp4?.url) return { video: mp4.url };
+  }
+  if (/facebook\.com\/.*\/(reel|videos?)\/|fb\.watch/.test(url)) {
+    const html = await page(`https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(url)}&show_text=false&width=500`);
+    const video = unjson(/"(?:browser_native_sd_url|playable_url|sd_src(?:_no_ratelimit)?)\\?"\s*:\s*\\?"(https:[^"]+?)\\?"/.exec(html)?.[1]);
+    if (video) return { video: amp(video) };
+  }
+  const c = await coverFor(url).catch(() => null);   // no video: the image the covers already use (Instagram's first one)
+  return c?.broken ? { broken: true } : c?.image ? { image: c.image } : null;
+}
+const MEDIA_HOST = /(^|\.)(cdninstagram\.com|fbcdn\.net|twimg\.com|tiktokcdn(-\w+)?\.com|ytimg\.com|licdn\.com)$/;
+
 // width / height of a JPEG, PNG or WebP from its bytes (Facebook doesn't give the shape: the cover does)
 function imageSize(b: Uint8Array): { width: number; height: number } | null {
   const dv = new DataView(b.buffer, b.byteOffset, b.byteLength), str = (i: number, n: number) => String.fromCharCode(...b.subarray(i, i + n));
@@ -170,7 +201,20 @@ Deno.serve(async (req) => {
   const secret = req.headers.get("x-cron-secret") || "";   // the vault secret "cron_secret", checked against the vault itself (as views-cron)
   const cron = !!secret && (await rest("rpc/cron_secret_ok", { method: "POST", body: JSON.stringify({ p_secret: secret }) }).catch(() => false)) === true;
   if (!cron && !(await superadmin(req))) return json({ error: "Only superadmins" }, 403);
-  const { ids, meta, queue, backlog } = await req.json().catch(() => ({ ids: [] }));
+  const { ids, meta, queue, backlog, media } = await req.json().catch(() => ({ ids: [] }));
+  // the post's video (or image) itself, streamed to Admin, which takes the first frame (up to 60 MB)
+  if (media) {
+    const [p] = await rest(`content_ideas?select=url&id=eq.${Number(media)}`).catch(() => []);
+    if (!p?.url) return json({ error: "Post not found" }, 404);
+    const f = await mediaFor(p.url).catch(() => null);
+    if (f?.broken) return json({ removed: true }, 404);
+    const src = f?.video || f?.image;
+    if (!src || !MEDIA_HOST.test(new URL(src).hostname)) return json({ none: true }, 404);
+    const r = await fetch(src, { headers: { "User-Agent": UA, Referer: "https://www.instagram.com/" }, signal: AbortSignal.timeout(40000) }).catch(() => null);
+    const type = r?.headers.get("content-type") || (f?.video ? "video/mp4" : "image/jpeg");
+    if (!r?.ok || !r.body || Number(r.headers.get("content-length") || 0) > 60e6 || !/^(video|image)\//.test(type)) return json({ none: true }, 404);
+    return new Response(r.body, { headers: { ...CORS, "Content-Type": type, "Access-Control-Expose-Headers": "Content-Type" } });
+  }
   const list = (Array.isArray(ids) ? ids : []).map(Number).filter(Boolean).slice(0, 12);
   if (!list.length && !queue && !backlog) return json({ done: 0, no_image: 0, removed: 0 });
   let rows: { id: number; url: string; cover_source?: string }[] = [];
