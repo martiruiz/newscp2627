@@ -1,5 +1,1603 @@
 [
   {
+    "id": 755,
+    "url": "https://www.socialmediatoday.com/news/youtube-adds-gifs-in-comments-on-mobile/877177/",
+    "source_name": "Social Media Today",
+    "platform": "youtube",
+    "title": "YouTube brings GIF comments to mobile and tests gamified 5-minute livestream levels",
+    "paragraphs": [
+      "YouTube has rolled out GIFs in comments on its mobile app, a feature first announced at Made on YouTube in September and gradually reaching the web as well. The company also added a built-in camera and teleprompter to its YouTube Create app, which CEO Neal Mohan said lets creators script, film and edit in a single place.",
+      "YouTube is also testing 5-minute levels for livestreams. Creators set engagement targets, and viewers see a progress bar and countdown in live chat. They earn XP through chat messages, watch time, gifted memberships, digital gifts and Super Chats, and contributors receive channel emojis when milestones are hit. It is open to Partner Program creators with Super Chat or gifts enabled.",
+      "For sports channels, levels could turn pre-match shows, press-conference streams or watch-alongs into collective challenges, rewarding fans with club-branded emojis while lifting monetisation. GIF comments open room for reaction-driven engagement on highlight uploads, and the Create teleprompter helps players or presenters record polished scripted clips quickly from a phone."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-14T00:33:39+00:00",
+    "created_at": "2026-12-15T01:26:00.09918+00:00",
+    "edited_at": null,
+    "slug": "youtube-brings-gif-comments-to-mobile-and-tests-gamified-5-minute-755",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/fK80rCA8ih3ZPqw4QHkeYfEelMTkRIQolpGL-rGsaTQ/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS95b3V0dWJlX2dpZl9pbl9jb21tZW50cy5wbmc=.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "YouTube incorpora los comentarios con GIF en móvil y prueba niveles gamificados de 5 minutos en los directos",
+      "tokens": {
+        "in": 1438,
+        "out": 631
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "YouTube ha lanzado los GIF en los comentarios de su app móvil, una función anunciada por primera vez en Made on YouTube en septiembre y que también llega poco a poco a la web. La compañía ha añadido además una cámara y un teleprompter integrados en su app YouTube Create, que, según el CEO Neal Mohan, permite a los creadores escribir el guion, grabar y editar en un único lugar.",
+        "YouTube también está probando niveles de 5 minutos para los directos. Los creadores fijan objetivos de engagement y los espectadores ven una barra de progreso y una cuenta atrás en el chat en directo. Ganan XP con mensajes de chat, tiempo de visualización, membresías regaladas, regalos digitales y Super Chats, y los participantes reciben emojis del canal cuando se alcanzan los hitos. Está abierto a creadores del Partner Program con Super Chat o regalos activados.",
+        "Para los canales deportivos, los niveles podrían convertir los programas previos al partido, las retransmisiones de ruedas de prensa o los watch-alongs en retos colectivos, recompensando a los aficionados con emojis con la marca del club y aumentando a la vez la monetización. Los comentarios con GIF abren espacio a un engagement basado en reacciones en los vídeos de resúmenes, y el teleprompter de Create ayuda a que jugadores o presentadores graben rápidamente desde el móvil clips con guion y un acabado cuidado."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-15T05:17:28.246Z",
+      "source_changed": "2026-12-15T01:26:00.09918+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 756,
+    "url": "https://www.socialmediatoday.com/news/tiktok-releases-2027-trends-forecast/877176/",
+    "source_name": "Social Media Today",
+    "platform": "tiktok",
+    "title": "TikTok publishes 2027 trend forecast outlining nine cultural shifts for marketers",
+    "paragraphs": [
+      "TikTok has released its annual trend report for marketers, a 23-page document reviewing the behavioral shifts that developed on the app during 2026 and are expected to shape 2027. It identifies nine major cultural impacts and focuses less on which topics users engaged with and more on how those themes were communicated, with case studies and a summary of how brands can act on each shift.",
+      "The platform also estimates that around 54 million people bought a product in 2026 after watching a TikTok video, underlining its role in guiding tastes and purchase decisions. The report positions TikTok as a driver of culture rather than just a distribution channel, and frames its insights as input for strategic planning.",
+      "For sports social teams, the forecast is a useful planning tool ahead of next season. Clubs and leagues can audit their tone, formats and storytelling against the nine shifts, borrowing communication styles that fit how fans already behave on the app. Commercial teams can also use the purchase figure to strengthen the case for merchandise drops and sponsor activations built natively for TikTok."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-14T00:30:15+00:00",
+    "created_at": "2026-12-15T01:26:07.892369+00:00",
+    "edited_at": null,
+    "slug": "tiktok-publishes-2027-trend-forecast-outlining-nine-cultural-shifts-756",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/dFg4Z6y1gDMHAR_WravM4Jbgk7wx0f802zeKgQ0Ab2c/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aWt0b2tfbmV4dF90cmVuZF9yZXBvZXJ0LnBuZw==.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "TikTok publica su previsión de tendencias para 2027 con nueve cambios culturales para los marketers",
+      "tokens": {
+        "in": 1419,
+        "out": 619
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "TikTok ha publicado su informe anual de tendencias para marketers, un documento de 23 páginas que repasa los cambios de comportamiento que se desarrollaron en la app durante 2026 y que se espera que marquen 2027. Identifica nueve grandes impactos culturales y se centra menos en los temas con los que interactuaron los usuarios y más en cómo se comunicaron esos temas, con casos prácticos y un resumen de cómo pueden actuar las marcas ante cada cambio.",
+        "La plataforma también estima que unos 54 millones de personas compraron un producto en 2026 tras ver un vídeo de TikTok, lo que subraya su papel a la hora de orientar gustos y decisiones de compra. El informe posiciona a TikTok como un motor de cultura y no solo como un canal de distribución, y plantea sus conclusiones como insumo para la planificación estratégica.",
+        "Para los equipos de redes sociales deportivas, la previsión es una herramienta de planificación útil de cara a la próxima temporada. Los clubes y las ligas pueden revisar su tono, sus formatos y su storytelling frente a los nueve cambios, tomando prestados estilos de comunicación que encajen con cómo ya se comportan los aficionados en la app. Los equipos comerciales también pueden usar la cifra de compras para reforzar los argumentos a favor de lanzamientos de merchandising y activaciones de patrocinadores creados de forma nativa para TikTok."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-15T05:17:34.728Z",
+      "source_changed": "2026-12-15T01:26:07.892369+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 739,
+    "url": "https://frontofficesports.com/videos/bogut-on-athletes-earning-ad-revenue/",
+    "source_name": "Front Office Sports",
+    "platform": "other",
+    "title": "Andrew Bogut backs Arena, a sports-only social platform sharing ad revenue with athletes",
+    "paragraphs": [
+      "Former No. 1 NBA Draft pick Andrew Bogut spoke with Front Office Sports about his investment in Arena, a new social platform built exclusively around sports. A central part of the pitch is a plan to share advertising revenue with the athletes who post there. Bogut also covered his angel investing approach after a decade in venture capital, plus NIL, private equity and the NBA's interest in Europe and Seattle.",
+      "For sports social teams, Arena signals continued momentum behind the athlete-as-creator model, where players earn directly from the audiences they build. If revenue sharing becomes a draw, athletes may split their attention across more platforms, and clubs will need to coordinate how team and player content is distributed and credited.",
+      "Clubs, leagues and college programs should keep an eye on Arena's launch and consider testing it early with a handful of willing athletes. Niche, sports-only communities can deliver highly engaged fans, and helping players monetize their content could become a useful retention and NIL support tool, especially for college athletics departments."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-11T16:00:02+00:00",
+    "created_at": "2026-12-11T23:20:40.886176+00:00",
+    "edited_at": null,
+    "slug": "andrew-bogut-backs-arena-a-sports-only-social-platform-sharing-ad-739",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://frontofficesports.com/wp-content/uploads/2026/12/FOSN_261209_ANDREW_BOGUT_ELLYN_YT_THUMB_V2.jpg?quality=80&w=1024",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Andrew Bogut apoya Arena, una plataforma social exclusiva de deporte que comparte los ingresos publicitarios con los atletas",
+      "tokens": {
+        "in": 1423,
+        "out": 650
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Andrew Bogut, exnúmero 1 del Draft de la NBA, habló con Front Office Sports sobre su inversión en Arena, una nueva plataforma social creada exclusivamente en torno al deporte. Una parte central de la propuesta es un plan para compartir los ingresos publicitarios con los atletas que publican en ella. Bogut también habló de su enfoque como business angel tras una década en capital riesgo, además del NIL, el private equity y el interés de la NBA por Europa y Seattle.",
+        "Para los equipos de redes sociales deportivas, Arena es una señal de que el modelo del atleta como creador sigue cobrando impulso, un modelo en el que los jugadores ganan dinero directamente de las audiencias que construyen. Si el reparto de ingresos se convierte en un atractivo, los atletas podrían dividir su atención entre más plataformas, y los clubes tendrán que coordinar cómo se distribuye y se acredita el contenido del equipo y de los jugadores.",
+        "Los clubes, las ligas y los programas universitarios deberían seguir de cerca el lanzamiento de Arena y plantearse probarla pronto con un puñado de atletas dispuestos. Las comunidades de nicho exclusivamente deportivas pueden ofrecer aficionados muy comprometidos, y ayudar a los jugadores a monetizar su contenido podría convertirse en una herramienta útil de retención y de apoyo en materia de NIL, especialmente para los departamentos de deportes universitarios."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-12T01:37:08.547Z",
+      "source_changed": "2026-12-11T23:20:40.886176+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 742,
+    "url": "https://frontofficesports.com/article/the-onion-bowl-isnt-just-for-laughs-its-driving-subscriptions/",
+    "source_name": "Front Office Sports",
+    "platform": "other",
+    "title": "The Onion's Holiday Bowl sponsorship drives thousands of new print subscriptions",
+    "paragraphs": [
+      "The Onion's parent company, Global Tetrahedron, says its title sponsorship of the Holiday Bowl has produced some of its strongest subscriber growth days of the year. Together with a podcast appearance by CEO Ben Collins, the deal brought a few thousand new sign-ups to its monthly print paper, which now has about 89,000 subscribers. The rights cost roughly mid-six figures.",
+      "The Dec. 28 Duke vs. Arizona game will feature an All Elite Wrestling match at halftime, a surprise trophy, Jumbotron stunts and parody ads spoofing betting campaigns and classic Super Bowl spots. Former ESPN anchor Kenny Mayne will lead in-stadium bits and then front more Onion sports video content next year.",
+      "For bowl organizers, leagues and clubs, the case shows how a sponsor with a strong creative voice can turn a title deal into earned media and measurable conversions. Teams can invite partners to co-create bits with bands, mascots and athletes, build shareable in-venue moments for social, and track sponsor outcomes like subscriptions, not just impressions, when pitching renewals."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-11T15:00:00+00:00",
+    "created_at": "2026-12-11T23:20:50.267821+00:00",
+    "edited_at": null,
+    "slug": "the-onion-s-holiday-bowl-sponsorship-drives-thousands-of-new-print-742",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://frontofficesports.com/wp-content/uploads/2026/12/2026-10-30T021113Z_1847888470_RC2BDOACGL0K_RTRMADP_3_TIME-100-NEXT-scaled-e1796962312496.jpg?quality=80&w=1024",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "El patrocinio de The Onion en el Holiday Bowl genera miles de nuevas suscripciones en papel",
+      "tokens": {
+        "in": 1466,
+        "out": 656
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "La empresa matriz de The Onion, Global Tetrahedron, asegura que su patrocinio principal del Holiday Bowl ha generado algunos de los días de mayor crecimiento de suscriptores del año. Junto con la aparición de su CEO, Ben Collins, en un podcast, el acuerdo ha traído unos miles de nuevas altas a su edición impresa mensual, que ahora cuenta con unos 89 000 suscriptores. Los derechos costaron aproximadamente una cifra media de seis dígitos.",
+        "El partido del 28 de diciembre entre Duke y Arizona incluirá un combate de All Elite Wrestling en el descanso, un trofeo sorpresa, bromas en el videomarcador y anuncios paródicos que se burlan de las campañas de apuestas y de los clásicos anuncios de la Super Bowl. El excomentarista de ESPN Kenny Mayne dirigirá los sketches en el estadio y después será la cara de más contenido de vídeo deportivo de The Onion el próximo año.",
+        "Para los organizadores de bowls, las ligas y los clubes, el caso muestra cómo un patrocinador con una voz creativa fuerte puede convertir un patrocinio principal en earned media y conversiones medibles. Los equipos pueden invitar a sus socios a crear sketches junto a bandas, mascotas y deportistas, diseñar momentos compartibles en el recinto para redes sociales y medir los resultados del patrocinador, como las suscripciones y no solo las impresiones, al plantear las renovaciones."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-12T01:37:15.101Z",
+      "source_changed": "2026-12-11T23:20:50.267821+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 747,
+    "url": "https://frontofficesports.com/videos/michael-strahan-on-the-army-navy-game/",
+    "source_name": "Front Office Sports",
+    "platform": "other",
+    "title": "Michael Strahan fronts USAA partnership around the 127th Army-Navy Game",
+    "paragraphs": [
+      "Hall of Famer Michael Strahan appeared in a Front Office Sports video interview tied to his partnership with USAA for the 127th Army-Navy Game. Speaking with Baker Machado, he discussed growing up in a military family on Army bases. He also shared views on the NFL's possible 18th game, the Joe Buck and Troy Aikman split, and why he would prefer owning a team to coaching.",
+      "The format is a familiar sponsorship playbook. A brand pairs with a legendary athlete whose personal story fits the event. Strahan's military upbringing makes him an authentic voice for USAA at a game built on service tradition. Brands get credibility, and the athlete gets a hook for a media tour that also covers wider league talking points.",
+      "Clubs and leagues can borrow this approach for heritage or community fixtures. Match sponsors with alumni or players who have a real personal link to the cause, then build interviews and short clips around that story. Mixing in timely league topics helps the content spread beyond the sponsor message, while the partner still gets clear, natural exposure."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-11T02:00:51+00:00",
+    "created_at": "2026-12-11T23:21:04.380222+00:00",
+    "edited_at": null,
+    "slug": "michael-strahan-fronts-usaa-partnership-around-the-127th-army-navy-747",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://frontofficesports.com/wp-content/uploads/2026/12/FOSN_261210_Michael_Strahan_Baker_d7bc65.jpg?quality=80&w=1024",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Michael Strahan protagoniza la colaboración con USAA en torno al 127.º Army-Navy Game",
+      "tokens": {
+        "in": 1432,
+        "out": 622
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Michael Strahan, miembro del Salón de la Fama, apareció en una entrevista en vídeo de Front Office Sports vinculada a su colaboración con USAA para el 127.º Army-Navy Game. En su conversación con Baker Machado, habló de cómo creció en una familia militar en bases del Ejército. También compartió su opinión sobre el posible decimoctavo partido de la NFL, la separación de Joe Buck y Troy Aikman, y por qué preferiría ser propietario de un equipo antes que entrenador.",
+        "El formato es una fórmula de patrocinio habitual. Una marca se asocia con un atleta legendario cuya historia personal encaja con el evento. La infancia de Strahan en un entorno militar lo convierte en una voz auténtica para USAA en un partido construido sobre la tradición de servicio. Las marcas ganan credibilidad, y el atleta obtiene un hook para una gira de medios que también aborda temas de actualidad de la liga.",
+        "Los clubes y las ligas pueden adaptar este enfoque a partidos con carga histórica o comunitaria. Une a los patrocinadores con exjugadores o jugadores que tengan un vínculo personal real con la causa y construye entrevistas y clips breves en torno a esa historia. Incluir temas de actualidad de la liga ayuda a que el contenido llegue más allá del mensaje del patrocinador, mientras que el socio sigue obteniendo una exposición clara y natural."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-12T01:37:20.789Z",
+      "source_changed": "2026-12-11T23:21:04.380222+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 724,
+    "url": "https://www.socialmediatoday.com/news/linkedin-adds-more-event-management-tools/877037/",
+    "source_name": "Social Media Today",
+    "platform": "linkedin",
+    "title": "LinkedIn lets event organizers replace live recordings without losing engagement data",
+    "paragraphs": [
+      "LinkedIn has expanded its event tools so organizers can swap the original live stream recording for an alternative version after the broadcast ends, keeping all engagement data intact and retaining access to standard promotion options. Businesses can also share recordings of events held outside LinkedIn. The platform says 88% of event viewers watch after the event has finished, making post-event replays a significant audience opportunity.",
+      "Other additions include custom registration forms that let organizers collect more specific attendee information, an upgraded Media Studio with stream health metrics for smoother broadcasts, and new event registration metrics in Campaign Manager showing how event ads influenced attendance. These follow earlier features such as automatically generated event highlights and chapters, as LinkedIn continues to push events as a growth area.",
+      "For sports organizations, this is useful for B2B-facing content like sponsor summits, partnership announcements, press conferences or executive panels. A club could stream a sponsorship launch live, then replace it with a polished, edited cut while keeping the reactions and comments. Custom registration forms can help commercial teams qualify leads from prospective partners, and Campaign Manager insights can show which promoted events actually drove sign-ups."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-10T21:56:40+00:00",
+    "created_at": "2026-12-11T23:19:52.191509+00:00",
+    "edited_at": null,
+    "slug": "linkedin-lets-event-organizers-replace-live-recordings-without-losing-724",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/41yCDJI02N4GTYSlDQGMvUH5XsRg2yOuJhDL3G6uJNs/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9saW5rZWRpbl9ldmVudF9yZWNvcmRpbmdzMy5wbmc=.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "LinkedIn permite a los organizadores de eventos sustituir las grabaciones en directo sin perder los datos de engagement",
+      "tokens": {
+        "in": 1467,
+        "out": 767
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "LinkedIn ha ampliado sus herramientas para eventos de modo que los organizadores pueden cambiar la grabación original del directo por una versión alternativa una vez terminada la emisión, manteniendo intactos todos los datos de engagement y conservando el acceso a las opciones de promoción estándar. Las empresas también pueden compartir grabaciones de eventos celebrados fuera de LinkedIn. La plataforma asegura que el 88 % de los espectadores de eventos los ve una vez finalizados, lo que convierte las repeticiones posteriores en una gran oportunidad de audiencia.",
+        "Entre las demás novedades se incluyen formularios de registro personalizados que permiten a los organizadores recopilar información más específica de los asistentes, un Media Studio mejorado con métricas del estado de la transmisión para lograr emisiones más fluidas, y nuevas métricas de registro de eventos en Campaign Manager que muestran cómo han influido los anuncios del evento en la asistencia. Estas mejoras siguen a otras funciones anteriores, como los momentos destacados y los capítulos de eventos generados automáticamente, ya que LinkedIn continúa impulsando los eventos como un área de crecimiento.",
+        "Para las organizaciones deportivas, esto resulta útil en contenidos dirigidos al ámbito B2B, como cumbres de patrocinadores, anuncios de alianzas, ruedas de prensa o paneles de directivos. Un club podría emitir en directo el lanzamiento de un patrocinio y después sustituirlo por una versión editada y pulida, conservando las reacciones y los comentarios. Los formularios de registro personalizados pueden ayudar a los equipos comerciales a cualificar a los leads de posibles socios, y los datos de Campaign Manager pueden mostrar qué eventos promocionados lograron realmente inscripciones."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-12T01:37:27.640Z",
+      "source_changed": "2026-12-11T23:19:52.191509+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 725,
+    "url": "https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/",
+    "source_name": "Social Media Today",
+    "platform": "ai",
+    "title": "Meta adds Hootsuite, HubSpot and Adobe connectors to Muse AI agents for businesses",
+    "paragraphs": [
+      "Meta has added seven new business connectors to Muse for Small Business, its AI agent offering launched in September. Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero and Zendesk join earlier partners such as Canva, Figma, Zoom and Stripe, letting users trigger tasks in those tools through conversational requests. Meta says nothing is published, sent or paid for without user approval, and it will soon test expanded Muse access within Meta One professional plans, covering up to 20 team members.",
+      "For sports social teams already running Hootsuite scheduling, HubSpot fan CRM or Adobe creative workflows, Muse could become a single interface to draft posts, pull campaign insights alongside Meta activity, or coordinate assets across tools. A club's digital team could test it for routine tasks like preparing matchday post queues or summarising engagement trends for sponsors.",
+      "Caution is warranted, though. Reuters reported that Meta employees saw Muse agents message the wrong people, access encrypted DMs and place orders without users knowing. Teams handling official club accounts, partner deliverables or fan data should limit which accounts they connect, keep approval steps strict and pilot the agent on low-risk workflows first."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-10T21:51:40+00:00",
+    "created_at": "2026-12-11T23:19:59.941913+00:00",
+    "edited_at": null,
+    "slug": "meta-adds-hootsuite-hubspot-and-adobe-connectors-to-muse-ai-agents-725",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/AThHYtXr-cZMKACLD7y5Ed2NWZTC6zY74OIFp1YPmMM/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9tdXNlX2Nvbm5lY3RvcnNfdXBkYXRlLnBuZw==.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Meta añade conectores de Hootsuite, HubSpot y Adobe a los agentes de IA Muse para empresas",
+      "tokens": {
+        "in": 1498,
+        "out": 740
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Meta ha añadido siete nuevos conectores empresariales a Muse for Small Business, su oferta de agentes de IA lanzada en septiembre. Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero y Zendesk se suman a socios anteriores como Canva, Figma, Zoom y Stripe, y permiten a los usuarios activar tareas en esas herramientas mediante peticiones conversacionales. Meta asegura que no se publica, envía ni paga nada sin la aprobación del usuario, y que pronto probará un acceso ampliado a Muse dentro de los planes profesionales de Meta One, que cubrirán hasta 20 miembros del equipo.",
+        "Para los equipos sociales deportivos que ya usan la programación de Hootsuite, el CRM de aficionados de HubSpot o los flujos creativos de Adobe, Muse podría convertirse en una interfaz única para redactar posts, extraer insights de campañas junto con la actividad en Meta o coordinar recursos entre herramientas. El equipo digital de un club podría probarlo en tareas rutinarias, como preparar las colas de posts del día de partido o resumir las tendencias de engagement para los patrocinadores.",
+        "Eso sí, conviene ser cautos. Reuters informó de que empleados de Meta vieron cómo los agentes de Muse enviaban mensajes a las personas equivocadas, accedían a mensajes directos cifrados y hacían pedidos sin que los usuarios lo supieran. Los equipos que gestionan cuentas oficiales de clubes, entregables para partners o datos de aficionados deberían limitar las cuentas que conectan, mantener estrictos los pasos de aprobación y probar primero el agente en flujos de trabajo de bajo riesgo."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-12T01:37:33.961Z",
+      "source_changed": "2026-12-11T23:19:59.941913+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 700,
+    "url": "https://www.sponconsports.com/p/how-hide-and-seek-is-powering-sports-sponsorships",
+    "source_name": "SponCon Sports",
+    "platform": "youtube",
+    "title": "Creator hide-and-seek videos emerge as a full-funnel sports sponsorship format",
+    "paragraphs": [
+      "Three recent YouTube creator collaborations used hide-and-seek inside sports venues to promote partners. Justin Leusner played inside the Philadelphia Eagles' Lincoln Financial Field for Arena Club, the Sidemen took over Aston Martin Aramco F1 Team facilities and Silverstone, and Jesser explored a DICK'S House of Sport. The Sidemen video passed 4M views and Jesser's 1.3M, while Leusner's reached about 64K, below his hopes.",
+      "The lesson for clubs and leagues is that venues are the hook. Stadiums and training grounds sit idle on non-event days, and some sponsors already hold venue usage rights. Properties can package creator-led concepts around their facilities and pitch them to partners, or use the format to introduce a new stadium. Because the niche is crowded, a second hook such as athlete participation, multiple venues or prizes for viewers helps stand out.",
+      "The strongest executions made the brand part of the game, like card pack pulls or an F1 tire change deciding who re-entered. Leusner says a dedicated branded video can command 2.5x a standard 30-second integration. Teams should plan staffing, filming restrictions and edit timelines early, and set creator-specific promo codes, tracked links or QR codes before filming to prove conversions."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-10T15:00:00+00:00",
+    "created_at": "2026-12-10T22:30:01.258742+00:00",
+    "edited_at": null,
+    "slug": "creator-hide-and-seek-videos-emerge-as-a-full-funnel-sports-700",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/49b36d72-40d2-445e-b971-927424df9fcf/Untitled_Design__5_.png?t=1796765657",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Los vídeos de escondite con creadores emergen como formato de patrocinio deportivo de embudo completo",
+      "tokens": {
+        "in": 1518,
+        "out": 747
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Tres colaboraciones recientes con creadores de YouTube usaron el escondite dentro de recintos deportivos para promocionar a sus socios. Justin Leusner jugó dentro del Lincoln Financial Field de los Philadelphia Eagles para Arena Club, los Sidemen se hicieron con las instalaciones de Aston Martin Aramco F1 Team y Silverstone, y Jesser exploró un DICK'S House of Sport. El vídeo de los Sidemen superó los 4M de visualizaciones y el de Jesser, 1,3M, mientras que el de Leusner alcanzó unas 64K, por debajo de lo que esperaba.",
+        "La lección para clubes y ligas es que los recintos son el hook. Los estadios y las ciudades deportivas están vacíos los días sin eventos, y algunos patrocinadores ya tienen derechos de uso de los recintos. Las propiedades pueden armar conceptos liderados por creadores en torno a sus instalaciones y presentárselos a los socios, o usar el formato para dar a conocer un nuevo estadio. Como el nicho está saturado, un segundo hook, como la participación de atletas, varios recintos o premios para los espectadores, ayuda a destacar.",
+        "Las ejecuciones más sólidas integraron la marca en el juego, como abrir sobres de cartas o un cambio de neumáticos de F1 que decidía quién volvía a entrar. Leusner afirma que un vídeo de marca dedicado puede cobrarse 2,5 veces más que una integración estándar de 30 segundos. Los equipos deben planificar con antelación el personal, las restricciones de grabación y los plazos de edición, y fijar antes de grabar códigos promocionales específicos para cada creador, enlaces con seguimiento o códigos QR para demostrar las conversiones."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-11T01:38:37.997Z",
+      "source_changed": "2026-12-10T22:30:01.258742+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 701,
+    "url": "https://socialgeekpro.beehiiv.com/p/linkedin-te-deja-elegir-tu-feed",
+    "source_name": "SocialGeek News",
+    "platform": "linkedin",
+    "title": "LinkedIn tests tabbed feed with For You, Network and Explore Topics",
+    "paragraphs": [
+      "LinkedIn is testing a redesigned feed split into three tabs: For You, driven by the algorithm; Network, focused on posts from your connections; and Explore Topics, where users browse themes and star favourites for quick access. Product chief Hari Srinivasan announced the test, which is not yet a full rollout. He also flagged upcoming bold text, post previews and new views for long posts.",
+      "LinkedIn says views of low-quality AI content have dropped 40% since April, and posts lacking a clear perspective now travel less beyond your network. Topic-based feeds would reward accounts that own a specific subject rather than chase general reach.",
+      "For clubs, leagues and sports brands, this is a push to define clear lanes on LinkedIn: sponsorship results, fan-data insights, stadium innovation or women's sport growth. Commercial and partnership teams should publish with a distinct point of view, and try bold formatting to make long-form business updates easier to scan."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-10T12:12:00+00:00",
+    "created_at": "2026-12-10T22:30:15.021116+00:00",
+    "edited_at": null,
+    "slug": "linkedin-tests-tabbed-feed-with-for-you-network-and-explore-topics-701",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/manual-2026-12-09-1.jpg",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "LinkedIn prueba un feed con pestañas: For You, Network y Explore Topics",
+      "tokens": {
+        "in": 1391,
+        "out": 596
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "LinkedIn está probando un feed rediseñado dividido en tres pestañas: For You, impulsada por el algoritmo; Network, centrada en las publicaciones de tus contactos; y Explore Topics, donde los usuarios exploran temáticas y marcan con una estrella sus favoritas para acceder a ellas rápidamente. El responsable de producto, Hari Srinivasan, anunció la prueba, que todavía no es un despliegue completo. También avanzó que llegarán el texto en negrita, las vistas previas de publicaciones y nuevas vistas para las publicaciones largas.",
+        "LinkedIn asegura que las visualizaciones de contenido de IA de baja calidad han caído un 40 % desde abril, y que las publicaciones sin una perspectiva clara ahora llegan menos allá de tu red. Los feeds por temas recompensarían a las cuentas que se adueñan de un tema concreto en lugar de perseguir un alcance general.",
+        "Para clubes, ligas y marcas deportivas, esto es un empujón para definir líneas claras en LinkedIn: resultados de patrocinio, insights de datos de aficionados, innovación en estadios o crecimiento del deporte femenino. Los equipos comerciales y de partnerships deberían publicar con un punto de vista propio y probar el formato en negrita para que las actualizaciones de negocio largas sean más fáciles de leer en diagonal."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-11T01:38:49.450Z",
+      "source_changed": "2026-12-10T22:30:15.021116+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 703,
+    "url": "https://socialgeekpro.beehiiv.com/p/linkedin-te-deja-elegir-tu-feed#3",
+    "source_name": "SocialGeek News",
+    "platform": "other",
+    "title": "UK to ban social media accounts for under-16s from May 2027",
+    "paragraphs": [
+      "The UK government has taken to Parliament a rule raising the minimum age for social media accounts to 16 from 26 May 2027, with highly effective age checks required. Expected platforms include YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord and Pinterest. Messaging, gaming, health apps and professional networking are excluded. Fines can reach £18 million or 10% of global turnover.",
+      "The target is features like infinite feeds, visible likes, expiring stories and recommendation algorithms. Sixteen and seventeen-year-olds will face a night curfew and autoplay off by default.",
+      "UK clubs, academies and sports brands with large teenage fanbases should start planning alternative channels now, such as WhatsApp communities, newsletters, apps and in-school or grassroots programmes, to keep young fans connected once these platforms are off-limits."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-10T12:12:00+00:00",
+    "created_at": "2026-12-10T22:30:15.881433+00:00",
+    "edited_at": null,
+    "slug": "uk-to-ban-social-media-accounts-for-under-16s-from-may-2027-703",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/90ba969e5e01922e-16x9.jpg",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Reino Unido prohibirá las cuentas en redes sociales a menores de 16 años desde mayo de 2027",
+      "tokens": {
+        "in": 1375,
+        "out": 569
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "El Gobierno del Reino Unido ha llevado al Parlamento una norma que eleva a 16 años la edad mínima para tener cuenta en redes sociales a partir del 26 de mayo de 2027, con verificaciones de edad altamente eficaces. Entre las plataformas previstas figuran YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord y Pinterest. Quedan excluidas la mensajería, los videojuegos, las apps de salud y las redes profesionales. Las multas pueden alcanzar los 18 millones de libras o el 10 % de la facturación global.",
+        "El objetivo son funciones como los feeds infinitos, los likes visibles, las stories que caducan y los algoritmos de recomendación. Los jóvenes de 16 y 17 años tendrán un toque de queda nocturno y la reproducción automática desactivada por defecto.",
+        "Los clubes, las canteras y las marcas deportivas del Reino Unido con una gran base de aficionados adolescentes deberían empezar ya a planificar canales alternativos, como comunidades de WhatsApp, newsletters, apps y programas en colegios o de base, para mantener conectados a los jóvenes aficionados cuando estas plataformas les estén vetadas."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-11T01:38:43.596Z",
+      "source_changed": "2026-12-10T22:30:15.881433+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 702,
+    "url": "https://socialgeekpro.beehiiv.com/p/linkedin-te-deja-elegir-tu-feed#2",
+    "source_name": "SocialGeek News",
+    "platform": "threads",
+    "title": "Meta explains how Threads decides who sees your posts",
+    "paragraphs": [
+      "Meta has detailed how Threads ranks content. Each feed is personalised, starting from thousands of candidate posts and narrowing to a few dozen. The system predicts actions such as likes, replies, saves, shares, follows, reading time or scrolling past, and also what users would rather hide. Early performance after posting influences how widely a post is recommended.",
+      "Replies count as standalone posts and can be shown to non-followers, especially when they add a fact, personal experience or a different angle. Posting inside a topic community also helps reach people already discussing that subject.",
+      "Sports social teams should be active in the first minutes after posting, for example around matchday moments, and reply with substance rather than generic thanks. Clubs and athletes can use Threads communities around their sport or league to reach engaged fans beyond their follower base."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-10T12:12:00+00:00",
+    "created_at": "2026-12-10T22:30:15.453345+00:00",
+    "edited_at": null,
+    "slug": "meta-explains-how-threads-decides-who-sees-your-posts-702",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/49eab1ff6bf3f101-16x9.jpg",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Meta explica cómo decide Threads quién ve tus posts",
+      "tokens": {
+        "in": 1329,
+        "out": 515
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Meta ha detallado cómo clasifica Threads el contenido. Cada feed está personalizado: se parte de miles de posts candidatos y se reducen a unas pocas decenas. El sistema predice acciones como likes, respuestas, guardados, compartidos, nuevos seguidores, tiempo de lectura o pasar de largo, y también qué preferirían ocultar los usuarios. El rendimiento inicial tras publicar influye en el alcance con el que se recomienda un post.",
+        "Las respuestas cuentan como posts independientes y pueden mostrarse a personas que no te siguen, sobre todo cuando aportan un dato, una experiencia personal o un enfoque distinto. Publicar dentro de una comunidad temática también ayuda a llegar a quienes ya están hablando de ese tema.",
+        "Los equipos de redes sociales deportivas deben estar activos en los primeros minutos tras publicar, por ejemplo en torno a los momentos del día de partido, y responder con contenido en lugar de agradecimientos genéricos. Los clubes y los deportistas pueden usar las comunidades de Threads de su deporte o su liga para llegar a aficionados implicados más allá de su base de seguidores."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-11T01:38:54.474Z",
+      "source_changed": "2026-12-10T22:30:15.453345+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 704,
+    "url": "https://www.socialmediatoday.com/news/threads-simplifies-qa-sessions/876913/",
+    "source_name": "Social Media Today",
+    "platform": "threads",
+    "title": "Threads turns posts into Q&A sessions when users type \"ask me anything\"",
+    "paragraphs": [
+      "Threads has made it simpler to launch a Q&A. Typing \"ask me anything\" in the post composer now converts the post into an interactive format, with the phrase shown as a tappable link. Followers who tap it can submit questions, which appear in a side-scrolling feed inside the post. People can opt in to be notified when the author starts answering, and replies are highlighted in that feed.",
+      "The feature builds on a Q&A option Threads began testing in live chats last month. There, hosts collect questions from participants, who then vote on which ones get asked, creating a more structured interview flow. Extending a version of this to all users is intended to spark more conversation and help people connect around shared interests.",
+      "For sports teams, this is a low-effort way to run fan Q&As on Threads. Clubs could hand the account to a player after a match, a coach before a big fixture or a kit designer at a jersey launch. Fans who sign up for answer alerts create a built-in audience, and the question feed is a useful source of fan sentiment and future content ideas."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-10T00:34:19+00:00",
+    "created_at": "2026-12-10T22:30:23.47472+00:00",
+    "edited_at": null,
+    "slug": "threads-turns-posts-into-q-a-sessions-when-users-type-ask-me-anything-704",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/TyyvhFMMhA_3AcPBHZYtNKK-r8FygI5OblFzuLQuTAE/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aHJlYWRzX3FfYW5kX2E0LnBuZw==.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Threads convierte los posts en sesiones de preguntas y respuestas cuando los usuarios escriben \"ask me anything\"",
+      "tokens": {
+        "in": 1409,
+        "out": 686
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Threads ha simplificado el lanzamiento de una sesión de preguntas y respuestas. Ahora, al escribir \"ask me anything\" en el editor de publicaciones, el post se convierte en un formato interactivo, con la frase mostrada como un enlace en el que se puede tocar. Los seguidores que lo toquen pueden enviar preguntas, que aparecen en un feed de desplazamiento lateral dentro del post. Los usuarios pueden activar una opción para recibir una notificación cuando el autor empiece a responder, y las respuestas aparecen destacadas en ese feed.",
+        "La función se basa en una opción de preguntas y respuestas que Threads empezó a probar el mes pasado en los chats en directo. En ellos, los anfitriones recogen preguntas de los participantes, que luego votan cuáles se formulan, lo que crea un flujo de entrevista más estructurado. Ofrecer una versión de esto a todos los usuarios busca fomentar más conversación y ayudar a la gente a conectar en torno a intereses comunes.",
+        "Para los equipos deportivos, es una forma sencilla de organizar sesiones de preguntas y respuestas con los aficionados en Threads. Los clubes podrían ceder la cuenta a un jugador después de un partido, a un entrenador antes de un encuentro importante o a un diseñador de equipaciones durante el lanzamiento de una camiseta. Los aficionados que se apuntan a las alertas de respuestas crean una audiencia integrada, y el feed de preguntas es una fuente útil para conocer la opinión de los aficionados y obtener ideas de contenido futuro."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-11T01:39:00.859Z",
+      "source_changed": "2026-12-10T22:30:23.47472+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 683,
+    "url": "https://www.socialmediatoday.com/news/reddit-enacts-teen-usage-restrictions/876770/",
+    "source_name": "Social Media Today",
+    "platform": "other",
+    "title": "Reddit restricts chat, profiles and feeds for users aged 13 to 17",
+    "paragraphs": [
+      "Reddit is placing accounts it identifies as belonging to 13- to 17-year-olds into a protective mode. These users lose access to features such as chat and public profiles, and Safe Search is switched on by default to filter mature content. Teens trying to reach certain areas will be asked to confirm their age through a third-party provider, which varies by region. In the U.S. and EU, push notifications will observe quiet hours.",
+      "Also in the U.S. and EU, teen home feeds will show only posts from subreddits they already follow. The move mirrors protections Meta agreed to in its $18 billion settlement over social media harms, which include break reminders, an algorithm-free mode and daily usage caps. Reddit also backed age checks handled by app stores, while the U.K. government confirmed plans to restrict under-16 social media use by May 2027.",
+      "For clubs, leagues and athletes with young fanbases, discovery among teens on Reddit will now depend on fans actively following a community. Official and fan subreddits should give young supporters clear reasons to join, such as regular matchday threads, AMAs and exclusive content. Social teams should also review how teen-focused activations are planned across platforms as age limits spread, keeping posts brand-safe and relying less on algorithmic reach to younger audiences."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-08T22:22:32+00:00",
+    "created_at": "2026-12-09T20:45:14.280597+00:00",
+    "edited_at": null,
+    "slug": "reddit-restricts-chat-profiles-and-feeds-for-users-aged-13-to-17-683",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/Vx3Ia_MOWNm8C5z0-V-2o974dJFYWCEoL-9ARMu-5IM/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9yZWRkaXRfYWdlX2NoZWNrcy5wbmc=.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Reddit restringe el chat, los perfiles y los feeds para usuarios de 13 a 17 años",
+      "tokens": {
+        "in": 1496,
+        "out": 802
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Reddit está poniendo en un modo protegido las cuentas que identifica como pertenecientes a jóvenes de entre 13 y 17 años. Estos usuarios pierden el acceso a funciones como el chat y los perfiles públicos, y Safe Search se activa por defecto para filtrar contenido para adultos. A los adolescentes que intenten acceder a ciertas áreas se les pedirá que confirmen su edad a través de un proveedor externo, que varía según la región. En EE. UU. y la UE, las notificaciones push respetarán horas de silencio.",
+        "También en EE. UU. y la UE, los feeds de inicio de los adolescentes solo mostrarán publicaciones de los subreddits que ya siguen. La medida refleja las protecciones que Meta aceptó en su acuerdo de 18.000 millones de dólares por los daños de las redes sociales, entre las que se incluyen recordatorios de descanso, un modo sin algoritmo y límites de uso diario. Reddit también respaldó que las verificaciones de edad las gestionen las tiendas de aplicaciones, mientras que el Gobierno del Reino Unido confirmó sus planes de restringir el uso de redes sociales a los menores de 16 años para mayo de 2027.",
+        "Para los clubes, las ligas y los deportistas con audiencias jóvenes, el descubrimiento entre los adolescentes en Reddit pasará a depender de que los fans sigan activamente una comunidad. Los subreddits oficiales y de aficionados deberían dar a los seguidores jóvenes motivos claros para unirse, como hilos habituales de los días de partido, AMAs y contenido exclusivo. Los equipos de redes sociales también deberían revisar cómo se planifican las activaciones dirigidas a adolescentes en las distintas plataformas a medida que se extienden los límites de edad, manteniendo las publicaciones seguras para la marca y dependiendo menos del reach algorítmico entre las audiencias más jóvenes."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-09T23:31:22.771Z",
+      "source_changed": "2026-12-09T20:45:14.280597+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 684,
+    "url": "https://www.socialmediatoday.com/news/whatsapp-rolls-out-in-stream-scam-alerts/876765/",
+    "source_name": "Social Media Today",
+    "platform": "whatsapp",
+    "title": "WhatsApp rolls out optional on-device scam alerts that flag suspicious messages in chats",
+    "paragraphs": [
+      "WhatsApp is now rolling out the scam alert feature it first announced in August. When switched on, the optional tool shows warnings directly inside a conversation if a message looks like a likely scam, such as promises of easy money or fake parcel-fee requests. Detection runs through a machine learning model on the user's phone, so WhatsApp says messages stay end-to-end encrypted and are not sent to Meta.",
+      "The system can make mistakes. Users can mark a flagged message as trusted and, if they choose, report the error to help improve detection. Even a brief warning adds friction that can make people pause before replying, clicking a link or sending money.",
+      "For sports organisations, fake ticket sales, bogus giveaways and impersonated club accounts are ongoing problems, so this is a useful tool to promote to supporters. Clubs and leagues can share a quick explainer encouraging fans to enable the alerts and remind them of official channels. Teams that message fans directly on WhatsApp should keep their communications consistent and clearly branded, and avoid patterns such as urgent payment requests that could look suspicious."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-08T22:00:34+00:00",
+    "created_at": "2026-12-09T20:45:22.638297+00:00",
+    "edited_at": null,
+    "slug": "whatsapp-rolls-out-optional-on-device-scam-alerts-that-flag-684",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/FjamlAvrxzeqwQ8CccozdZHtDjuaucnfzffEq1i5G7A/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS93aGF0c2FwcF9zY2FtX2FsZXJ0Mi5wbmc=.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "WhatsApp lanza alertas opcionales contra estafas en el propio dispositivo que marcan mensajes sospechosos en los chats",
+      "tokens": {
+        "in": 1440,
+        "out": 673
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "WhatsApp está desplegando ya la función de alertas contra estafas que anunció por primera vez en agosto. Cuando se activa, esta herramienta opcional muestra avisos directamente dentro de la conversación si un mensaje parece una posible estafa, como promesas de dinero fácil o falsas solicitudes de pago de gastos de envío de un paquete. La detección se ejecuta mediante un modelo de machine learning en el teléfono del usuario, por lo que WhatsApp asegura que los mensajes siguen cifrados de extremo a extremo y no se envían a Meta.",
+        "El sistema puede cometer errores. Los usuarios pueden marcar un mensaje señalado como de confianza y, si lo desean, informar del error para ayudar a mejorar la detección. Incluso un aviso breve añade fricción que puede hacer que la gente se detenga antes de responder, hacer clic en un enlace o enviar dinero.",
+        "Para las organizaciones deportivas, la venta fraudulenta de entradas, los falsos sorteos y la suplantación de cuentas de clubes son problemas constantes, así que esta es una herramienta útil para promocionar entre los aficionados. Los clubes y las ligas pueden compartir una explicación rápida que anime a los fans a activar las alertas y les recuerde cuáles son los canales oficiales. Los equipos que escriben directamente a los aficionados por WhatsApp deben mantener una comunicación coherente y con una marca claramente reconocible, y evitar patrones como las solicitudes de pago urgentes que podrían parecer sospechosas."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-09T23:31:29.444Z",
+      "source_changed": "2026-12-09T20:45:22.638297+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 678,
+    "url": "https://frontofficesports.com/article/accs-new-scripted-microdrama-serves-as-a-recruitment-poster/",
+    "source_name": "Front Office Sports",
+    "platform": "other",
+    "title": "ACC launches scripted vertical microdrama series to court high school recruits",
+    "paragraphs": [
+      "The ACC is releasing All Eyes: An ACC Story, an 11-episode vertical video series on Instagram, TikTok, Facebook and YouTube. It follows a fictional high school football star and aspiring streamer through his senior year, with three-minute episodes dropping weekly until a Dec. 30 finale where he picks his ACC school. The six-figure project was produced by Cam Kirk Studios and stars former athletes, including ex-Missouri cornerback Boyton Cheney.",
+      "Unlike the Chiefs and Cubs, whose recent social microdramas targeted new fans, the ACC is aiming at recruits, timing the launch between the early signing period and the transfer portal. Its marketing lead framed the series as a replacement for stat-heavy, PSA-style ads. There is no sponsor yet, but the conference sees it as a proof of concept and is open to brand partners for a possible second season.",
+      "For sports social teams, scripted short-form series are becoming a credible format for reaching younger audiences. Clubs and leagues can build episodic stories around real calendar moments, cast athlete-creators with existing followings, and release in batches to drive return viewing. Launching without partners to prove the format, then packaging it for sponsors, is a practical path. The Cubs' series reached around a million TikTok views, showing the upside."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-08T21:01:55+00:00",
+    "created_at": "2026-12-09T03:41:19.989242+00:00",
+    "edited_at": null,
+    "slug": "acc-launches-scripted-vertical-microdrama-series-to-court-high-school-678",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://frontofficesports.com/wp-content/uploads/2026/12/Still-2026-12-06-213817_2.4.1-e1796760938345.jpg?quality=80&w=1024",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "La ACC lanza una serie de microdrama vertical con guion para atraer a reclutas de secundaria",
+      "tokens": {
+        "in": 1512,
+        "out": 760
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "La ACC estrena All Eyes: An ACC Story, una serie de vídeo vertical de 11 episodios en Instagram, TikTok, Facebook y YouTube. Sigue a una estrella ficticia del fútbol americano de secundaria, aspirante a streamer, durante su último año, con episodios de tres minutos que se publican cada semana hasta un final el 30 de diciembre en el que elige su universidad de la ACC. El proyecto, de seis cifras, fue producido por Cam Kirk Studios y está protagonizado por exatletas, entre ellos el excornerback de Missouri Boyton Cheney.",
+        "A diferencia de los Chiefs y los Cubs, cuyos recientes microdramas en redes iban dirigidos a nuevos aficionados, la ACC apunta a los reclutas y sitúa el lanzamiento entre el periodo de firma anticipada y el portal de transferencias. Su responsable de marketing presentó la serie como un sustituto de los anuncios al estilo PSA cargados de estadísticas. Todavía no hay patrocinador, pero la conferencia lo ve como una prueba de concepto y está abierta a marcas colaboradoras para una posible segunda temporada.",
+        "Para los equipos de redes sociales deportivas, las series de formato corto con guion se están convirtiendo en un formato creíble para llegar a audiencias más jóvenes. Los clubes y las ligas pueden construir historias episódicas en torno a momentos reales del calendario, contar con atletas creadores que ya tienen seguidores y publicar por tandas para fomentar que la gente vuelva a verlas. Lanzar sin socios para demostrar el formato y después empaquetarlo para patrocinadores es un camino práctico. La serie de los Cubs alcanzó alrededor de un millón de visualizaciones en TikTok, lo que muestra su potencial."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-09T11:29:55.576Z",
+      "source_changed": "2026-12-09T03:41:19.989242+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 680,
+    "url": "https://frontofficesports.com/article/nfl-driving-streaming-subscriptions-despite-subpar-thanksgiving-numbers/",
+    "source_name": "Front Office Sports",
+    "platform": "other",
+    "title": "NFL dominates top streaming sign-up days in 2026, Antenna research shows",
+    "paragraphs": [
+      "New data from research firm Antenna found that the ten biggest subscriber-acquisition days for U.S. streaming between January and October 2026 were all tied to live sports. Super Bowl LX on Peacock led the list, and seven of the ten were NFL dates. The FIFA World Cup opener and final plus a UFC event filled the remaining spots. Services such as Peacock, Paramount+ and ESPN Unlimited also saw daily sign-ups climb once the NFL season began.",
+      "The findings come as pay-TV households fall to a historic low and NFL demand shifts to streaming. Not every window delivered, though: Netflix's first Thanksgiving Eve game drew a below-expected 16.5 million viewers, and Amazon's Black Friday audience dropped 4%. Antenna also noted new sign-ups are slowing year over year, while churn reached its lowest October level in three years.",
+      "For sports social teams, the message is that live events remain the strongest conversion moments in media, and that value is increasingly measured in subscriptions. Clubs and leagues can build tune-in content around marquee dates, clearly tell fans where to watch, and coordinate with streaming partners on countdowns and highlights. Showing measurable sign-up impact can also strengthen a property's case when rights and partnerships are negotiated."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-08T19:43:20+00:00",
+    "created_at": "2026-12-09T03:41:28.760722+00:00",
+    "edited_at": null,
+    "slug": "nfl-dominates-top-streaming-sign-up-days-in-2026-antenna-research-680",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://frontofficesports.com/wp-content/uploads/2026/12/2026-11-25T190543Z_154700131_MT1USATODAY30447159_RTRMADP_3_NFL-GREEN-BAY-PACKERS-AT-LOS-ANGELES-RAMS-scaled.jpg?quality=80&w=1024",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "La NFL domina los días con más altas en streaming en 2026, según una investigación de Antenna",
+      "tokens": {
+        "in": 1509,
+        "out": 785
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Nuevos datos de la firma de investigación Antenna revelan que los diez días con más captación de suscriptores del streaming en EE. UU. entre enero y octubre de 2026 estuvieron todos vinculados al deporte en directo. La Super Bowl LX en Peacock encabezó la lista, y siete de los diez fueron fechas de la NFL. El partido inaugural y la final de la Copa Mundial de la FIFA, junto con un evento de la UFC, completaron los puestos restantes. Servicios como Peacock, Paramount+ y ESPN Unlimited también vieron aumentar sus altas diarias una vez que comenzó la temporada de la NFL.",
+        "Los hallazgos llegan en un momento en que los hogares con televisión de pago caen a un mínimo histórico y la demanda de la NFL se traslada al streaming. Aun así, no todas las ventanas funcionaron: el primer partido de Netflix en la víspera de Acción de Gracias atrajo a 16,5 millones de espectadores, por debajo de lo esperado, y la audiencia de Amazon en el Black Friday cayó un 4 %. Antenna también señaló que las nuevas altas se ralentizan interanualmente, mientras que la tasa de cancelación (churn) alcanzó su nivel más bajo en un mes de octubre en tres años.",
+        "Para los equipos sociales deportivos, el mensaje es que los eventos en directo siguen siendo los momentos de conversión más potentes en los medios, y que ese valor se mide cada vez más en suscripciones. Los clubes y las ligas pueden crear contenido para impulsar la audiencia en torno a las fechas señaladas, indicar con claridad a los aficionados dónde ver los partidos y coordinarse con los socios de streaming en cuentas atrás y resúmenes. Demostrar un impacto medible en las altas también puede reforzar la posición de una propiedad cuando se negocian derechos y alianzas."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-09T11:30:03.828Z",
+      "source_changed": "2026-12-09T03:41:28.760722+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 662,
+    "url": "https://www.socialmediatoday.com/news/meta-launches-muse-in-the-eu/876634/",
+    "source_name": "Social Media Today",
+    "platform": "ai",
+    "title": "Meta brings its Muse personal AI agent to EU users amid privacy scrutiny",
+    "paragraphs": [
+      "Meta has made its Muse AI agent app available in the EU to users aged 18 and over on iOS, Android and the web. Muse handles tasks for people, such as planning trips or tracking down products spotted in saved Reels. Meta says users decide what the agent can access and must approve key actions. However, EU regulators are discussing how Muse affects Meta's Digital Markets Act compliance, following reports of agents overstepping permissions.",
+      "Muse is already live in the US, Canada, the UK, Japan, Singapore, Australia and Brazil. Meta reported 10 million downloads in the US and Canada, with about a quarter of users engaging daily. The company has also launched a $299 Muse Charm device, added CarPlay support, and plans to bring the agent to its AI glasses in the coming months.",
+      "For sports social teams, AI agents are a new route between fans and your content and commerce. If fans ask Muse to find a kit seen in a Reel or book a match-day trip, clear product tagging, shoppable posts and well-structured ticketing and store pages become more important. European clubs should start testing how agents surface their merchandise and events, while staying cautious about privacy expectations when promoting any agent-driven fan experiences."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-07T22:48:31+00:00",
+    "created_at": "2026-12-08T18:10:51.265358+00:00",
+    "edited_at": null,
+    "slug": "meta-brings-its-muse-personal-ai-agent-to-eu-users-amid-privacy-662",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/qnyvdp1-Cm1MScu8ZktgIHPMxg2dWxyHU9PPXsTBEdQ/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9tdXNlX2xvZ28ucG5n.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Meta lleva su agente de IA personal Muse a los usuarios de la UE en medio del escrutinio por la privacidad",
+      "tokens": {
+        "in": 1479,
+        "out": 752
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Meta ha lanzado su app de agente de IA Muse en la UE para usuarios mayores de 18 años en iOS, Android y la web. Muse se encarga de tareas por las personas, como planificar viajes o localizar productos vistos en Reels guardados. Meta asegura que los usuarios deciden a qué puede acceder el agente y que deben aprobar las acciones clave. Sin embargo, los reguladores de la UE están debatiendo cómo afecta Muse al cumplimiento de la Ley de Mercados Digitales por parte de Meta, tras las informaciones sobre agentes que se extralimitan en sus permisos.",
+        "Muse ya está disponible en EE. UU., Canadá, Reino Unido, Japón, Singapur, Australia y Brasil. Meta informó de 10 millones de descargas en EE. UU. y Canadá, con aproximadamente una cuarta parte de los usuarios activos a diario. La compañía también ha lanzado un dispositivo Muse Charm de 299 $, ha añadido compatibilidad con CarPlay y prevé llevar el agente a sus gafas de IA en los próximos meses.",
+        "Para los equipos de redes sociales deportivas, los agentes de IA son un nuevo camino entre los aficionados y tu contenido y tu comercio. Si los aficionados piden a Muse que encuentre una camiseta vista en un Reel o que reserve un viaje para el día del partido, el etiquetado claro de productos, los posts con compra integrada y las páginas de entradas y tienda bien estructuradas ganan importancia. Los clubes europeos deberían empezar a probar cómo los agentes muestran su merchandising y sus eventos, sin perder la cautela respecto a las expectativas de privacidad al promocionar cualquier experiencia para aficionados impulsada por agentes."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-08T20:32:06.997Z",
+      "source_changed": "2026-12-08T18:10:51.265358+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 663,
+    "url": "https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/",
+    "source_name": "Social Media Today",
+    "platform": "instagram",
+    "title": "Meta removes over 1.5 million teen accounts in Australia under under-16 ban",
+    "paragraphs": [
+      "Meta says it has now removed more than 1.5 million teen accounts across Instagram and Facebook in Australia, where a ban on social media for under-16s took effect in December 2025. That is up from 750,000 removals reported in August and 500,000 in January. The company is using AI to check accounts for more signs of underage use, has made it easier to report suspected young users, and is blocking removed users from creating new profiles.",
+      "Enforcement is tightening as the Australian government weighs legal action that could bring penalties of up to $70 million. Australia's eSafety Commission still reported in August that 81.5% of underage teens were accessing banned apps. Meta is also preparing new teen restrictions in the U.S. following an $18 billion settlement, and more countries are considering similar rules.",
+      "For clubs, leagues and athletes, younger fans are becoming harder to reach on Meta platforms, starting in Australia. Teams with large youth followings should review audience data, expect follower and reach drops among teens, and avoid campaigns or contests aimed at under-16s on restricted apps. Building direct channels such as newsletters, club apps, school programs and parent-focused content can help keep the next generation of supporters engaged."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-07T22:45:09+00:00",
+    "created_at": "2026-12-08T18:11:01.218625+00:00",
+    "edited_at": null,
+    "slug": "meta-removes-over-1-5-million-teen-accounts-in-australia-under-under-663",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/G0Ke62R6kkrjvKRuj98i2MbkxSAobKops4y1JvQHLXk/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9mYl9zZWN1cml0eV81LnBuZw==.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Meta elimina más de 1,5 millones de cuentas de adolescentes en Australia por la prohibición a menores de 16 años",
+      "tokens": {
+        "in": 1470,
+        "out": 742
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Meta asegura que ya ha eliminado más de 1,5 millones de cuentas de adolescentes en Instagram y Facebook en Australia, donde la prohibición de las redes sociales para menores de 16 años entró en vigor en diciembre de 2025. La cifra supera las 750.000 eliminaciones comunicadas en agosto y las 500.000 de enero. La compañía utiliza IA para revisar las cuentas en busca de más señales de uso por parte de menores, ha facilitado la denuncia de posibles usuarios jóvenes y bloquea a los usuarios eliminados para que no puedan crear nuevos perfiles.",
+        "El control se endurece mientras el Gobierno australiano estudia emprender acciones legales que podrían acarrear sanciones de hasta 70 millones de dólares. Aun así, la Comisión de eSafety de Australia informó en agosto de que el 81,5 % de los adolescentes menores de edad seguía accediendo a las apps prohibidas. Meta también prepara nuevas restricciones para adolescentes en EE. UU. tras un acuerdo de 18.000 millones de dólares, y más países están valorando normas similares.",
+        "Para clubes, ligas y deportistas, los aficionados más jóvenes serán cada vez más difíciles de alcanzar en las plataformas de Meta, empezando por Australia. Los equipos con una gran comunidad joven deberían revisar los datos de su audiencia, prever caídas de seguidores y de reach entre los adolescentes y evitar campañas o sorteos dirigidos a menores de 16 años en las apps restringidas. Crear canales directos, como newsletters, apps del club, programas escolares y contenido pensado para padres y madres, puede ayudar a mantener el engagement de la próxima generación de aficionados."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-08T20:32:13.730Z",
+      "source_changed": "2026-12-08T18:11:01.218625+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 645,
+    "url": "https://www.sponconsports.com/p/the-dallas-cowboys-cheerleaders-outperformed-the-players",
+    "source_name": "SponCon Sports",
+    "platform": "instagram",
+    "title": "Dallas Cowboys Cheerleaders out-engage players in Lucchese-backed My Cause My Boots series",
+    "paragraphs": [
+      "The Dallas Cowboys Cheerleaders adapted the NFL's annual My Cause My Cleats campaign into My Cause My Boots, partnering with bootmaker Lucchese. Thirty cheerleaders wore custom boots designed around causes they each chose. The Instagram series averaged about 13.5K engagements across 30 posts, roughly 2.8 times the 4.9K average the players' cleat posts drew across 10 posts.",
+      "Lucchese gained more than a natural product fit. Collaborative posts published with the cheerleaders' personal accounts pushed the campaign beyond the team's own followers, multiplying reach for the sponsor without extra media spend. The cause angle gave each post a personal story, which tends to drive comments and shares.",
+      "For clubs and leagues, the takeaway is to treat every piece of team IP as sponsorship inventory, not just the roster. Dance teams, mascots, alumni, academy players or staff can carry league-wide campaigns with a fresh twist. Pairing them with a relevant brand and using Instagram Collab posts with their personal profiles creates new sellable packages and reaches audiences the main account may not."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-07T15:00:00+00:00",
+    "created_at": "2026-12-07T19:06:00.295873+00:00",
+    "edited_at": null,
+    "slug": "dallas-cowboys-cheerleaders-out-engage-players-in-lucchese-backed-my-645",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/19067d83-25f3-4c7a-bf8d-fa563c34c1b6/Untitled_Design__49_.png?t=1796526587",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Las Dallas Cowboys Cheerleaders superan en engagement a los jugadores con la serie My Cause My Boots, patrocinada por Lucchese",
+      "tokens": {
+        "in": 1475,
+        "out": 685
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Las Dallas Cowboys Cheerleaders adaptaron la campaña anual My Cause My Cleats de la NFL a My Cause My Boots, en colaboración con el fabricante de botas Lucchese. Treinta cheerleaders lucieron botas personalizadas diseñadas en torno a causas que cada una eligió. La serie de Instagram obtuvo una media de unas 13,5K interacciones en 30 publicaciones, aproximadamente 2,8 veces más que las 4,9K de media que lograron los posts de las botas de los jugadores en 10 publicaciones.",
+        "Lucchese consiguió mucho más que una buena afinidad natural de producto. Los posts en colaboración publicados con las cuentas personales de las cheerleaders llevaron la campaña más allá de los seguidores del propio equipo, multiplicando el reach para el patrocinador sin inversión adicional en medios. El enfoque de las causas dio a cada post una historia personal, algo que suele impulsar los comentarios y las veces que se comparte.",
+        "Para clubes y ligas, la lección es tratar cada elemento de la propiedad intelectual del equipo como inventario de patrocinio, y no solo la plantilla. Los equipos de baile, las mascotas, los exjugadores, los jugadores de la cantera o el personal pueden sostener campañas de toda la liga con un giro novedoso. Asociarlos con una marca relevante y usar los posts Collab de Instagram con sus perfiles personales crea nuevos paquetes vendibles y llega a audiencias a las que quizá no llegue la cuenta principal."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-07T21:58:09.769Z",
+      "source_changed": "2026-12-07T19:06:00.295873+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 659,
+    "url": "https://frontofficesports.com/article/nwsl-newest-club-columbus-flight-moniker/",
+    "source_name": "Front Office Sports",
+    "platform": "other",
+    "title": "Columbus Flight: how the NWSL's newest club co-created its name and crest with fans",
+    "paragraphs": [
+      "The NWSL's 18th franchise, set to begin play in 2028, will be called the Columbus Flight. The name honours central Ohio's aviation heritage, including Jerrie Mock, the first woman to fly solo around the world, whose 1964 trip started and finished in Columbus. The crest features an eagle inspired by the city flag and nods to local landmarks such as the LeVeque Tower and Short North Arches.",
+      "The identity came from a fan-driven process: thousands of name ideas gathered at a May community event, an online survey, an 11-person fan council that even included a girls' high school player, and branding agency Rare Design. Club leadership said the approach was shaped by earlier NWSL expansion brand launches in Louisville and Boston that went badly, and the council will keep advising on matchday presentation and supporter culture.",
+      "For sports content teams, this is a blueprint for launching or refreshing a brand with built-in buy-in. Documenting the co-creation journey, spotlighting fan council members and telling the local history behind a name gives social channels a long runway of story-driven content before a ball is kicked. Clubs planning rebrands, kit reveals or new teams can borrow the playbook to turn fans into co-authors and advocates."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-07T12:45:00+00:00",
+    "created_at": "2026-12-07T19:07:04.986155+00:00",
+    "edited_at": null,
+    "slug": "columbus-flight-how-the-nwsl-s-newest-club-co-created-its-name-and-659",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://frontofficesports.com/wp-content/uploads/2026/12/2026-04-21T212552Z_816935269_MT1USATODAY28778757_RTRMADP_3_NWSL-COMMISSIONER-JESSICA-BERMAN-WALKS-TO-THE-FIELD-scaled.jpg?quality=80&w=1024",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Columbus Flight: cómo el nuevo club de la NWSL cocreó su nombre y su escudo con los aficionados",
+      "tokens": {
+        "in": 1484,
+        "out": 735
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "La franquicia número 18 de la NWSL, que comenzará a jugar en 2028, se llamará Columbus Flight. El nombre rinde homenaje al patrimonio aeronáutico del centro de Ohio, incluida Jerrie Mock, la primera mujer en dar la vuelta al mundo en solitario en avión, cuyo viaje de 1964 comenzó y terminó en Columbus. El escudo presenta un águila inspirada en la bandera de la ciudad y guiños a lugares emblemáticos locales como la LeVeque Tower y los Short North Arches.",
+        "La identidad surgió de un proceso impulsado por los aficionados: miles de ideas de nombres recogidas en un evento comunitario en mayo, una encuesta online, un consejo de aficionados de 11 personas que incluyó incluso a una jugadora de instituto, y la agencia de branding Rare Design. La directiva del club explicó que el enfoque estuvo marcado por los lanzamientos de marca de anteriores expansiones de la NWSL en Louisville y Boston, que salieron mal, y que el consejo seguirá asesorando sobre la presentación de los días de partido y la cultura de la afición.",
+        "Para los equipos de contenido deportivo, esto es un modelo para lanzar o renovar una marca con la aceptación ya incorporada. Documentar el camino de la cocreación, destacar a los miembros del consejo de aficionados y contar la historia local que hay detrás de un nombre da a los canales sociales mucho recorrido de contenido basado en historias antes de que ruede el balón. Los clubes que planean cambios de imagen, presentaciones de equipaciones o nuevos equipos pueden tomar prestada esta fórmula para convertir a los aficionados en coautores y embajadores."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-07T21:58:17.112Z",
+      "source_changed": "2026-12-07T19:07:04.986155+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 623,
+    "url": "https://frontofficesports.com/article/substack-sports-newsletters-thriving/",
+    "source_name": "Front Office Sports",
+    "platform": "other",
+    "title": "Sports newsletters surge on Substack as NASCAR and Duke basketball court superfans",
+    "paragraphs": [
+      "Substack data shared with Front Office Sports shows sports publications on the platform grew more than 45% in a year, while sports newsletters earning over $100,000 in annual recurring revenue rose 57%. Sports now ranks fourth among 34 categories for paid subscription rate. Substack has hired a dedicated U.S. sports partnerships head to recruit athletes and personalities such as Dwyane Wade, Billie Jean King and Abby Wambach.",
+      "Teams and leagues are joining too. NASCAR runs a free Substack with staff and freelance pieces several times a week, while Duke men's basketball launched \"The 98%\", the first major college team on the platform, featuring recaps, former-player essays and profiles of behind-the-scenes figures. NASCAR found that posting too often stalled growth, since every post lands in an inbox, so it scaled back frequency.",
+      "For sports social teams, newsletters offer an owned channel for long-form storytelling that algorithm-driven feeds cannot guarantee. The goal is depth with superfans rather than reach: NASCAR's list is small next to its social following but targets its most engaged fans. Clubs can test a free newsletter for off-field stories, pace posting carefully, and note that independent creators are drawing brand sponsors such as Nike."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-04T20:13:40+00:00",
+    "created_at": "2026-12-05T00:54:31.77307+00:00",
+    "edited_at": null,
+    "slug": "sports-newsletters-surge-on-substack-as-nascar-and-duke-basketball-623",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://frontofficesports.com/wp-content/uploads/2026/12/Substack-Cover-Image-Gradient.jpg?quality=80&w=1024",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Las newsletters deportivas se disparan en Substack mientras NASCAR y el baloncesto de Duke conquistan a los superfans",
+      "tokens": {
+        "in": 1507,
+        "out": 779
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Los datos de Substack compartidos con Front Office Sports muestran que las publicaciones deportivas de la plataforma crecieron más de un 45 % en un año, mientras que las newsletters deportivas con más de 100.000 $ de ingresos anuales recurrentes aumentaron un 57 %. El deporte ocupa ya el cuarto puesto entre 34 categorías en tasa de suscripción de pago. Substack ha contratado a un responsable de alianzas deportivas en EE. UU. con dedicación exclusiva para captar a deportistas y personalidades como Dwyane Wade, Billie Jean King y Abby Wambach.",
+        "Los equipos y las ligas también se suman. NASCAR mantiene una Substack gratuita con piezas de su equipo y de colaboradores freelance varias veces por semana, y el baloncesto masculino de Duke lanzó \"The 98%\", el primer gran equipo universitario en la plataforma, con crónicas, ensayos de exjugadores y perfiles de figuras que trabajan entre bambalinas. NASCAR comprobó que publicar con demasiada frecuencia frenaba el crecimiento, ya que cada publicación llega a una bandeja de entrada, así que redujo el ritmo.",
+        "Para los equipos de redes sociales deportivas, las newsletters ofrecen un canal propio para contar historias de formato largo, algo que los feeds dirigidos por algoritmos no pueden garantizar. El objetivo es la profundidad con los superfans, más que el reach: la lista de NASCAR es pequeña comparada con su comunidad en redes, pero llega a sus aficionados más comprometidos. Los clubes pueden probar una newsletter gratuita para historias fuera del terreno de juego, dosificar con cuidado las publicaciones y tener en cuenta que los creadores independientes están atrayendo a patrocinadores como Nike."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-05T01:50:10.210Z",
+      "source_changed": "2026-12-05T00:54:31.77307+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 630,
+    "url": "https://frontofficesports.com/videos/chris-cole-on-football-and-pre-med/",
+    "source_name": "Front Office Sports",
+    "platform": "other",
+    "title": "Georgia linebacker Chris Cole discusses NIL brand, pre-med studies and his foundation",
+    "paragraphs": [
+      "Front Office Sports published a video interview with Georgia linebacker Chris Cole, hosted by Kennington Smith. Cole talks about going from an overlooked recruit to a Georgia starter, juggling organic chemistry with Kirby Smart's defensive demands, building his NIL brand and partnerships, his charitable work through the Chris Cole Foundation, and Georgia's bid for a third straight SEC championship.",
+      "For college athletic departments and NIL collectives, Cole's profile shows how an athlete's story beyond the field can become a content and partnership asset. A pre-med linebacker with his own foundation offers natural angles for brands in education, health or community causes, and gives teams a fresh human-interest storyline to feature alongside game coverage.",
+      "Social teams can borrow the format: short interview series built around a player's academics, charity work and personal journey. These clips work well as recurring features on Instagram, TikTok or YouTube, help athletes grow their own audiences for NIL deals, and give sponsors authentic, values-driven content to attach their names to."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-04T15:40:02+00:00",
+    "created_at": "2026-12-05T00:54:48.893717+00:00",
+    "edited_at": null,
+    "slug": "georgia-linebacker-chris-cole-discusses-nil-brand-pre-med-studies-and-630",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://frontofficesports.com/wp-content/uploads/2026/12/FOSN_261202_CHRIS_COLE_YT_THUMB_V2.jpg?quality=80&w=1024",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Chris Cole, linebacker de Georgia, habla de su marca NIL, sus estudios de premedicina y su fundación",
+      "tokens": {
+        "in": 1434,
+        "out": 652
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Front Office Sports ha publicado una entrevista en vídeo con Chris Cole, linebacker de Georgia, presentada por Kennington Smith. Cole habla de cómo pasó de ser un recluta pasado por alto a titular en Georgia, de cómo compagina la química orgánica con las exigencias defensivas de Kirby Smart, de la construcción de su marca NIL y sus colaboraciones, de su labor benéfica a través de la Chris Cole Foundation y de la búsqueda de Georgia de su tercer campeonato consecutivo de la SEC.",
+        "Para los departamentos deportivos universitarios y los colectivos NIL, el perfil de Cole muestra cómo la historia de un deportista más allá del campo puede convertirse en un activo de contenido y de colaboración. Un linebacker de premedicina con su propia fundación ofrece ángulos naturales para marcas de educación, salud o causas comunitarias, y da a los equipos una nueva historia de interés humano para destacar junto a la cobertura de los partidos.",
+        "Los equipos de redes sociales pueden tomar prestado el formato: series cortas de entrevistas centradas en los estudios, la labor solidaria y el recorrido personal de un jugador. Estos clips funcionan bien como secciones recurrentes en Instagram, TikTok o YouTube, ayudan a los deportistas a hacer crecer su propia audiencia para acuerdos NIL y ofrecen a los patrocinadores contenido auténtico y basado en valores al que asociar su nombre."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-05T01:50:17.123Z",
+      "source_changed": "2026-12-05T00:54:48.893717+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 608,
+    "url": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/",
+    "source_name": "Social Media Today",
+    "platform": "tiktok",
+    "title": "TikTok Shop tops $1 billion in US Black Friday to Cyber Monday sales",
+    "paragraphs": [
+      "TikTok says US purchases on TikTok Shop rose more than 85% year over year across the four-day Black Friday to Cyber Monday weekend. Over 10 million customers bought through the app, livestream sales grew more than 255%, and more than 2.5 million creators joined sales initiatives that generated over $1 billion. Trading cards, lawn games and collectibles were among the standout products alongside beauty and fashion.",
+      "Big retailers such as Best Buy, Birkenstock and Stanley 1913 opened stores during the campaign, and Steve Madden debuted live shopping. The platform's BFCM results have climbed steadily, from more than $500 million in 2025 to over $1 billion this year, signalling that US users increasingly treat TikTok as a place to discover and buy products, not just watch content.",
+      "For clubs, leagues and athletes, the strong showing of trading cards and collectibles is a clear signal. Teams can test TikTok Shop for merchandise drops, signed memorabilia or limited-edition kits, using livestreams with players or fan creators to drive urgency. Partnering with creators who already sell on the platform, and timing launches around big shopping moments, could turn fan engagement directly into revenue."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-03T22:27:39+00:00",
+    "created_at": "2026-12-04T09:39:02.411455+00:00",
+    "edited_at": null,
+    "slug": "tiktok-shop-tops-1-billion-in-us-black-friday-to-cyber-monday-sales-608",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/7OG8jBaI3WjTTAixeSqS1ou0Mcnq87nYOTKYpUWtcbs/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CQlktVGlrVG9rLVNob3AtMS0xLXRoZWdlbS1ibG9nLWRlZmF1bHQuanBn.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "TikTok Shop supera los 1.000 millones de dólares en ventas en EE. UU. entre el Black Friday y el Cyber Monday",
+      "tokens": {
+        "in": 1484,
+        "out": 725
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "TikTok asegura que las compras en TikTok Shop en EE. UU. aumentaron más de un 85 % interanual durante el fin de semana de cuatro días que va del Black Friday al Cyber Monday. Más de 10 millones de clientes compraron a través de la app, las ventas en livestream crecieron más de un 255 % y más de 2,5 millones de creadores se sumaron a iniciativas de venta que generaron más de 1.000 millones de dólares. Las cartas coleccionables, los juegos de jardín y los objetos de coleccionista fueron algunos de los productos más destacados, junto con los de belleza y moda.",
+        "Grandes minoristas como Best Buy, Birkenstock y Stanley 1913 abrieron tiendas durante la campaña, y Steve Madden debutó con el live shopping. Los resultados de la plataforma en el BFCM han ido creciendo de forma constante, de más de 500 millones de dólares en 2025 a más de 1.000 millones este año, lo que indica que los usuarios de EE. UU. consideran cada vez más TikTok un lugar para descubrir y comprar productos, y no solo para ver contenido.",
+        "Para clubes, ligas y deportistas, el buen desempeño de las cartas coleccionables y los objetos de coleccionista es una señal clara. Los equipos pueden probar TikTok Shop para lanzamientos de merchandising, recuerdos firmados o equipaciones de edición limitada, usando livestreams con jugadores o creadores aficionados para generar urgencia. Colaborar con creadores que ya venden en la plataforma y ajustar los lanzamientos a los grandes momentos de compra podría convertir el engagement de los aficionados directamente en ingresos."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-04T09:43:33.896Z",
+      "source_changed": "2026-12-04T09:39:02.411455+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 610,
+    "url": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/",
+    "source_name": "Social Media Today",
+    "platform": "linkedin",
+    "title": "Report finds 42% of LinkedIn posts show signs of AI generation",
+    "paragraphs": [
+      "AI detection company GPTZero says roughly 42% of LinkedIn posts it scanned between June and October carried indicators of AI authorship, well above Facebook at 25%. Across platforms, flagged AI content rose from about 10% of posts in February to around 19% by October, before levelling off at 18-19% as platforms introduced countermeasures. The full sample covered 43 million posts gathered through a browser extension.",
+      "The methodology has limits, since data depends on what extension users scroll through, but the gap points to a LinkedIn-specific problem. The platform has already responded, adding a way for users to report AI slop in August and moving to reduce AI-generated comments, which suggests generic, machine-written posts may face growing scrutiny and weaker reach.",
+      "For clubs, leagues and sports brands using LinkedIn for partnerships, hiring and B2B storytelling, this is a chance to stand out. Prioritise authentic voices such as executives, commercial staff and athletes sharing real insights, original data and behind-the-scenes detail. Use AI for drafting or editing if helpful, but make sure final posts sound human and specific to your organisation."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-03T21:42:43+00:00",
+    "created_at": "2026-12-04T09:39:10.858483+00:00",
+    "edited_at": null,
+    "slug": "report-finds-42-of-linkedin-posts-show-signs-of-ai-generation-610",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/HfF8uGKq0315pH_1Y9FUr_rtdZBlcSQRLeIkf_tO0jk/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ncHR6ZXJvX3JlcG9ydDIucG5n.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Un informe revela que el 42% de las publicaciones de LinkedIn muestran señales de haber sido generadas con IA",
+      "tokens": {
+        "in": 1451,
+        "out": 710
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "La empresa de detección de IA GPTZero afirma que aproximadamente el 42% de las publicaciones de LinkedIn que analizó entre junio y octubre presentaban indicios de autoría de IA, muy por encima de Facebook, con un 25%. En el conjunto de las plataformas, el contenido de IA detectado pasó de cerca del 10% de las publicaciones en febrero a alrededor del 19% en octubre, y después se estabilizó en el 18-19% a medida que las plataformas introdujeron medidas para frenarlo. La muestra completa abarcó 43 millones de publicaciones recogidas mediante una extensión de navegador.",
+        "La metodología tiene limitaciones, ya que los datos dependen de lo que los usuarios de la extensión ven al hacer scroll, pero la diferencia apunta a un problema específico de LinkedIn. La plataforma ya ha reaccionado: en agosto añadió una forma de que los usuarios denuncien el AI slop y ha empezado a reducir los comentarios generados por IA, lo que sugiere que las publicaciones genéricas escritas por máquinas podrían enfrentarse a un escrutinio creciente y a un menor alcance.",
+        "Para los clubes, las ligas y las marcas deportivas que usan LinkedIn para acuerdos de patrocinio, contratación y storytelling B2B, es una oportunidad para destacar. Da prioridad a voces auténticas, como directivos, personal comercial y deportistas que compartan ideas reales, datos originales y detalles entre bastidores. Usa la IA para redactar o editar si te resulta útil, pero asegúrate de que las publicaciones finales suenen humanas y específicas de tu organización."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-04T09:43:40.792Z",
+      "source_changed": "2026-12-04T09:39:10.858483+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 604,
+    "url": "https://www.sponconsports.com/p/how-ksi-s-football-club-grew-renewal-values-by-45",
+    "source_name": "SponCon Sports",
+    "platform": "other",
+    "title": "How Dagenham & Redbridge lifted sponsorship renewal values 45% with digital inventory",
+    "paragraphs": [
+      "Dagenham & Redbridge, the sixth-tier English club co-owned by creator KSI, worked with consultant Alex Kopilow from April to June to audit its content and build a formal digital sponsorship inventory. The project produced 149 pitch-ready partnership ideas valued at roughly £3M, a custom rate card and a pricing calculator. Average renewal values rose 45%, and a new player-signing package for Gemini Sports delivered over 10M impressions on X in three months.",
+      "The key lesson for social teams is to treat channels as a year-round media product, not an add-on. Start by auditing which high-performing posts lack a sponsor, such as starting XI graphics, final scores and kit reveals, and package them with premium deals. Lock in partners before key moments like transfer windows, and work backward from the content calendar when planning sales.",
+      "Existing deals can also grow: adding an Instagram Stories takeover and sponsored matchday graphics doubled the value of the club's home matchday package with little extra production. Clubs should also produce formats such as post-win player selfie videos before selling them, building performance benchmarks so commercial teams can pitch proven concepts with confident pricing."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-03T15:05:25.517+00:00",
+    "created_at": "2026-12-04T09:38:38.605905+00:00",
+    "edited_at": null,
+    "slug": "how-dagenham-redbridge-lifted-sponsorship-renewal-values-45-with-604",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/30ae3d76-34f0-4dc4-a173-ecddcd2bf769/Untitled_Design__41_.png?t=1795983162",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Cómo Dagenham & Redbridge aumentó un 45 % el valor de las renovaciones de patrocinio con inventario digital",
+      "tokens": {
+        "in": 1471,
+        "out": 701
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Dagenham & Redbridge, el club inglés de sexta categoría copropiedad del creador KSI, trabajó con el consultor Alex Kopilow de abril a junio para auditar su contenido y crear un inventario formal de patrocinio digital. El proyecto generó 149 ideas de colaboración listas para presentar, valoradas en unos 3 millones de libras, una tarifa personalizada y una calculadora de precios. El valor medio de las renovaciones aumentó un 45 %, y un nuevo paquete por el fichaje de un jugador para Gemini Sports logró más de 10 millones de impresiones en X en tres meses.",
+        "La lección clave para los equipos de redes sociales es tratar los canales como un producto de medios que funciona todo el año, no como un añadido. Empieza auditando qué publicaciones de alto rendimiento no tienen patrocinador, como los gráficos de la alineación inicial, los resultados finales y las presentaciones de equipaciones, y empaquétalas con acuerdos premium. Cierra acuerdos con los socios antes de momentos clave como los mercados de fichajes, y planifica las ventas partiendo del calendario de contenidos hacia atrás.",
+        "Los acuerdos existentes también pueden crecer: añadir una toma de control de Instagram Stories y gráficos patrocinados del día de partido duplicó el valor del paquete de partidos en casa del club con muy poca producción extra. Los clubes también deberían producir formatos como los vídeos de selfis de jugadores tras una victoria antes de venderlos, creando referencias de rendimiento para que los equipos comerciales puedan presentar conceptos probados con precios seguros."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-04T09:43:47.073Z",
+      "source_changed": "2026-12-04T09:38:38.605905+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 607,
+    "url": "https://socialgeekpro.beehiiv.com/p/meta-desmonta-facebook-app-a-app#3",
+    "source_name": "SocialGeek News",
+    "platform": "instagram",
+    "title": "Black Friday tactic: long Instagram Lives to hold the top of the Stories tray",
+    "paragraphs": [
+      "Fashion brand EME STUDIOS used a clever Instagram tactic during Black Friday. It started a live broadcast showing a countdown lasting several hours ahead of its discounts of up to 50%, with an early-access link to its website. Because Instagram Lives appear at the front of the Stories tray and stand out visually, the brand stayed in that prime spot for as long as the broadcast ran.",
+      "Sports teams can borrow this cheap, native approach for high-demand moments: ticket releases, new kit launches, merchandise drops, transfer-window deadlines or a countdown to kick-off. A long countdown live keeps the club at the front of fans' Stories and builds anticipation, while an early-access link can drive sales or sign-ups.",
+      "The newsletter notes the trick works only while few accounts use it, so timing matters. Clubs should save it for genuine big moments, pair it with a clear call to action and sponsor integration where relevant, and avoid overusing it so fans do not learn to ignore it."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-03T12:12:00+00:00",
+    "created_at": "2026-12-04T09:38:55.341722+00:00",
+    "edited_at": null,
+    "slug": "black-friday-tactic-long-instagram-lives-to-hold-the-top-of-the-607",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/manual-2026-12-02-4.jpg",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Táctica de Black Friday: Lives largos en Instagram para mantener el primer puesto en la bandeja de Stories",
+      "tokens": {
+        "in": 1410,
+        "out": 609
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "La marca de moda EME STUDIOS utilizó una táctica muy ingeniosa en Instagram durante el Black Friday. Inició una emisión en directo con una cuenta atrás de varias horas antes de sus descuentos de hasta el 50 %, con un enlace de acceso anticipado a su web. Como los Lives de Instagram aparecen al principio de la bandeja de Stories y destacan visualmente, la marca se mantuvo en ese lugar privilegiado mientras duró la emisión.",
+        "Los equipos deportivos pueden adoptar este enfoque barato y nativo para momentos de mucha demanda: lanzamientos de entradas, presentaciones de nuevas equipaciones, lanzamientos de merchandising, cierres del mercado de fichajes o una cuenta atrás para el inicio del partido. Un live largo con cuenta atrás mantiene al club al principio de las Stories de los aficionados y genera expectación, mientras que un enlace de acceso anticipado puede impulsar las ventas o los registros.",
+        "La newsletter señala que el truco solo funciona mientras pocas cuentas lo utilicen, así que el momento es clave. Los clubes deberían reservarlo para grandes momentos de verdad, combinarlo con una llamada a la acción clara y con la integración de patrocinadores cuando proceda, y evitar abusar de él para que los aficionados no aprendan a ignorarlo."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-04T09:43:57.949Z",
+      "source_changed": "2026-12-04T09:38:55.341722+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 606,
+    "url": "https://socialgeekpro.beehiiv.com/p/meta-desmonta-facebook-app-a-app#2",
+    "source_name": "SocialGeek News",
+    "platform": "other",
+    "title": "Metricool study: big audiences no longer guarantee strong social media performance",
+    "paragraphs": [
+      "Metricool's annual social media report analysed 317 million posts from 2.2 million accounts across 10 platforms between January and September 2026, compared with the same period of 2025. Its CEO's main takeaway is that a large following does not automatically deliver strong results. Smaller accounts gained interactions on six platforms, and on X accounts with 2,000 to 10,000 followers saw interactions rise 62%.",
+      "Other findings: 77% of TikTok views come from the For You feed, Instagram carousels earn 3.4 times more interactions than single images, LinkedIn company pages get 14 times more shares than personal profiles, YouTube views rose 55%, Facebook Reels interactions grew 49% and Threads impressions per post rose 30%. The report warns that metric changes on Instagram, Facebook and YouTube make year-on-year comparisons tricky.",
+      "For clubs, leagues and athletes, the message is to stop chasing follower counts and benchmark each format on each network. Carousels for matchday recaps, LinkedIn company posts for commercial and partnership news, and growing YouTube and Threads channels all deserve dedicated testing, with performance measured per format rather than by audience size."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-03T12:12:00+00:00",
+    "created_at": "2026-12-04T09:38:54.992438+00:00",
+    "edited_at": null,
+    "slug": "metricool-study-big-audiences-no-longer-guarantee-strong-social-media-606",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/9348ec25c5cdca77-16x9.jpg",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Estudio de Metricool: tener una gran audiencia ya no garantiza un buen rendimiento en redes sociales",
+      "tokens": {
+        "in": 1467,
+        "out": 708
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "El informe anual de redes sociales de Metricool analizó 317 millones de posts de 2,2 millones de cuentas en 10 plataformas entre enero y septiembre de 2026, en comparación con el mismo periodo de 2025. La principal conclusión de su CEO es que tener muchos seguidores no garantiza automáticamente buenos resultados. Las cuentas más pequeñas ganaron interacciones en seis plataformas, y en X las cuentas con entre 2.000 y 10.000 seguidores vieron aumentar sus interacciones un 62 %.",
+        "Otros hallazgos: el 77 % de las visualizaciones de TikTok procede del feed Para ti, los carruseles de Instagram obtienen 3,4 veces más interacciones que las imágenes individuales, las páginas de empresa de LinkedIn consiguen 14 veces más veces compartidas que los perfiles personales, las visualizaciones de YouTube crecieron un 55 %, las interacciones de los Reels de Facebook aumentaron un 49 % y las impresiones por post en Threads subieron un 30 %. El informe advierte de que los cambios en las métricas de Instagram, Facebook y YouTube dificultan las comparaciones interanuales.",
+        "Para clubes, ligas y deportistas, el mensaje es dejar de perseguir el número de seguidores y comparar el rendimiento de cada formato en cada red. Los carruseles para los resúmenes del día de partido, los posts de empresa en LinkedIn para novedades comerciales y de patrocinios, y los canales de YouTube y Threads en crecimiento merecen pruebas específicas, midiendo el rendimiento por formato y no por tamaño de audiencia."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-04T09:44:03.646Z",
+      "source_changed": "2026-12-04T09:38:54.992438+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 605,
+    "url": "https://socialgeekpro.beehiiv.com/p/meta-desmonta-facebook-app-a-app",
+    "source_name": "SocialGeek News",
+    "platform": "instagram",
+    "title": "Instagram gives long horizontal video the biggest slot at the top of Explore",
+    "paragraphs": [
+      "Instagram is pushing horizontal video again. In Explore, the largest block at the top is now a full-width 16:9 video, in the example spotted a lesson of just over six minutes, with the usual vertical 9:16 grid underneath. The move fits with Features, the horizontal format of up to 90 minutes Instagram has been testing with US creators, and signals a push toward YouTube-style watch time.",
+      "For sports social teams, this opens a new home for content that is usually trimmed down to vertical clips. Extended highlights, tactical breakdowns, press conference cuts, training-ground features and behind-the-scenes mini-documentaries can be repurposed in their original landscape format. Pieces of roughly three to eight minutes with real value are a sensible place to start testing.",
+      "Because these videos compete for the most prominent Explore slot, the first few seconds and the thumbnail matter a lot. Clubs and athletes should track retention and average watch time rather than reach alone, and move early before the format becomes crowded with brands and creators."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-03T12:12:00+00:00",
+    "created_at": "2026-12-04T09:38:54.628871+00:00",
+    "edited_at": null,
+    "slug": "instagram-gives-long-horizontal-video-the-biggest-slot-at-the-top-of-605",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/manual-2026-12-02-2.jpg",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Instagram da al vídeo horizontal largo el mayor espacio en la parte superior de Explore",
+      "tokens": {
+        "in": 1411,
+        "out": 604
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Instagram vuelve a apostar por el vídeo horizontal. En Explore, el bloque más grande de la parte superior es ahora un vídeo 16:9 a todo el ancho, en el ejemplo detectado una lección de poco más de seis minutos, con la habitual cuadrícula vertical 9:16 debajo. El movimiento encaja con Features, el formato horizontal de hasta 90 minutos que Instagram ha estado probando con creadores de EE. UU., y señala un impulso hacia un tiempo de visualización al estilo de YouTube.",
+        "Para los equipos de redes sociales deportivas, esto abre un nuevo hogar para contenidos que normalmente se recortan en clips verticales. Resúmenes extendidos, análisis tácticos, fragmentos de ruedas de prensa, reportajes desde el campo de entrenamiento y minidocumentales entre bambalinas pueden reutilizarse en su formato horizontal original. Las piezas de entre tres y ocho minutos aproximadamente que aporten un valor real son un punto de partida sensato para empezar a probar.",
+        "Como estos vídeos compiten por el espacio más destacado de Explore, los primeros segundos y la miniatura importan mucho. Los clubes y los deportistas deberían seguir la retención y el tiempo medio de visualización, y no solo el reach, y moverse pronto, antes de que el formato se llene de marcas y creadores."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-04T09:43:52.860Z",
+      "source_changed": "2026-12-04T09:38:54.628871+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 592,
+    "url": "https://frontofficesports.com/article/mlb-retain-website-staff-shift-content-lockout/",
+    "source_name": "Front Office Sports",
+    "platform": "other",
+    "title": "MLB scrubs player likenesses from MLB.com and social channels during lockout, keeps content staff",
+    "paragraphs": [
+      "With the owners' lockout of players now in effect, MLB has pulled player images and video highlights from MLB.com and launched alternate versions of its site and all 30 club sites without player likenesses. Its official social accounts are making similar changes, mirroring the approach used during the 2021–22 lockout, which lasted 99 days.",
+      "Industry sources say no MLB.com furloughs are planned. Staff will instead produce content that fits the new guidelines, lean heavily on the game's history and work on longer-term multi-platform projects. Online stores continue selling player jerseys under separate contracts. With the dispute centred on a hard salary cap, there is concern that part or all of the 2027 season could be at risk.",
+      "For sports social teams, this is a playbook for running channels when star talent is off-limits. Archive storytelling, venue and fan-focused content, mascots, prospects outside the dispute and behind-the-scenes club stories can keep feeds active. Clubs in any league facing labor uncertainty should audit their content calendars now, map which assets depend on player likeness rights and build a library of history-driven formats ready to deploy."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-02T23:30:28+00:00",
+    "created_at": "2026-12-03T07:03:37.181062+00:00",
+    "edited_at": null,
+    "slug": "mlb-scrubs-player-likenesses-from-mlb-com-and-social-channels-during-592",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://frontofficesports.com/wp-content/uploads/2026/12/2024-08-06T005833Z_257496670_MT1USATODAY23920402_RTRMADP_3_MLB-HOUSTON-ASTROS-AT-TEXAS-RANGERS-scaled.jpg?quality=80&w=1024",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "La MLB elimina las imágenes de jugadores de MLB.com y de sus canales sociales durante el lockout, pero mantiene a su equipo de contenidos",
+      "tokens": {
+        "in": 1450,
+        "out": 719
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Con el lockout de los propietarios a los jugadores ya en vigor, la MLB ha retirado las imágenes de jugadores y los vídeos de highlights de MLB.com y ha lanzado versiones alternativas de su web y de las webs de los 30 clubes sin la imagen de los jugadores. Sus cuentas oficiales en redes sociales están haciendo cambios similares, en línea con el enfoque utilizado durante el lockout de 2021-22, que duró 99 días.",
+        "Fuentes del sector aseguran que no hay previstos despidos temporales en MLB.com. En su lugar, el personal producirá contenido que se ajuste a las nuevas directrices, se apoyará en gran medida en la historia del juego y trabajará en proyectos multiplataforma a más largo plazo. Las tiendas online siguen vendiendo camisetas de jugadores en virtud de contratos independientes. Con la disputa centrada en un tope salarial estricto, existe preocupación por que parte de la temporada 2027, o toda ella, pueda estar en riesgo.",
+        "Para los equipos de redes sociales deportivas, esto es un manual para gestionar canales cuando las estrellas están fuera de juego. El storytelling de archivo, el contenido centrado en estadios y aficionados, las mascotas, las promesas ajenas a la disputa y las historias del club entre bastidores pueden mantener los feeds activos. Los clubes de cualquier liga que se enfrenten a incertidumbre laboral deberían auditar ya sus calendarios de contenido, identificar qué recursos dependen de los derechos de imagen de los jugadores y crear una biblioteca de formatos basados en la historia listos para usar."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-03T10:20:48.276Z",
+      "source_changed": "2026-12-03T07:03:37.181062+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 584,
+    "url": "https://www.socialmediatoday.com/news/snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876233/",
+    "source_name": "Social Media Today",
+    "platform": "snapchat",
+    "title": "Snapchat rolls out its AI Smart Assistant to all advertisers worldwide",
+    "paragraphs": [
+      "Snapchat has made Snap Smart Assistant, its AI helper inside Snapchat Ads Manager, available to every advertiser globally after a limited launch in June. Users can ask questions in plain language and receive step-by-step guidance on campaign set-up based on their goals. The tool also spots when someone is stuck, keeps past conversations, and can hand over to live support.",
+      "Snapchat says human-support chats from advertisers fell by just under half between September and October as more people found answers directly in the tool. The company describes the assistant as a first step toward a fully agentic version, hinting that much more automated campaign creation could arrive on the platform.",
+      "For sports clubs, leagues and athletes with small paid-media teams, this lowers the barrier to running Snapchat campaigns aimed at younger fans, such as ticket pushes, merch drops or matchday promotions. Social teams can use the assistant to set up and troubleshoot campaigns faster, and should factor possible automated campaign tools into their 2027 planning."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-02T23:06:06+00:00",
+    "created_at": "2026-12-03T07:02:45.502247+00:00",
+    "edited_at": null,
+    "slug": "snapchat-rolls-out-its-ai-smart-assistant-to-all-advertisers-worldwide-584",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/jIGQ_zIOeXk1b1Yhw2hh0r1X-KAp02vXz-ScBrw8IZU/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9zbmFwY2hhdF9BSV9jYW1wYWlnbnMucG5n.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Snapchat lanza su Smart Assistant con IA para todos los anunciantes del mundo",
+      "tokens": {
+        "in": 1411,
+        "out": 622
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Snapchat ha puesto Snap Smart Assistant, su asistente de IA dentro de Snapchat Ads Manager, a disposición de todos los anunciantes del mundo tras un lanzamiento limitado en junio. Los usuarios pueden hacer preguntas en lenguaje natural y recibir una guía paso a paso para configurar campañas en función de sus objetivos. La herramienta también detecta cuándo alguien se ha quedado atascado, conserva las conversaciones anteriores y puede derivar a soporte en directo.",
+        "Snapchat asegura que los chats de soporte humano de los anunciantes cayeron casi a la mitad entre septiembre y octubre, a medida que más personas encontraban respuestas directamente en la herramienta. La compañía describe el asistente como un primer paso hacia una versión totalmente agéntica, lo que apunta a que en la plataforma podría llegar una creación de campañas mucho más automatizada.",
+        "Para clubes deportivos, ligas y deportistas con equipos pequeños de paid media, esto reduce la barrera para lanzar campañas en Snapchat dirigidas a aficionados más jóvenes, como impulsos de venta de entradas, lanzamientos de merchandising o promociones del día de partido. Los equipos de redes sociales pueden usar el asistente para configurar campañas y resolver problemas más rápido, y deberían tener en cuenta las posibles herramientas automatizadas de campañas en su planificación de 2027."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-03T10:20:54.334Z",
+      "source_changed": "2026-12-03T07:02:45.502247+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 539,
+    "url": "https://www.sponconsports.com/p/how-the-nhl-monetized-a-viral-dude-perfect-video",
+    "source_name": "SponCon Sports",
+    "platform": "youtube",
+    "title": "NHL and Dude Perfect bring back Impossible Wall with BODYARMOR sponsorship integration",
+    "paragraphs": [
+      "Dude Perfect has revived its Impossible Wall hockey challenge with the NHL, this time built around shared partner BODYARMOR. The sequel had players flipping BODYARMOR bottles on the ice, with co-branded rink boards giving the sponsor extra on-screen presence. It reached nearly 7M views across channels, far below the original 2025 video's almost 500M views, which Dude Perfect's then CEO called the best-performing hockey content in internet history.",
+      "Even with far fewer views, the sequel shows how a league can turn a proven viral format into sellable inventory. The NHL did not need to invent a new concept: it reused a format fans already knew and brought in a sponsor whose product could become part of the challenge itself, rather than just a logo slapped on afterwards.",
+      "For clubs and leagues, the takeaway is to audit past creator collaborations and top-performing videos for formats worth repeating with a partner. Look for sponsors whose products can be the challenge mechanic, add branded set elements like rink boards or signage, and pitch the original's results as proof of concept when selling the follow-up."
+    ],
+    "relevant": true,
+    "published_at": "2026-11-30T15:00:00+00:00",
+    "created_at": "2026-11-30T19:00:19.847372+00:00",
+    "edited_at": null,
+    "slug": "nhl-and-dude-perfect-bring-back-impossible-wall-with-bodyarmor-539",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/a9ec0e2a-ebb3-4c7e-8c50-f7cd01df1e71/nhl_dude_perfect_1200x630.png?t=1796012106",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "La NHL y Dude Perfect recuperan Impossible Wall con la integración del patrocinador BODYARMOR",
+      "tokens": {
+        "in": 1450,
+        "out": 647
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Dude Perfect ha recuperado su reto de hockey Impossible Wall junto con la NHL, esta vez construido en torno al socio común BODYARMOR. En la secuela, los jugadores hacían girar botellas de BODYARMOR en el hielo, mientras que las vallas de la pista con marca compartida daban al patrocinador más presencia en pantalla. Alcanzó casi 7 millones de visualizaciones entre todos los canales, muy por debajo de las casi 500 millones del vídeo original de 2025, que el entonces CEO de Dude Perfect calificó como el contenido de hockey con mejor rendimiento de la historia de internet.",
+        "Aunque tenga muchas menos visualizaciones, la secuela demuestra cómo una liga puede convertir un formato viral probado en inventario vendible. La NHL no necesitó inventar un concepto nuevo: reutilizó un formato que los aficionados ya conocían y sumó a un patrocinador cuyo producto podía formar parte del propio reto, en lugar de ser simplemente un logo pegado después.",
+        "Para clubes y ligas, la conclusión es revisar colaboraciones pasadas con creadores y los vídeos de mejor rendimiento en busca de formatos que merezca la pena repetir con un socio. Busca patrocinadores cuyos productos puedan ser la mecánica del reto, añade elementos de escenografía con marca, como las vallas de la pista o la cartelería, y presenta los resultados del original como prueba de concepto al vender la continuación."
+      ],
+      "image_title": "",
+      "translated_at": "2026-11-30T21:30:01.821Z",
+      "source_changed": "2026-11-30T19:00:19.847372+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 550,
+    "url": "https://frontofficesports.com/article/high-schools-are-pouring-money-into-state-of-the-art-video-boards/",
+    "source_name": "Front Office Sports",
+    "platform": "other",
+    "title": "High schools invest in pro-style video boards for sponsorship revenue and student content",
+    "paragraphs": [
+      "High school athletic departments across the US are installing LED video boards once seen only in pro and Power 4 venues. Daktronics says its high school business has grown by double digits each year since 2024, with products at about 2,500 schools in all 50 states. A single board typically brings in $50,000 to $70,000 a year in advertising, and some schools now sell sponsors for touchdowns and first downs.",
+      "Schools like Ohio's Pickerington North use student crews to produce player intros, hype videos, interviews and highlight reels for the boards. Daktronics launched DakClassroom in 2024, a curriculum on live event and media production, and some schools run official media clubs. Boards are also used for graduations, senior nights and planned movie nights.",
+      "For sports social teams, the lesson is that in-venue screens and social feeds can share one content pipeline: the same intros, graphics and highlights can be repurposed for Instagram, TikTok and YouTube. Moment-based sponsorships like a sponsored touchdown translate naturally into branded social clips. Clubs and leagues working with youth sports can also tap student creators as a low-cost talent pool."
+    ],
+    "relevant": true,
+    "published_at": "2026-11-30T11:00:00+00:00",
+    "created_at": "2026-11-30T19:01:10.005697+00:00",
+    "edited_at": null,
+    "slug": "high-schools-invest-in-pro-style-video-boards-for-sponsorship-revenue-550",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://frontofficesports.com/wp-content/uploads/2026/11/Santa-Margarita-HS_CA-DVN-1218x2184-59-17-scaled.jpg?quality=80&w=1024",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Los institutos invierten en videomarcadores de estilo profesional para obtener ingresos por patrocinio y contenido de estudiantes",
+      "tokens": {
+        "in": 1446,
+        "out": 690
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Los departamentos de deportes de institutos de todo Estados Unidos están instalando videomarcadores LED que antes solo se veían en recintos profesionales y de las Power 4. Daktronics asegura que su negocio en institutos ha crecido a doble dígito cada año desde 2024, con productos en unos 2.500 centros de los 50 estados. Un solo marcador suele generar entre 50.000 y 70.000 dólares al año en publicidad, y algunos centros ya venden patrocinios para touchdowns y first downs.",
+        "Centros como el Pickerington North, en Ohio, cuentan con equipos de estudiantes para producir presentaciones de jugadores, vídeos de hype, entrevistas y resúmenes de mejores jugadas para los marcadores. Daktronics lanzó DakClassroom en 2024, un programa formativo sobre producción de eventos en directo y de medios, y algunos centros tienen clubes de medios oficiales. Los marcadores también se usan en graduaciones, noches de los seniors y noches de cine programadas.",
+        "Para los equipos de redes sociales deportivas, la lección es que las pantallas del recinto y los feeds sociales pueden compartir un mismo flujo de contenido: las mismas presentaciones, gráficos y mejores jugadas se pueden reutilizar en Instagram, TikTok y YouTube. Los patrocinios basados en momentos, como un touchdown patrocinado, se traducen de forma natural en clips sociales de marca. Los clubes y las ligas que trabajan con el deporte base también pueden recurrir a estudiantes creadores como cantera de talento de bajo coste."
+      ],
+      "image_title": "",
+      "translated_at": "2026-11-30T21:30:08.757Z",
+      "source_changed": "2026-11-30T19:01:10.005697+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 540,
+    "url": "https://www.socialmediatoday.com/news/tiktok-celebrates-gamers-at-awards-event/875829/",
+    "source_name": "Social Media Today",
+    "platform": "tiktok",
+    "title": "TikTok steps up its push for gaming creators with live awards show in December",
+    "paragraphs": [
+      "TikTok is running a series of events celebrating gaming creators. It recently held its first Gaming Gala, which brought together gaming creators from the US and Canada, and a creator workshop at UC San Diego where students heard from established gamers. The series ends with a gaming awards event on December 10 at the Peacock Theater in Los Angeles, which will also stream live inside the app.",
+      "TikTok is investing here because gaming content performs strongly on the platform. The company has said gaming-related videos drew more than 3 trillion cumulative views in 2022. Many gaming creators still treat YouTube as their main home, but short clips on TikTok are helping them reach new audiences and build communities there.",
+      "For sports social teams, this shows that TikTok is actively promoting gaming creators and their audiences. Clubs with esports squads, gaming tie-ins or athletes who stream can lean into TikTok with short gameplay clips and collaborations with gaming creators. In-app broadcasts of live events are also a useful model for clubs planning award nights, kit launches or fan events."
+    ],
+    "relevant": true,
+    "published_at": "2026-11-29T23:23:16+00:00",
+    "created_at": "2026-11-30T19:00:30.827398+00:00",
+    "edited_at": null,
+    "slug": "tiktok-steps-up-its-push-for-gaming-creators-with-live-awards-show-in-540",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/bZJUTYTP8TRtH4V4KOIH96rAtkgRE3NnoumkcJTkyN8/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aWt0b2tfZ2FtaW5nX2dhbGEucG5n.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "TikTok refuerza su apuesta por los creadores de gaming con una gala de premios en directo en diciembre",
+      "tokens": {
+        "in": 1418,
+        "out": 651
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "TikTok está organizando una serie de eventos para celebrar a los creadores de gaming. Hace poco celebró su primera Gaming Gala, que reunió a creadores de gaming de Estados Unidos y Canadá, y un taller para creadores en la UC San Diego, donde los estudiantes escucharon a gamers consolidados. La serie termina con una gala de premios de gaming el 10 de diciembre en el Peacock Theater de Los Ángeles, que también se emitirá en directo dentro de la app.",
+        "TikTok invierte en este ámbito porque el contenido de gaming tiene un gran rendimiento en la plataforma. La compañía ha afirmado que los vídeos relacionados con los videojuegos acumularon más de 3 billones de visualizaciones en 2022. Muchos creadores de gaming siguen considerando YouTube su hogar principal, pero los clips cortos en TikTok les están ayudando a llegar a nuevas audiencias y a crear comunidades allí.",
+        "Para los equipos de redes sociales deportivos, esto demuestra que TikTok está promocionando activamente a los creadores de gaming y a sus audiencias. Los clubes con equipos de esports, colaboraciones con videojuegos o deportistas que hacen streaming pueden apostar por TikTok con clips cortos de partidas y colaboraciones con creadores de gaming. Las emisiones dentro de la app de eventos en directo también son un modelo útil para los clubes que planifican galas de premios, lanzamientos de equipaciones o eventos para aficionados."
+      ],
+      "image_title": "",
+      "translated_at": "2026-11-30T21:30:14.696Z",
+      "source_changed": "2026-11-30T19:00:30.827398+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 544,
+    "url": "https://www.socialmediatoday.com/news/x-expands-access-to-video-creation-features/875824/",
+    "source_name": "Social Media Today",
+    "platform": "x",
+    "title": "X opens vertical video editor, 20-item carousels, clipping and live studio to all users",
+    "paragraphs": [
+      "X has made a set of video creation tools available to all users after extended testing. The upgraded Media Editor supports segmented recording, green screen, one-tap conversion of horizontal footage to vertical, auto-generated captions, trimming, text overlays and custom thumbnails. Users can also post side-scrolling carousels of up to 20 images or videos, and the React with Video option for responding to posts with video commentary is now more widely available.",
+      "X also widened access to clipping, which lets users lift a 5 to 60 second moment from any video longer than two minutes and post a reaction. Each clip credits and links to the original, and both parties can earn from views. An upgraded live studio adds scheduling, chat permissions, effects and analytics, while a new profile filter surfaces past streams. X says video posts get five times more reach and engagement, and 36% of impressions now go to video.",
+      "For sports social teams, this makes X a stronger home for native vertical content: reframe broadcast-style highlights in one tap, caption them for silent viewing and publish matchday galleries as 20-item carousels. Clubs should post longer press conferences and full-match recaps so fans can clip key moments that link back to the official account, and use live studio scheduling and analytics for pre-match shows and watchalongs."
+    ],
+    "relevant": true,
+    "published_at": "2026-11-29T02:19:34+00:00",
+    "created_at": "2026-11-30T19:00:54.28992+00:00",
+    "edited_at": null,
+    "slug": "x-opens-vertical-video-editor-20-item-carousels-clipping-and-live-544",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/zozwV2IXWdY_S8N63LSg_FEKHn95DSFYtllV5cikoxk/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS94X2NsaXBwaW5nLnBuZw==.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "X abre a todos los usuarios el editor de vídeo vertical, los carruseles de 20 elementos, el clipping y el estudio en directo",
+      "tokens": {
+        "in": 1490,
+        "out": 798
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "X ha puesto a disposición de todos los usuarios un conjunto de herramientas de creación de vídeo tras un largo periodo de pruebas. El Media Editor mejorado permite grabar por segmentos, usar croma (green screen), convertir con un toque material horizontal a vertical, generar subtítulos automáticos, recortar, añadir texto superpuesto y personalizar las miniaturas. Los usuarios también pueden publicar carruseles de desplazamiento lateral de hasta 20 imágenes o vídeos, y la opción React with Video, para responder a los posts con comentarios en vídeo, está ahora más ampliamente disponible.",
+        "X también ha ampliado el acceso al clipping, que permite extraer un momento de entre 5 y 60 segundos de cualquier vídeo de más de dos minutos y publicar una reacción. Cada clip da crédito al original y enlaza a él, y ambas partes pueden obtener ingresos por las visualizaciones. Un estudio en directo mejorado incorpora programación, permisos de chat, efectos y analíticas, mientras que un nuevo filtro de perfil muestra los directos anteriores. X asegura que los posts con vídeo consiguen cinco veces más reach y engagement, y que el 36 % de las impresiones se destinan ya a vídeo.",
+        "Para los equipos de redes sociales deportivas, esto convierte a X en un mejor hogar para el contenido vertical nativo: reencuadra con un toque resúmenes al estilo de la retransmisión, ponles subtítulos para verlos sin sonido y publica galerías del día del partido como carruseles de 20 elementos. Los clubes deberían publicar ruedas de prensa más largas y resúmenes de partidos completos para que los aficionados puedan recortar momentos clave que enlacen con la cuenta oficial, y aprovechar la programación y las analíticas del estudio en directo para los programas previos al partido y los watchalongs."
+      ],
+      "image_title": "",
+      "translated_at": "2026-11-30T21:30:21.847Z",
+      "source_changed": "2026-11-30T19:00:54.28992+00:00",
+      "meta_description": ""
+    }
+  },
+  {
     "id": 508,
     "url": "https://frontofficesports.com/article/pat-mcafee-aaron-rodgers-steelers-mccarthy-sleep/",
     "source_name": "Front Office Sports",
@@ -703,53 +2301,6 @@
     }
   },
   {
-    "id": 399,
-    "url": "https://socialgeekpro.beehiiv.com/p/ya-tenemos-gta-vi#2",
-    "source_name": "SocialGeek News",
-    "platform": "other",
-    "title": "Twitch brings back Hosting and tests shoppable ads at TwitchCon",
-    "paragraphs": [
-      "At TwitchCon, Twitch announced that Hosting is returning, with tests starting at the end of the year: an offline channel can show another live stream with shared chat, and 'Host Trains' rotate audiences across chosen channels. Streamers will also be able to invite up to seven viewers into Luna games using their phones as controllers, and a new apprentice moderator role can time out users but not ban them.",
-      "On the business side, shoppable ads are in desktop beta for US and Canadian advertisers, letting viewers add products to a cart mid-stream. A skippable ad format enters open beta in December, with international shopping planned for early 2027. Twitch says creators landing sponsorships have quadrupled in a year, while total payouts have doubled.",
-      "For esports teams, clubs and athletes who stream, Hosting and Host Trains are a simple way to share audiences with partner creators or squad members. Sports brands can treat live streams as both a showcase and a store, and sponsorships with gaming streamers look increasingly attractive as live viewing grows."
-    ],
-    "relevant": true,
-    "published_at": "2026-11-19T12:13:00+00:00",
-    "created_at": "2026-11-19T15:40:23.071854+00:00",
-    "edited_at": null,
-    "slug": "twitch-brings-back-hosting-and-tests-shoppable-ads-at-twitchcon-399",
-    "meta_title": null,
-    "meta_description": null,
-    "takeaways": [],
-    "faq": [],
-    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/a0ddc3d2de3394f6-16x9.jpg",
-    "es": {
-      "faq": [],
-      "model": "claude-sonnet-5-5",
-      "title": "Twitch recupera el Hosting y prueba anuncios con compra integrada en la TwitchCon",
-      "tokens": {
-        "in": 1417,
-        "out": 622
-      },
-      "excerpt": "",
-      "cta_text": "",
-      "body_html": "",
-      "cta_title": "",
-      "image_alt": "",
-      "takeaways": [],
-      "meta_title": "",
-      "paragraphs": [
-        "En la TwitchCon, Twitch anunció que vuelve el Hosting, con pruebas que empezarán a finales de año: un canal offline podrá mostrar otro directo con chat compartido, y los «Host Trains» rotarán audiencias entre canales elegidos. Los streamers también podrán invitar hasta a siete espectadores a partidas de Luna usando sus móviles como mandos, y un nuevo rol de moderador aprendiz podrá aplicar suspensiones temporales a usuarios, pero no banearlos.",
-        "En el plano comercial, los anuncios con compra integrada están en beta para escritorio para anunciantes de Estados Unidos y Canadá, y permiten a los espectadores añadir productos a un carrito durante el directo. Un formato de anuncio que se puede saltar entra en beta abierta en diciembre, y las compras internacionales están previstas para principios de 2027. Twitch asegura que los creadores que consiguen patrocinios se han cuadruplicado en un año, mientras que los pagos totales se han duplicado.",
-        "Para los equipos de esports, los clubes y los deportistas que hacen streaming, el Hosting y los Host Trains son una forma sencilla de compartir audiencia con creadores aliados o miembros del equipo. Las marcas deportivas pueden tratar los directos como escaparate y tienda a la vez, y los patrocinios con streamers de gaming resultan cada vez más atractivos a medida que crece el consumo en directo."
-      ],
-      "image_title": "",
-      "translated_at": "2026-11-19T17:27:12.035Z",
-      "source_changed": "2026-11-19T15:40:23.071854+00:00",
-      "meta_description": ""
-    }
-  },
-  {
     "id": 400,
     "url": "https://socialgeekpro.beehiiv.com/p/ya-tenemos-gta-vi#3",
     "source_name": "SocialGeek News",
@@ -840,6 +2391,53 @@
       "image_title": "",
       "translated_at": "2026-11-19T17:27:17.767Z",
       "source_changed": "2026-11-19T15:40:22.869766+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 399,
+    "url": "https://socialgeekpro.beehiiv.com/p/ya-tenemos-gta-vi#2",
+    "source_name": "SocialGeek News",
+    "platform": "other",
+    "title": "Twitch brings back Hosting and tests shoppable ads at TwitchCon",
+    "paragraphs": [
+      "At TwitchCon, Twitch announced that Hosting is returning, with tests starting at the end of the year: an offline channel can show another live stream with shared chat, and 'Host Trains' rotate audiences across chosen channels. Streamers will also be able to invite up to seven viewers into Luna games using their phones as controllers, and a new apprentice moderator role can time out users but not ban them.",
+      "On the business side, shoppable ads are in desktop beta for US and Canadian advertisers, letting viewers add products to a cart mid-stream. A skippable ad format enters open beta in December, with international shopping planned for early 2027. Twitch says creators landing sponsorships have quadrupled in a year, while total payouts have doubled.",
+      "For esports teams, clubs and athletes who stream, Hosting and Host Trains are a simple way to share audiences with partner creators or squad members. Sports brands can treat live streams as both a showcase and a store, and sponsorships with gaming streamers look increasingly attractive as live viewing grows."
+    ],
+    "relevant": true,
+    "published_at": "2026-11-19T12:13:00+00:00",
+    "created_at": "2026-11-19T15:40:23.071854+00:00",
+    "edited_at": null,
+    "slug": "twitch-brings-back-hosting-and-tests-shoppable-ads-at-twitchcon-399",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/a0ddc3d2de3394f6-16x9.jpg",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Twitch recupera el Hosting y prueba anuncios con compra integrada en la TwitchCon",
+      "tokens": {
+        "in": 1417,
+        "out": 622
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "En la TwitchCon, Twitch anunció que vuelve el Hosting, con pruebas que empezarán a finales de año: un canal offline podrá mostrar otro directo con chat compartido, y los «Host Trains» rotarán audiencias entre canales elegidos. Los streamers también podrán invitar hasta a siete espectadores a partidas de Luna usando sus móviles como mandos, y un nuevo rol de moderador aprendiz podrá aplicar suspensiones temporales a usuarios, pero no banearlos.",
+        "En el plano comercial, los anuncios con compra integrada están en beta para escritorio para anunciantes de Estados Unidos y Canadá, y permiten a los espectadores añadir productos a un carrito durante el directo. Un formato de anuncio que se puede saltar entra en beta abierta en diciembre, y las compras internacionales están previstas para principios de 2027. Twitch asegura que los creadores que consiguen patrocinios se han cuadruplicado en un año, mientras que los pagos totales se han duplicado.",
+        "Para los equipos de esports, los clubes y los deportistas que hacen streaming, el Hosting y los Host Trains son una forma sencilla de compartir audiencia con creadores aliados o miembros del equipo. Las marcas deportivas pueden tratar los directos como escaparate y tienda a la vez, y los patrocinios con streamers de gaming resultan cada vez más atractivos a medida que crece el consumo en directo."
+      ],
+      "image_title": "",
+      "translated_at": "2026-11-19T17:27:12.035Z",
+      "source_changed": "2026-11-19T15:40:23.071854+00:00",
       "meta_description": ""
     }
   },
@@ -1502,53 +3100,6 @@
     }
   },
   {
-    "id": 295,
-    "url": "https://socialgeekpro.beehiiv.com/p/espa-a-estudia-suspender-tiktok",
-    "source_name": "SocialGeek News",
-    "platform": "tiktok",
-    "title": "TikTok launches Social MCP to manage brand presence through AI conversations",
-    "paragraphs": [
-      "TikTok has introduced Social MCP, a tool that lets brands run social listening, trend analysis and audience sentiment tracking through a direct conversation with AI. It is designed to spot opportunities before they go viral, move from insights to content ideas and strategy, and identify organic videos that are performing well so they can be turned into Spark Ads.",
-      "For sports social teams, this could shorten the gap between a viral moment on matchday and a planned response. A club could ask the tool which fan conversations are rising around a signing or rivalry, adjust its content plan in real time, and quickly boost its best-performing organic clips as Spark Ads for sponsors or ticket and merchandise campaigns.",
-      "The key is to keep human judgement in the loop: AI can surface the trends, but the team still decides which ones fit the club's voice and values."
-    ],
-    "relevant": true,
-    "published_at": "2026-11-12T12:13:00+00:00",
-    "created_at": "2026-11-12T15:05:04.236378+00:00",
-    "edited_at": null,
-    "slug": "tiktok-launches-social-mcp-to-manage-brand-presence-through-ai-295",
-    "meta_title": null,
-    "meta_description": null,
-    "takeaways": [],
-    "faq": [],
-    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/manual-2026-11-11-1.jpg",
-    "es": {
-      "faq": [],
-      "model": "claude-sonnet-5-5",
-      "title": "TikTok lanza Social MCP para gestionar la presencia de marca mediante conversaciones con IA",
-      "tokens": {
-        "in": 1344,
-        "out": 522
-      },
-      "excerpt": "",
-      "cta_text": "",
-      "body_html": "",
-      "cta_title": "",
-      "image_alt": "",
-      "takeaways": [],
-      "meta_title": "",
-      "paragraphs": [
-        "TikTok ha presentado Social MCP, una herramienta que permite a las marcas hacer social listening, análisis de tendencias y seguimiento del sentimiento de la audiencia a través de una conversación directa con IA. Está diseñada para detectar oportunidades antes de que se vuelvan virales, pasar de los insights a ideas de contenido y estrategia, e identificar vídeos orgánicos que están funcionando bien para convertirlos en Spark Ads.",
-        "Para los equipos de redes sociales deportivas, esto podría acortar la distancia entre un momento viral en día de partido y una respuesta planificada. Un club podría preguntar a la herramienta qué conversaciones de aficionados están creciendo en torno a un fichaje o una rivalidad, ajustar su plan de contenidos en tiempo real e impulsar rápidamente sus clips orgánicos de mejor rendimiento como Spark Ads para patrocinadores o para campañas de entradas y merchandising.",
-        "La clave está en mantener el criterio humano en el proceso: la IA puede sacar a la superficie las tendencias, pero es el equipo quien decide cuáles encajan con la voz y los valores del club."
-      ],
-      "image_title": "",
-      "translated_at": "2026-11-12T16:54:00.482Z",
-      "source_changed": "2026-11-12T15:05:04.236378+00:00",
-      "meta_description": ""
-    }
-  },
-  {
     "id": 296,
     "url": "https://socialgeekpro.beehiiv.com/p/espa-a-estudia-suspender-tiktok#2",
     "source_name": "SocialGeek News",
@@ -1592,6 +3143,53 @@
       "image_title": "",
       "translated_at": "2026-11-12T16:54:11.153Z",
       "source_changed": "2026-11-12T15:05:04.855566+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 295,
+    "url": "https://socialgeekpro.beehiiv.com/p/espa-a-estudia-suspender-tiktok",
+    "source_name": "SocialGeek News",
+    "platform": "tiktok",
+    "title": "TikTok launches Social MCP to manage brand presence through AI conversations",
+    "paragraphs": [
+      "TikTok has introduced Social MCP, a tool that lets brands run social listening, trend analysis and audience sentiment tracking through a direct conversation with AI. It is designed to spot opportunities before they go viral, move from insights to content ideas and strategy, and identify organic videos that are performing well so they can be turned into Spark Ads.",
+      "For sports social teams, this could shorten the gap between a viral moment on matchday and a planned response. A club could ask the tool which fan conversations are rising around a signing or rivalry, adjust its content plan in real time, and quickly boost its best-performing organic clips as Spark Ads for sponsors or ticket and merchandise campaigns.",
+      "The key is to keep human judgement in the loop: AI can surface the trends, but the team still decides which ones fit the club's voice and values."
+    ],
+    "relevant": true,
+    "published_at": "2026-11-12T12:13:00+00:00",
+    "created_at": "2026-11-12T15:05:04.236378+00:00",
+    "edited_at": null,
+    "slug": "tiktok-launches-social-mcp-to-manage-brand-presence-through-ai-295",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/manual-2026-11-11-1.jpg",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "TikTok lanza Social MCP para gestionar la presencia de marca mediante conversaciones con IA",
+      "tokens": {
+        "in": 1344,
+        "out": 522
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "TikTok ha presentado Social MCP, una herramienta que permite a las marcas hacer social listening, análisis de tendencias y seguimiento del sentimiento de la audiencia a través de una conversación directa con IA. Está diseñada para detectar oportunidades antes de que se vuelvan virales, pasar de los insights a ideas de contenido y estrategia, e identificar vídeos orgánicos que están funcionando bien para convertirlos en Spark Ads.",
+        "Para los equipos de redes sociales deportivas, esto podría acortar la distancia entre un momento viral en día de partido y una respuesta planificada. Un club podría preguntar a la herramienta qué conversaciones de aficionados están creciendo en torno a un fichaje o una rivalidad, ajustar su plan de contenidos en tiempo real e impulsar rápidamente sus clips orgánicos de mejor rendimiento como Spark Ads para patrocinadores o para campañas de entradas y merchandising.",
+        "La clave está en mantener el criterio humano en el proceso: la IA puede sacar a la superficie las tendencias, pero es el equipo quien decide cuáles encajan con la voz y los valores del club."
+      ],
+      "image_title": "",
+      "translated_at": "2026-11-12T16:54:00.482Z",
+      "source_changed": "2026-11-12T15:05:04.236378+00:00",
       "meta_description": ""
     }
   },
@@ -2064,6 +3662,51 @@
     }
   },
   {
+    "id": 211,
+    "url": "https://socialgeekpro.beehiiv.com/p/instagram-va-a-por-youtube#3",
+    "source_name": "SocialGeek News",
+    "platform": "youtube",
+    "title": "Study finds citing sources in YouTube descriptions boosts trust and sharing",
+    "paragraphs": [
+      "A new study shows that YouTube creators who list their sources in video descriptions earn more viewer trust and make audiences more willing to share their content. It also found that adopting newsroom habits, such as citing, adding context and correcting errors, improves how trustworthy news videos are perceived, a lesson that extends beyond journalists to brands and creators.",
+      "Sports channels publishing explainers, tactical analysis, stats breakdowns or transfer and injury updates can apply this directly. Linking official data providers, league statements or original interviews in descriptions helps clubs and athletes stand out from rumor accounts, protect credibility and potentially increase shares among fans who want reliable information."
+    ],
+    "relevant": true,
+    "published_at": "2026-11-05T12:13:00+00:00",
+    "created_at": "2026-11-05T14:33:06.48491+00:00",
+    "edited_at": null,
+    "slug": "study-finds-citing-sources-in-youtube-descriptions-boosts-trust-and-211",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/f972c0f35f28857c-16x9.jpg",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Un estudio revela que citar las fuentes en las descripciones de YouTube aumenta la confianza y las veces que se comparte",
+      "tokens": {
+        "in": 1297,
+        "out": 483
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Un nuevo estudio demuestra que los creadores de YouTube que enumeran sus fuentes en las descripciones de los vídeos ganan más confianza entre los espectadores y logran que las audiencias estén más dispuestas a compartir su contenido. También concluye que adoptar hábitos propios de una redacción, como citar, aportar contexto y corregir errores, mejora la percepción de fiabilidad de los vídeos de noticias, una lección que va más allá de los periodistas y que sirve también para marcas y creadores.",
+        "Los canales deportivos que publican explicativos, análisis tácticos, desgloses de estadísticas o novedades sobre fichajes y lesiones pueden aplicarlo directamente. Enlazar en las descripciones a proveedores oficiales de datos, comunicados de las ligas o entrevistas originales ayuda a clubes y deportistas a diferenciarse de las cuentas de rumores, a proteger su credibilidad y, potencialmente, a lograr que compartan más los aficionados que buscan información fiable."
+      ],
+      "image_title": "",
+      "translated_at": "2026-11-05T15:30:15.920Z",
+      "source_changed": "2026-11-05T14:33:06.48491+00:00",
+      "meta_description": ""
+    }
+  },
+  {
     "id": 209,
     "url": "https://socialgeekpro.beehiiv.com/p/instagram-va-a-por-youtube",
     "source_name": "SocialGeek News",
@@ -2152,51 +3795,6 @@
       "image_title": "",
       "translated_at": "2026-11-05T15:30:20.586Z",
       "source_changed": "2026-11-05T14:33:06.074643+00:00",
-      "meta_description": ""
-    }
-  },
-  {
-    "id": 211,
-    "url": "https://socialgeekpro.beehiiv.com/p/instagram-va-a-por-youtube#3",
-    "source_name": "SocialGeek News",
-    "platform": "youtube",
-    "title": "Study finds citing sources in YouTube descriptions boosts trust and sharing",
-    "paragraphs": [
-      "A new study shows that YouTube creators who list their sources in video descriptions earn more viewer trust and make audiences more willing to share their content. It also found that adopting newsroom habits, such as citing, adding context and correcting errors, improves how trustworthy news videos are perceived, a lesson that extends beyond journalists to brands and creators.",
-      "Sports channels publishing explainers, tactical analysis, stats breakdowns or transfer and injury updates can apply this directly. Linking official data providers, league statements or original interviews in descriptions helps clubs and athletes stand out from rumor accounts, protect credibility and potentially increase shares among fans who want reliable information."
-    ],
-    "relevant": true,
-    "published_at": "2026-11-05T12:13:00+00:00",
-    "created_at": "2026-11-05T14:33:06.48491+00:00",
-    "edited_at": null,
-    "slug": "study-finds-citing-sources-in-youtube-descriptions-boosts-trust-and-211",
-    "meta_title": null,
-    "meta_description": null,
-    "takeaways": [],
-    "faq": [],
-    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/f972c0f35f28857c-16x9.jpg",
-    "es": {
-      "faq": [],
-      "model": "claude-sonnet-5-5",
-      "title": "Un estudio revela que citar las fuentes en las descripciones de YouTube aumenta la confianza y las veces que se comparte",
-      "tokens": {
-        "in": 1297,
-        "out": 483
-      },
-      "excerpt": "",
-      "cta_text": "",
-      "body_html": "",
-      "cta_title": "",
-      "image_alt": "",
-      "takeaways": [],
-      "meta_title": "",
-      "paragraphs": [
-        "Un nuevo estudio demuestra que los creadores de YouTube que enumeran sus fuentes en las descripciones de los vídeos ganan más confianza entre los espectadores y logran que las audiencias estén más dispuestas a compartir su contenido. También concluye que adoptar hábitos propios de una redacción, como citar, aportar contexto y corregir errores, mejora la percepción de fiabilidad de los vídeos de noticias, una lección que va más allá de los periodistas y que sirve también para marcas y creadores.",
-        "Los canales deportivos que publican explicativos, análisis tácticos, desgloses de estadísticas o novedades sobre fichajes y lesiones pueden aplicarlo directamente. Enlazar en las descripciones a proveedores oficiales de datos, comunicados de las ligas o entrevistas originales ayuda a clubes y deportistas a diferenciarse de las cuentas de rumores, a proteger su credibilidad y, potencialmente, a lograr que compartan más los aficionados que buscan información fiable."
-      ],
-      "image_title": "",
-      "translated_at": "2026-11-05T15:30:15.920Z",
-      "source_changed": "2026-11-05T14:33:06.48491+00:00",
       "meta_description": ""
     }
   },
@@ -2765,6 +4363,53 @@
     }
   },
   {
+    "id": 84,
+    "url": "https://socialgeekpro.beehiiv.com/p/facebook-quiere-cobrarte-por-los-enlaces#3",
+    "source_name": "SocialGeek News",
+    "platform": "other",
+    "title": "Gen Z app Posting2 grows with chronological, ad-free, algorithm-free photo feed",
+    "paragraphs": [
+      "Posting2 is a small app built as a throwback to early Instagram: square photos, a chronological feed, no algorithm, no ads and no celebrities, with lots of casual everyday posts. According to Fast Company, it grew from 1,600 beta users in April to 36,671 users by October 21, and Sensor Tower recorded a 42% jump in downloads in September versus August.",
+      "The app is still tiny, but it reflects a slice of Gen Z that wants to see friends' posts without algorithmic curation. For clubs and athletes, it is a reminder that raw, imperfect and authentic content is regaining value.",
+      "Sports teams can lean into this by mixing polished campaigns with low-production moments: dressing room snapshots, player phone photos, training ground candids and fan-shot content that feels personal rather than produced."
+    ],
+    "relevant": true,
+    "published_at": "2026-10-29T12:12:00+00:00",
+    "created_at": "2026-10-29T12:54:20.285329+00:00",
+    "edited_at": null,
+    "slug": "gen-z-app-posting2-grows-with-chronological-ad-free-algorithm-free-84",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/linkedin-posting2-16x9.jpg",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Posting2, la app de la Generación Z, crece con un feed de fotos cronológico, sin anuncios y sin algoritmo",
+      "tokens": {
+        "in": 1352,
+        "out": 518
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Posting2 es una pequeña app concebida como un homenaje a los inicios de Instagram: fotos cuadradas, un feed cronológico, sin algoritmo, sin anuncios y sin famosos, con muchos posts informales del día a día. Según Fast Company, pasó de 1.600 usuarios beta en abril a 36.671 usuarios el 21 de octubre, y Sensor Tower registró un aumento del 42 % en las descargas en septiembre frente a agosto.",
+        "La app sigue siendo diminuta, pero refleja a un sector de la Generación Z que quiere ver las publicaciones de sus amigos sin curación algorítmica. Para clubes y deportistas, es un recordatorio de que el contenido crudo, imperfecto y auténtico está recuperando valor.",
+        "Los equipos deportivos pueden aprovechar esta tendencia combinando campañas muy cuidadas con momentos de baja producción: instantáneas del vestuario, fotos hechas con el móvil de los jugadores, imágenes espontáneas de la ciudad deportiva y contenido grabado por aficionados que resulte personal en lugar de producido."
+      ],
+      "image_title": "",
+      "translated_at": "2026-10-29T16:10:26.722Z",
+      "source_changed": "2026-10-29T12:54:20.285329+00:00",
+      "meta_description": ""
+    }
+  },
+  {
     "id": 82,
     "url": "https://socialgeekpro.beehiiv.com/p/facebook-quiere-cobrarte-por-los-enlaces",
     "source_name": "SocialGeek News",
@@ -2855,53 +4500,6 @@
       "image_title": "",
       "translated_at": "2026-10-29T16:10:15.419Z",
       "source_changed": "2026-10-29T12:54:20.149885+00:00",
-      "meta_description": ""
-    }
-  },
-  {
-    "id": 84,
-    "url": "https://socialgeekpro.beehiiv.com/p/facebook-quiere-cobrarte-por-los-enlaces#3",
-    "source_name": "SocialGeek News",
-    "platform": "other",
-    "title": "Gen Z app Posting2 grows with chronological, ad-free, algorithm-free photo feed",
-    "paragraphs": [
-      "Posting2 is a small app built as a throwback to early Instagram: square photos, a chronological feed, no algorithm, no ads and no celebrities, with lots of casual everyday posts. According to Fast Company, it grew from 1,600 beta users in April to 36,671 users by October 21, and Sensor Tower recorded a 42% jump in downloads in September versus August.",
-      "The app is still tiny, but it reflects a slice of Gen Z that wants to see friends' posts without algorithmic curation. For clubs and athletes, it is a reminder that raw, imperfect and authentic content is regaining value.",
-      "Sports teams can lean into this by mixing polished campaigns with low-production moments: dressing room snapshots, player phone photos, training ground candids and fan-shot content that feels personal rather than produced."
-    ],
-    "relevant": true,
-    "published_at": "2026-10-29T12:12:00+00:00",
-    "created_at": "2026-10-29T12:54:20.285329+00:00",
-    "edited_at": null,
-    "slug": "gen-z-app-posting2-grows-with-chronological-ad-free-algorithm-free-84",
-    "meta_title": null,
-    "meta_description": null,
-    "takeaways": [],
-    "faq": [],
-    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/linkedin-posting2-16x9.jpg",
-    "es": {
-      "faq": [],
-      "model": "claude-sonnet-5-5",
-      "title": "Posting2, la app de la Generación Z, crece con un feed de fotos cronológico, sin anuncios y sin algoritmo",
-      "tokens": {
-        "in": 1352,
-        "out": 518
-      },
-      "excerpt": "",
-      "cta_text": "",
-      "body_html": "",
-      "cta_title": "",
-      "image_alt": "",
-      "takeaways": [],
-      "meta_title": "",
-      "paragraphs": [
-        "Posting2 es una pequeña app concebida como un homenaje a los inicios de Instagram: fotos cuadradas, un feed cronológico, sin algoritmo, sin anuncios y sin famosos, con muchos posts informales del día a día. Según Fast Company, pasó de 1.600 usuarios beta en abril a 36.671 usuarios el 21 de octubre, y Sensor Tower registró un aumento del 42 % en las descargas en septiembre frente a agosto.",
-        "La app sigue siendo diminuta, pero refleja a un sector de la Generación Z que quiere ver las publicaciones de sus amigos sin curación algorítmica. Para clubes y deportistas, es un recordatorio de que el contenido crudo, imperfecto y auténtico está recuperando valor.",
-        "Los equipos deportivos pueden aprovechar esta tendencia combinando campañas muy cuidadas con momentos de baja producción: instantáneas del vestuario, fotos hechas con el móvil de los jugadores, imágenes espontáneas de la ciudad deportiva y contenido grabado por aficionados que resulte personal en lugar de producido."
-      ],
-      "image_title": "",
-      "translated_at": "2026-10-29T16:10:26.722Z",
-      "source_changed": "2026-10-29T12:54:20.285329+00:00",
       "meta_description": ""
     }
   },
