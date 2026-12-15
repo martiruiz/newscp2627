@@ -50,7 +50,7 @@ jobs:
               git add -A -- "$p" 2>/dev/null || true   # a path that doesn't exist yet (no news before supabase/seo.sql) is skipped
             done
             git commit -m "Blog + Social News: publish what was edited in the admin"
-            git pull --rebase
+            git pull --rebase --autostash
             git push
           fi
       - name: Mark the posts as published
