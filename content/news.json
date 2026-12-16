@@ -21,29 +21,29 @@
     "faq": [],
     "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/d33b028a-55be-4185-b999-21ce791d365d/Untitled_Design__7_.png?t=1797303417",
     "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
       "title": "Los vídeos de presentación del calendario de la WNBA crecen, pero menos equipos les asocian patrocinadores",
+      "tokens": {
+        "in": 1496,
+        "out": 744
+      },
       "excerpt": "",
-      "body_html": "",
-      "meta_title": "",
-      "meta_description": "",
-      "cta_title": "",
       "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
       "image_alt": "",
-      "image_title": "",
+      "takeaways": [],
+      "meta_title": "",
       "paragraphs": [
         "Un análisis de SponCon Sports sobre las presentaciones del calendario de la WNBA 2027 reveló que 14 de los 15 equipos produjeron un vídeo principal, frente a 12 un año antes, y que Minnesota fue el único que no lo hizo. Sin embargo, solo siete equipos tenían un patrocinador asociado, frente a ocho. Todas las piezas patrocinadas mostraban el logotipo de la marca, pero dos equipos, Portland y Los Angeles, no etiquetaron al socio. Ticketmaster y Kaiser Permanente fueron las únicas marcas que repitieron.",
         "Entre las ejecuciones más destacadas estuvieron el vídeo de las New York Liberty presentado por Ticketmaster y protagonizado por el reparto de The Traitors: New Blood, que además promocionó el programa en Peacock, y el de las Sparks, que revelaron a sus rivales mediante gender reveals vinculados al patrocinador First Response. Seattle se alió con la cuenta de un artista para crear gráficos del calendario inspirados en momentos de las jugadoras en 2026 y después vendió el diseño como camiseta para aficionados.",
         "Para los equipos de contenido de los clubes, la lección es diseñar el concepto en torno al producto de un socio desde el primer día en lugar de añadir un logotipo al final, y etiquetar siempre a los patrocinadores. La propiedad intelectual de entretenimiento con licencia puede abrir nuevas comunidades de aficionados. Los equipos que tengan dificultades para vender la pieza pueden plantearla como el eje de una plataforma para toda la temporada que incluya avances mensuales, previas de viajes a domicilio, gráficos de enfrentamientos y extensiones de merchandising."
       ],
-      "takeaways": [],
-      "faq": [],
-      "source_changed": "2026-12-16T02:14:23.996387+00:00",
-      "model": "claude-sonnet-5-5",
+      "image_title": "",
       "translated_at": "2026-12-16T03:48:39.566Z",
-      "tokens": {
-        "in": 1496,
-        "out": 744
-      }
+      "source_changed": "2026-12-16T02:14:23.996387+00:00",
+      "meta_description": ""
     }
   },
   {
@@ -68,29 +68,29 @@
     "faq": [],
     "image_url": "https://imgproxy.divecdn.com/xGcte1bVNuj51RzfjKmlpubxAzOeCAHKjY5LzFALLDw/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9saW5rZWRpbl9sb2dvMi5qcGc=.webp",
     "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
       "title": "Los posts personales ganan terreno en LinkedIn mientras los usuarios buscan contenido más humano y auténtico",
+      "tokens": {
+        "in": 1464,
+        "out": 718
+      },
       "excerpt": "",
-      "body_html": "",
-      "meta_title": "",
-      "meta_description": "",
-      "cta_title": "",
       "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
       "image_alt": "",
-      "image_title": "",
+      "takeaways": [],
+      "meta_title": "",
       "paragraphs": [
         "Un estudio de Bright Data compartido con Business Insider analizó 28.769 posts de LinkedIn de 2026 y concluyó que las actualizaciones personales crecen año tras año. Los posts sobre bodas aumentaron un 16,7 % frente a 2025, los anuncios de fallecimientos un 15,3 % y las notas sobre nacimientos un 11,3 %. Por su parte, GPTZero informó de que el 42 % de los posts de LinkedIn que analizó entre junio y octubre mostraba indicios de intervención de IA, lo que convierte el contenido sobre la vida real en una posible señal de autoría humana.",
         "El engagement también parece estar al alza. El CEO de LinkedIn afirmó que el tiempo dedicado a la plataforma había aumentado un 15 % interanual en octubre, y la compañía ya había informado antes de un incremento del 18 % en el tiempo dedicado a los comentarios de los posts. La plataforma se acerca cada vez más a otras redes sociales, aunque algunos se preguntan si esto diluye su enfoque profesional.",
         "Para las organizaciones deportivas, esto abre espacio para una voz más cercana en LinkedIn. Los clubes y las ligas pueden combinar novedades de negocio con historias humanas: hitos de los empleados, momentos entre bastidores de los equipos comerciales y de comunidad, o directivos que comparten reflexiones personales. Los deportistas que construyen un perfil para después de su carrera o para sus negocios pueden combinar noticias profesionales con momentos vitales genuinos, destacando frente a un volumen creciente de posts generados por IA y atrayendo al mismo tiempo a patrocinadores y socios."
       ],
-      "takeaways": [],
-      "faq": [],
-      "source_changed": "2026-12-16T02:14:34.363622+00:00",
-      "model": "claude-sonnet-5-5",
+      "image_title": "",
       "translated_at": "2026-12-16T03:48:46.898Z",
-      "tokens": {
-        "in": 1464,
-        "out": 718
-      }
+      "source_changed": "2026-12-16T02:14:34.363622+00:00",
+      "meta_description": ""
     }
   },
   {
