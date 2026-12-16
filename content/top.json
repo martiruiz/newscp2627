@@ -6,10 +6,22 @@
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735552.jpg"
   },
   {
+    "account": "bundesliga",
+    "account_platform": "instagram",
+    "views": 1222318,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/748/748330.jpg?v=mxot945a"
+  },
+  {
     "account": "ludfundacion",
     "account_platform": "tiktok",
     "views": 1100000,
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/740/740959.jpg?v=mxlybwue"
+  },
+  {
+    "account": "mancity",
+    "account_platform": "instagram",
+    "views": 1007976,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/746/746143.jpg?v=mxo3jwc4"
   },
   {
     "account": "memezar",
@@ -166,17 +178,5 @@
     "account_platform": "instagram",
     "views": 33061,
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735545.jpg"
-  },
-  {
-    "account": "scfreiburg",
-    "account_platform": "instagram",
-    "views": 32936,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735655.jpg"
-  },
-  {
-    "account": "elchecf",
-    "account_platform": "instagram",
-    "views": 27957,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735647.jpg"
   }
 ]

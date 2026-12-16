@@ -6,7 +6,17 @@
     <atom:link href="https://sportscontentplaybook.com/es/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Ideas, tendencias y análisis de contenido deportivo en redes sociales.</description>
     <language>es</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Ideas de Reels deportivos: escribe el guion del vídeo explicativo y graba la emoción sin guion</title>
+      <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-script-the-explainer-film-the-emotion.html</link>
+      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/sports-reels-ideas-script-the-explainer-film-the-emotion.html</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+      <dc:creator>Martí Ruiz</dc:creator>
+      <description>YouTube Create ya tiene cámara y teleprompter. Nuestro análisis diario muestra que los momentos más compartidos de la semana no tenían guion. Así puedes decidir qué escribir y qué simplemente grabar.</description>
+      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-script-the-explainer-film-the-emotion.jpg" length="64152" type="image/jpeg"/>
+      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-script-the-explainer-film-the-emotion.jpg" medium="image" type="image/jpeg"/>
+    </item>
     <item>
       <title>Ideas de Reels deportivos: graba a la familia, no solo el trofeo, en la gala de premios</title>
       <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-film-the-family-not-the-trophy-awards-gala.html</link>
@@ -296,16 +306,6 @@
       <description>Esta semana, algunos de los Reels más vistos del deporte no tenían ningún gol ni ningún punto jugado. Este es el patrón que hay detrás de las llegadas y los calentamientos, y cómo copiarlo.</description>
       <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-arrivals-warm-ups-non-match-days.jpg" length="279756" type="image/jpeg"/>
       <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-arrivals-warm-ups-non-match-days.jpg" medium="image" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Tendencias de redes sociales deportivas: X ya paga por los clips y el vídeo largo se convierte en un activo</title>
-      <link>https://sportscontentplaybook.com/es/blog/sports-social-media-trends-x-clips-tool-pays-creators.html</link>
-      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/sports-social-media-trends-x-clips-tool-pays-creators.html</guid>
-      <pubDate>Fri, 13 Nov 2026 08:00:00 GMT</pubDate>
-      <dc:creator>Martí Ruiz</dc:creator>
-      <description>X ha lanzado una herramienta de clips con la que tanto quien hace el clip como el dueño del vídeo original pueden ganar dinero con las visualizaciones. Esto es lo que significa para los equipos deportivos.</description>
-      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-social-media-trends-x-clips-tool-pays-creators.jpg" length="152014" type="image/jpeg"/>
-      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-social-media-trends-x-clips-tool-pays-creators.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>

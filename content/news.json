@@ -1,5 +1,99 @@
 [
   {
+    "id": 772,
+    "url": "https://www.sponconsports.com/p/who-won-2027-wnba-schedule-release",
+    "source_name": "SponCon Sports",
+    "platform": "other",
+    "title": "WNBA schedule release videos grow, but fewer teams attach sponsors to them",
+    "paragraphs": [
+      "A SponCon Sports analysis of the 2027 WNBA schedule releases found 14 of 15 teams produced a hero video, up from 12 a year earlier, with Minnesota the only team skipping one. However, only seven teams had a sponsor attached, down from eight. Every sponsored asset showed the brand's logo, but two teams, Portland and Los Angeles, did not tag the partner. Ticketmaster and Kaiser Permanente were the only repeat brands.",
+      "Standout executions included the New York Liberty's Ticketmaster-presented video built with the cast of The Traitors: New Blood, which also promoted the show on Peacock, and the Sparks revealing opponents through gender reveals tied to sponsor First Response. Seattle partnered with an artist account to create schedule graphics inspired by 2026 player moments, then sold the design as a fan T-shirt.",
+      "For club content teams, the lesson is to design the concept around a partner's product from day one rather than adding a logo at the end, and to always tag sponsors. Licensed entertainment IP can unlock new fan communities. Teams struggling to sell the asset can package it as the anchor of a season-long platform including monthly look-aheads, road trip previews, matchup graphics and merchandise extensions."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-15T11:00:00+00:00",
+    "created_at": "2026-12-16T02:14:23.996387+00:00",
+    "edited_at": null,
+    "slug": "wnba-schedule-release-videos-grow-but-fewer-teams-attach-sponsors-to-772",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/d33b028a-55be-4185-b999-21ce791d365d/Untitled_Design__7_.png?t=1797303417",
+    "es": {
+      "title": "Los vídeos de presentación del calendario de la WNBA crecen, pero menos equipos les asocian patrocinadores",
+      "excerpt": "",
+      "body_html": "",
+      "meta_title": "",
+      "meta_description": "",
+      "cta_title": "",
+      "cta_text": "",
+      "image_alt": "",
+      "image_title": "",
+      "paragraphs": [
+        "Un análisis de SponCon Sports sobre las presentaciones del calendario de la WNBA 2027 reveló que 14 de los 15 equipos produjeron un vídeo principal, frente a 12 un año antes, y que Minnesota fue el único que no lo hizo. Sin embargo, solo siete equipos tenían un patrocinador asociado, frente a ocho. Todas las piezas patrocinadas mostraban el logotipo de la marca, pero dos equipos, Portland y Los Angeles, no etiquetaron al socio. Ticketmaster y Kaiser Permanente fueron las únicas marcas que repitieron.",
+        "Entre las ejecuciones más destacadas estuvieron el vídeo de las New York Liberty presentado por Ticketmaster y protagonizado por el reparto de The Traitors: New Blood, que además promocionó el programa en Peacock, y el de las Sparks, que revelaron a sus rivales mediante gender reveals vinculados al patrocinador First Response. Seattle se alió con la cuenta de un artista para crear gráficos del calendario inspirados en momentos de las jugadoras en 2026 y después vendió el diseño como camiseta para aficionados.",
+        "Para los equipos de contenido de los clubes, la lección es diseñar el concepto en torno al producto de un socio desde el primer día en lugar de añadir un logotipo al final, y etiquetar siempre a los patrocinadores. La propiedad intelectual de entretenimiento con licencia puede abrir nuevas comunidades de aficionados. Los equipos que tengan dificultades para vender la pieza pueden plantearla como el eje de una plataforma para toda la temporada que incluya avances mensuales, previas de viajes a domicilio, gráficos de enfrentamientos y extensiones de merchandising."
+      ],
+      "takeaways": [],
+      "faq": [],
+      "source_changed": "2026-12-16T02:14:23.996387+00:00",
+      "model": "claude-sonnet-5-5",
+      "translated_at": "2026-12-16T03:48:39.566Z",
+      "tokens": {
+        "in": 1496,
+        "out": 744
+      }
+    }
+  },
+  {
+    "id": 773,
+    "url": "https://www.socialmediatoday.com/news/more-users-are-posting-personal-updates-on-linkedin/877321/",
+    "source_name": "Social Media Today",
+    "platform": "linkedin",
+    "title": "Personal posts are rising on LinkedIn as users seek more human, authentic content",
+    "paragraphs": [
+      "A Bright Data study shared with Business Insider analysed 28,769 LinkedIn posts from 2026 and found personal updates growing year over year. Marriage posts rose 16.7% versus 2025, death announcements 15.3% and birth notes 11.3%. Meanwhile, GPTZero reported that 42% of LinkedIn posts it checked between June and October showed signs of AI involvement, making real-life content a possible signal of human authorship.",
+      "Engagement also appears to be climbing. LinkedIn's CEO said time spent on the platform was up 15% year over year in October, and the company earlier reported an 18% rise in time spent in post comments. The platform is drifting closer to other social networks, though some question whether this dilutes its professional focus.",
+      "For sports organisations, this opens room for a warmer LinkedIn voice. Clubs and leagues can pair business updates with human stories: staff milestones, behind-the-scenes moments from commercial and community teams, or executives sharing personal reflections. Athletes building post-career or business profiles can blend professional news with genuine life moments, standing out against a growing volume of AI-generated posts while attracting sponsors and partners."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-14T23:10:23+00:00",
+    "created_at": "2026-12-16T02:14:34.363622+00:00",
+    "edited_at": null,
+    "slug": "personal-posts-are-rising-on-linkedin-as-users-seek-more-human-773",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/xGcte1bVNuj51RzfjKmlpubxAzOeCAHKjY5LzFALLDw/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9saW5rZWRpbl9sb2dvMi5qcGc=.webp",
+    "es": {
+      "title": "Los posts personales ganan terreno en LinkedIn mientras los usuarios buscan contenido más humano y auténtico",
+      "excerpt": "",
+      "body_html": "",
+      "meta_title": "",
+      "meta_description": "",
+      "cta_title": "",
+      "cta_text": "",
+      "image_alt": "",
+      "image_title": "",
+      "paragraphs": [
+        "Un estudio de Bright Data compartido con Business Insider analizó 28.769 posts de LinkedIn de 2026 y concluyó que las actualizaciones personales crecen año tras año. Los posts sobre bodas aumentaron un 16,7 % frente a 2025, los anuncios de fallecimientos un 15,3 % y las notas sobre nacimientos un 11,3 %. Por su parte, GPTZero informó de que el 42 % de los posts de LinkedIn que analizó entre junio y octubre mostraba indicios de intervención de IA, lo que convierte el contenido sobre la vida real en una posible señal de autoría humana.",
+        "El engagement también parece estar al alza. El CEO de LinkedIn afirmó que el tiempo dedicado a la plataforma había aumentado un 15 % interanual en octubre, y la compañía ya había informado antes de un incremento del 18 % en el tiempo dedicado a los comentarios de los posts. La plataforma se acerca cada vez más a otras redes sociales, aunque algunos se preguntan si esto diluye su enfoque profesional.",
+        "Para las organizaciones deportivas, esto abre espacio para una voz más cercana en LinkedIn. Los clubes y las ligas pueden combinar novedades de negocio con historias humanas: hitos de los empleados, momentos entre bastidores de los equipos comerciales y de comunidad, o directivos que comparten reflexiones personales. Los deportistas que construyen un perfil para después de su carrera o para sus negocios pueden combinar noticias profesionales con momentos vitales genuinos, destacando frente a un volumen creciente de posts generados por IA y atrayendo al mismo tiempo a patrocinadores y socios."
+      ],
+      "takeaways": [],
+      "faq": [],
+      "source_changed": "2026-12-16T02:14:34.363622+00:00",
+      "model": "claude-sonnet-5-5",
+      "translated_at": "2026-12-16T03:48:46.898Z",
+      "tokens": {
+        "in": 1464,
+        "out": 718
+      }
+    }
+  },
+  {
     "id": 755,
     "url": "https://www.socialmediatoday.com/news/youtube-adds-gifs-in-comments-on-mobile/877177/",
     "source_name": "Social Media Today",
@@ -2113,53 +2207,6 @@
     }
   },
   {
-    "id": 412,
-    "url": "https://www.socialmediatoday.com/news/meta-launches-shopping-platform-achados-in-brazil/875290/",
-    "source_name": "Social Media Today",
-    "platform": "facebook",
-    "title": "Meta tests Achados, a Brazil-only shopping app merging Marketplace, Groups and Instagram listings",
-    "paragraphs": [
-      "Meta has released Achados, an experimental shopping app currently available only on Android in Brazil. It pulls items for sale from Facebook Marketplace, Facebook Groups and Instagram sellers into a single local feed. It adds price comparisons against similar products across Meta's apps, plus seller profiles, customer reviews and sales histories. It is one of several new apps Meta has launched this year.",
-      "For sports organisations, the signal is Meta's push to treat Instagram and Facebook posts as shoppable inventory. Clubs, fan shops and sports brands in Brazil that already sell merchandise, tickets-adjacent products or matchday gear through Instagram or Facebook could gain extra visibility without building new storefronts. Because listings sit next to price comparisons, consistent pricing and clear product posts become more important.",
-      "Most Meta experiments stay small and feed features back into the main apps, so teams should watch rather than rebuild strategies around Achados. A practical step now is tidying Facebook and Instagram shop listings and seller profiles, collecting reviews, and monitoring how unofficial merchandise appears. Combined with Meta's recent expansion of Creator Fast Track to Brazil, the market looks like a growing priority for the company."
-    ],
-    "relevant": true,
-    "published_at": "2026-11-19T22:33:57+00:00",
-    "created_at": "2026-11-20T00:35:21.291885+00:00",
-    "edited_at": null,
-    "slug": "meta-tests-achados-a-brazil-only-shopping-app-merging-marketplace-412",
-    "meta_title": null,
-    "meta_description": null,
-    "takeaways": [],
-    "faq": [],
-    "image_url": "https://imgproxy.divecdn.com/WGA3slNC-hI9T2zaCLOawvUfbWalFXTAxsYwIUuboOc/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hY2hhZG9zLnBuZw==.webp",
-    "es": {
-      "faq": [],
-      "model": "claude-sonnet-5-5",
-      "title": "Meta prueba Achados, una app de compras solo para Brasil que reúne Marketplace, Grupos y anuncios de Instagram",
-      "tokens": {
-        "in": 1498,
-        "out": 699
-      },
-      "excerpt": "",
-      "cta_text": "",
-      "body_html": "",
-      "cta_title": "",
-      "image_alt": "",
-      "takeaways": [],
-      "meta_title": "",
-      "paragraphs": [
-        "Meta ha lanzado Achados, una app de compras experimental disponible por ahora solo en Android en Brasil. Reúne en un único feed local los artículos en venta de Facebook Marketplace, los Grupos de Facebook y los vendedores de Instagram. Añade comparaciones de precios con productos similares en las apps de Meta, además de perfiles de vendedores, reseñas de clientes e historiales de ventas. Es una de las varias apps nuevas que Meta ha lanzado este año.",
-        "Para las organizaciones deportivas, la señal es el empeño de Meta en tratar los posts de Instagram y Facebook como inventario comprable. Los clubes, las tiendas de aficionados y las marcas deportivas de Brasil que ya venden merchandising, productos relacionados con las entradas o artículos para el día de partido a través de Instagram o Facebook podrían ganar visibilidad extra sin crear nuevas tiendas. Como los anuncios aparecen junto a comparaciones de precios, la coherencia en los precios y los posts de producto claros cobran más importancia.",
-        "La mayoría de los experimentos de Meta se quedan en pequeño y acaban aportando funciones a las apps principales, así que los equipos deberían observar en lugar de rehacer sus estrategias en torno a Achados. Un paso práctico ahora es ordenar los anuncios de las tiendas de Facebook e Instagram y los perfiles de vendedor, recopilar reseñas y vigilar cómo aparece el merchandising no oficial. Junto con la reciente ampliación de Creator Fast Track a Brasil, el mercado parece una prioridad creciente para la compañía."
-      ],
-      "image_title": "",
-      "translated_at": "2026-11-20T03:20:22.762Z",
-      "source_changed": "2026-11-20T00:35:21.291885+00:00",
-      "meta_description": ""
-    }
-  },
-  {
     "id": 441,
     "url": "https://www.socialmediatoday.com/news/meta-launches-shopping-platform-in-brazil/875290/",
     "source_name": "Social Media Today",
@@ -2203,6 +2250,53 @@
       "image_title": "",
       "translated_at": "2026-11-21T16:13:35.508Z",
       "source_changed": "2026-11-21T14:34:42.286836+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 412,
+    "url": "https://www.socialmediatoday.com/news/meta-launches-shopping-platform-achados-in-brazil/875290/",
+    "source_name": "Social Media Today",
+    "platform": "facebook",
+    "title": "Meta tests Achados, a Brazil-only shopping app merging Marketplace, Groups and Instagram listings",
+    "paragraphs": [
+      "Meta has released Achados, an experimental shopping app currently available only on Android in Brazil. It pulls items for sale from Facebook Marketplace, Facebook Groups and Instagram sellers into a single local feed. It adds price comparisons against similar products across Meta's apps, plus seller profiles, customer reviews and sales histories. It is one of several new apps Meta has launched this year.",
+      "For sports organisations, the signal is Meta's push to treat Instagram and Facebook posts as shoppable inventory. Clubs, fan shops and sports brands in Brazil that already sell merchandise, tickets-adjacent products or matchday gear through Instagram or Facebook could gain extra visibility without building new storefronts. Because listings sit next to price comparisons, consistent pricing and clear product posts become more important.",
+      "Most Meta experiments stay small and feed features back into the main apps, so teams should watch rather than rebuild strategies around Achados. A practical step now is tidying Facebook and Instagram shop listings and seller profiles, collecting reviews, and monitoring how unofficial merchandise appears. Combined with Meta's recent expansion of Creator Fast Track to Brazil, the market looks like a growing priority for the company."
+    ],
+    "relevant": true,
+    "published_at": "2026-11-19T22:33:57+00:00",
+    "created_at": "2026-11-20T00:35:21.291885+00:00",
+    "edited_at": null,
+    "slug": "meta-tests-achados-a-brazil-only-shopping-app-merging-marketplace-412",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/WGA3slNC-hI9T2zaCLOawvUfbWalFXTAxsYwIUuboOc/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hY2hhZG9zLnBuZw==.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Meta prueba Achados, una app de compras solo para Brasil que reúne Marketplace, Grupos y anuncios de Instagram",
+      "tokens": {
+        "in": 1498,
+        "out": 699
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Meta ha lanzado Achados, una app de compras experimental disponible por ahora solo en Android en Brasil. Reúne en un único feed local los artículos en venta de Facebook Marketplace, los Grupos de Facebook y los vendedores de Instagram. Añade comparaciones de precios con productos similares en las apps de Meta, además de perfiles de vendedores, reseñas de clientes e historiales de ventas. Es una de las varias apps nuevas que Meta ha lanzado este año.",
+        "Para las organizaciones deportivas, la señal es el empeño de Meta en tratar los posts de Instagram y Facebook como inventario comprable. Los clubes, las tiendas de aficionados y las marcas deportivas de Brasil que ya venden merchandising, productos relacionados con las entradas o artículos para el día de partido a través de Instagram o Facebook podrían ganar visibilidad extra sin crear nuevas tiendas. Como los anuncios aparecen junto a comparaciones de precios, la coherencia en los precios y los posts de producto claros cobran más importancia.",
+        "La mayoría de los experimentos de Meta se quedan en pequeño y acaban aportando funciones a las apps principales, así que los equipos deberían observar en lugar de rehacer sus estrategias en torno a Achados. Un paso práctico ahora es ordenar los anuncios de las tiendas de Facebook e Instagram y los perfiles de vendedor, recopilar reseñas y vigilar cómo aparece el merchandising no oficial. Junto con la reciente ampliación de Creator Fast Track a Brasil, el mercado parece una prioridad creciente para la compañía."
+      ],
+      "image_title": "",
+      "translated_at": "2026-11-20T03:20:22.762Z",
+      "source_changed": "2026-11-20T00:35:21.291885+00:00",
       "meta_description": ""
     }
   },
@@ -2301,6 +2395,53 @@
     }
   },
   {
+    "id": 399,
+    "url": "https://socialgeekpro.beehiiv.com/p/ya-tenemos-gta-vi#2",
+    "source_name": "SocialGeek News",
+    "platform": "other",
+    "title": "Twitch brings back Hosting and tests shoppable ads at TwitchCon",
+    "paragraphs": [
+      "At TwitchCon, Twitch announced that Hosting is returning, with tests starting at the end of the year: an offline channel can show another live stream with shared chat, and 'Host Trains' rotate audiences across chosen channels. Streamers will also be able to invite up to seven viewers into Luna games using their phones as controllers, and a new apprentice moderator role can time out users but not ban them.",
+      "On the business side, shoppable ads are in desktop beta for US and Canadian advertisers, letting viewers add products to a cart mid-stream. A skippable ad format enters open beta in December, with international shopping planned for early 2027. Twitch says creators landing sponsorships have quadrupled in a year, while total payouts have doubled.",
+      "For esports teams, clubs and athletes who stream, Hosting and Host Trains are a simple way to share audiences with partner creators or squad members. Sports brands can treat live streams as both a showcase and a store, and sponsorships with gaming streamers look increasingly attractive as live viewing grows."
+    ],
+    "relevant": true,
+    "published_at": "2026-11-19T12:13:00+00:00",
+    "created_at": "2026-11-19T15:40:23.071854+00:00",
+    "edited_at": null,
+    "slug": "twitch-brings-back-hosting-and-tests-shoppable-ads-at-twitchcon-399",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/a0ddc3d2de3394f6-16x9.jpg",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Twitch recupera el Hosting y prueba anuncios con compra integrada en la TwitchCon",
+      "tokens": {
+        "in": 1417,
+        "out": 622
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "En la TwitchCon, Twitch anunció que vuelve el Hosting, con pruebas que empezarán a finales de año: un canal offline podrá mostrar otro directo con chat compartido, y los «Host Trains» rotarán audiencias entre canales elegidos. Los streamers también podrán invitar hasta a siete espectadores a partidas de Luna usando sus móviles como mandos, y un nuevo rol de moderador aprendiz podrá aplicar suspensiones temporales a usuarios, pero no banearlos.",
+        "En el plano comercial, los anuncios con compra integrada están en beta para escritorio para anunciantes de Estados Unidos y Canadá, y permiten a los espectadores añadir productos a un carrito durante el directo. Un formato de anuncio que se puede saltar entra en beta abierta en diciembre, y las compras internacionales están previstas para principios de 2027. Twitch asegura que los creadores que consiguen patrocinios se han cuadruplicado en un año, mientras que los pagos totales se han duplicado.",
+        "Para los equipos de esports, los clubes y los deportistas que hacen streaming, el Hosting y los Host Trains son una forma sencilla de compartir audiencia con creadores aliados o miembros del equipo. Las marcas deportivas pueden tratar los directos como escaparate y tienda a la vez, y los patrocinios con streamers de gaming resultan cada vez más atractivos a medida que crece el consumo en directo."
+      ],
+      "image_title": "",
+      "translated_at": "2026-11-19T17:27:12.035Z",
+      "source_changed": "2026-11-19T15:40:23.071854+00:00",
+      "meta_description": ""
+    }
+  },
+  {
     "id": 400,
     "url": "https://socialgeekpro.beehiiv.com/p/ya-tenemos-gta-vi#3",
     "source_name": "SocialGeek News",
@@ -2391,53 +2532,6 @@
       "image_title": "",
       "translated_at": "2026-11-19T17:27:17.767Z",
       "source_changed": "2026-11-19T15:40:22.869766+00:00",
-      "meta_description": ""
-    }
-  },
-  {
-    "id": 399,
-    "url": "https://socialgeekpro.beehiiv.com/p/ya-tenemos-gta-vi#2",
-    "source_name": "SocialGeek News",
-    "platform": "other",
-    "title": "Twitch brings back Hosting and tests shoppable ads at TwitchCon",
-    "paragraphs": [
-      "At TwitchCon, Twitch announced that Hosting is returning, with tests starting at the end of the year: an offline channel can show another live stream with shared chat, and 'Host Trains' rotate audiences across chosen channels. Streamers will also be able to invite up to seven viewers into Luna games using their phones as controllers, and a new apprentice moderator role can time out users but not ban them.",
-      "On the business side, shoppable ads are in desktop beta for US and Canadian advertisers, letting viewers add products to a cart mid-stream. A skippable ad format enters open beta in December, with international shopping planned for early 2027. Twitch says creators landing sponsorships have quadrupled in a year, while total payouts have doubled.",
-      "For esports teams, clubs and athletes who stream, Hosting and Host Trains are a simple way to share audiences with partner creators or squad members. Sports brands can treat live streams as both a showcase and a store, and sponsorships with gaming streamers look increasingly attractive as live viewing grows."
-    ],
-    "relevant": true,
-    "published_at": "2026-11-19T12:13:00+00:00",
-    "created_at": "2026-11-19T15:40:23.071854+00:00",
-    "edited_at": null,
-    "slug": "twitch-brings-back-hosting-and-tests-shoppable-ads-at-twitchcon-399",
-    "meta_title": null,
-    "meta_description": null,
-    "takeaways": [],
-    "faq": [],
-    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/a0ddc3d2de3394f6-16x9.jpg",
-    "es": {
-      "faq": [],
-      "model": "claude-sonnet-5-5",
-      "title": "Twitch recupera el Hosting y prueba anuncios con compra integrada en la TwitchCon",
-      "tokens": {
-        "in": 1417,
-        "out": 622
-      },
-      "excerpt": "",
-      "cta_text": "",
-      "body_html": "",
-      "cta_title": "",
-      "image_alt": "",
-      "takeaways": [],
-      "meta_title": "",
-      "paragraphs": [
-        "En la TwitchCon, Twitch anunció que vuelve el Hosting, con pruebas que empezarán a finales de año: un canal offline podrá mostrar otro directo con chat compartido, y los «Host Trains» rotarán audiencias entre canales elegidos. Los streamers también podrán invitar hasta a siete espectadores a partidas de Luna usando sus móviles como mandos, y un nuevo rol de moderador aprendiz podrá aplicar suspensiones temporales a usuarios, pero no banearlos.",
-        "En el plano comercial, los anuncios con compra integrada están en beta para escritorio para anunciantes de Estados Unidos y Canadá, y permiten a los espectadores añadir productos a un carrito durante el directo. Un formato de anuncio que se puede saltar entra en beta abierta en diciembre, y las compras internacionales están previstas para principios de 2027. Twitch asegura que los creadores que consiguen patrocinios se han cuadruplicado en un año, mientras que los pagos totales se han duplicado.",
-        "Para los equipos de esports, los clubes y los deportistas que hacen streaming, el Hosting y los Host Trains son una forma sencilla de compartir audiencia con creadores aliados o miembros del equipo. Las marcas deportivas pueden tratar los directos como escaparate y tienda a la vez, y los patrocinios con streamers de gaming resultan cada vez más atractivos a medida que crece el consumo en directo."
-      ],
-      "image_title": "",
-      "translated_at": "2026-11-19T17:27:12.035Z",
-      "source_changed": "2026-11-19T15:40:23.071854+00:00",
       "meta_description": ""
     }
   },
@@ -3100,53 +3194,6 @@
     }
   },
   {
-    "id": 296,
-    "url": "https://socialgeekpro.beehiiv.com/p/espa-a-estudia-suspender-tiktok#2",
-    "source_name": "SocialGeek News",
-    "platform": "instagram",
-    "title": "Instagram tests Features, horizontal videos up to 90 minutes, to rival YouTube",
-    "paragraphs": [
-      "Instagram is testing a format called Features that lets creators upload horizontal videos of up to 90 minutes, aimed at podcasts, interviews and entertainment shows. Viewers will be able to jump from a short Reel straight to the full video without leaving the app. The test is running with selected creators in the US after earlier trials in Brazil, with a separate upload flow and snippet clips published as Reels.",
-      "For clubs, leagues and athletes, this opens a path to host long-form content where much of their audience already lives. Full press conferences, behind-the-scenes documentaries, club podcasts or extended match analysis could sit on Instagram, with short Reels acting as trailers that drive fans to the complete video.",
-      "Teams should plan clip-to-full-video workflows now, so every long piece comes with ready-made snippets, and consider new sponsor inventory around longer formats."
-    ],
-    "relevant": true,
-    "published_at": "2026-11-12T12:13:00+00:00",
-    "created_at": "2026-11-12T15:05:04.855566+00:00",
-    "edited_at": null,
-    "slug": "instagram-tests-features-horizontal-videos-up-to-90-minutes-to-rival-296",
-    "meta_title": null,
-    "meta_description": null,
-    "takeaways": [],
-    "faq": [],
-    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/manual-2026-11-11-2.jpg",
-    "es": {
-      "faq": [],
-      "model": "claude-sonnet-5-5",
-      "title": "Instagram prueba Features, vídeos horizontales de hasta 90 minutos, para competir con YouTube",
-      "tokens": {
-        "in": 1365,
-        "out": 529
-      },
-      "excerpt": "",
-      "cta_text": "",
-      "body_html": "",
-      "cta_title": "",
-      "image_alt": "",
-      "takeaways": [],
-      "meta_title": "",
-      "paragraphs": [
-        "Instagram está probando un formato llamado Features que permite a los creadores subir vídeos horizontales de hasta 90 minutos, pensado para pódcasts, entrevistas y programas de entretenimiento. Los usuarios podrán saltar de un Reel corto directamente al vídeo completo sin salir de la app. La prueba se está realizando con creadores seleccionados en EE. UU. tras pruebas previas en Brasil, con un flujo de subida independiente y clips de fragmentos publicados como Reels.",
-        "Para clubes, ligas y deportistas, esto abre un camino para alojar contenido de formato largo donde ya se encuentra gran parte de su audiencia. Ruedas de prensa completas, documentales entre bastidores, pódcasts de clubes o análisis extendidos de partidos podrían estar en Instagram, con Reels cortos que funcionen como tráilers y lleven a los aficionados al vídeo completo.",
-        "Los equipos deberían planificar ya flujos de trabajo de clip a vídeo completo, de modo que cada pieza larga venga con fragmentos listos para publicar, y valorar nuevo inventario para patrocinadores en torno a los formatos más largos."
-      ],
-      "image_title": "",
-      "translated_at": "2026-11-12T16:54:11.153Z",
-      "source_changed": "2026-11-12T15:05:04.855566+00:00",
-      "meta_description": ""
-    }
-  },
-  {
     "id": 295,
     "url": "https://socialgeekpro.beehiiv.com/p/espa-a-estudia-suspender-tiktok",
     "source_name": "SocialGeek News",
@@ -3190,6 +3237,53 @@
       "image_title": "",
       "translated_at": "2026-11-12T16:54:00.482Z",
       "source_changed": "2026-11-12T15:05:04.236378+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 296,
+    "url": "https://socialgeekpro.beehiiv.com/p/espa-a-estudia-suspender-tiktok#2",
+    "source_name": "SocialGeek News",
+    "platform": "instagram",
+    "title": "Instagram tests Features, horizontal videos up to 90 minutes, to rival YouTube",
+    "paragraphs": [
+      "Instagram is testing a format called Features that lets creators upload horizontal videos of up to 90 minutes, aimed at podcasts, interviews and entertainment shows. Viewers will be able to jump from a short Reel straight to the full video without leaving the app. The test is running with selected creators in the US after earlier trials in Brazil, with a separate upload flow and snippet clips published as Reels.",
+      "For clubs, leagues and athletes, this opens a path to host long-form content where much of their audience already lives. Full press conferences, behind-the-scenes documentaries, club podcasts or extended match analysis could sit on Instagram, with short Reels acting as trailers that drive fans to the complete video.",
+      "Teams should plan clip-to-full-video workflows now, so every long piece comes with ready-made snippets, and consider new sponsor inventory around longer formats."
+    ],
+    "relevant": true,
+    "published_at": "2026-11-12T12:13:00+00:00",
+    "created_at": "2026-11-12T15:05:04.855566+00:00",
+    "edited_at": null,
+    "slug": "instagram-tests-features-horizontal-videos-up-to-90-minutes-to-rival-296",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/manual-2026-11-11-2.jpg",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Instagram prueba Features, vídeos horizontales de hasta 90 minutos, para competir con YouTube",
+      "tokens": {
+        "in": 1365,
+        "out": 529
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Instagram está probando un formato llamado Features que permite a los creadores subir vídeos horizontales de hasta 90 minutos, pensado para pódcasts, entrevistas y programas de entretenimiento. Los usuarios podrán saltar de un Reel corto directamente al vídeo completo sin salir de la app. La prueba se está realizando con creadores seleccionados en EE. UU. tras pruebas previas en Brasil, con un flujo de subida independiente y clips de fragmentos publicados como Reels.",
+        "Para clubes, ligas y deportistas, esto abre un camino para alojar contenido de formato largo donde ya se encuentra gran parte de su audiencia. Ruedas de prensa completas, documentales entre bastidores, pódcasts de clubes o análisis extendidos de partidos podrían estar en Instagram, con Reels cortos que funcionen como tráilers y lleven a los aficionados al vídeo completo.",
+        "Los equipos deberían planificar ya flujos de trabajo de clip a vídeo completo, de modo que cada pieza larga venga con fragmentos listos para publicar, y valorar nuevo inventario para patrocinadores en torno a los formatos más largos."
+      ],
+      "image_title": "",
+      "translated_at": "2026-11-12T16:54:11.153Z",
+      "source_changed": "2026-11-12T15:05:04.855566+00:00",
       "meta_description": ""
     }
   },
@@ -3662,32 +3756,32 @@
     }
   },
   {
-    "id": 211,
-    "url": "https://socialgeekpro.beehiiv.com/p/instagram-va-a-por-youtube#3",
+    "id": 210,
+    "url": "https://socialgeekpro.beehiiv.com/p/instagram-va-a-por-youtube#2",
     "source_name": "SocialGeek News",
     "platform": "youtube",
-    "title": "Study finds citing sources in YouTube descriptions boosts trust and sharing",
+    "title": "YouTube tests lowering creator payout threshold from 100 to 20 dollars",
     "paragraphs": [
-      "A new study shows that YouTube creators who list their sources in video descriptions earn more viewer trust and make audiences more willing to share their content. It also found that adopting newsroom habits, such as citing, adding context and correcting errors, improves how trustworthy news videos are perceived, a lesson that extends beyond journalists to brands and creators.",
-      "Sports channels publishing explainers, tactical analysis, stats breakdowns or transfer and injury updates can apply this directly. Linking official data providers, league statements or original interviews in descriptions helps clubs and athletes stand out from rumor accounts, protect credibility and potentially increase shares among fans who want reliable information."
+      "YouTube is testing a reduction of the minimum earnings creators must reach before getting paid, cutting it from 100 to 20 dollars. The change would help smaller channels that currently wait months to hit the threshold and receive any income, and is read as an effort to attract and keep emerging creators as Instagram moves into long-form video.",
+      "For sports organizations, faster payouts could encourage more niche fan creators, ex-players and grassroots channels to professionalize. That widens the pool of smaller, highly engaged creators that clubs and sponsors can partner with for targeted campaigns, such as academy content, women's teams coverage or local fan-led shows, often at lower cost than big names."
     ],
     "relevant": true,
     "published_at": "2026-11-05T12:13:00+00:00",
-    "created_at": "2026-11-05T14:33:06.48491+00:00",
+    "created_at": "2026-11-05T14:33:06.074643+00:00",
     "edited_at": null,
-    "slug": "study-finds-citing-sources-in-youtube-descriptions-boosts-trust-and-211",
+    "slug": "youtube-tests-lowering-creator-payout-threshold-from-100-to-20-dollars-210",
     "meta_title": null,
     "meta_description": null,
     "takeaways": [],
     "faq": [],
-    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/f972c0f35f28857c-16x9.jpg",
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/f9e88369fdeb6c17-16x9.jpg",
     "es": {
       "faq": [],
       "model": "claude-sonnet-5-5",
-      "title": "Un estudio revela que citar las fuentes en las descripciones de YouTube aumenta la confianza y las veces que se comparte",
+      "title": "YouTube prueba a reducir el umbral de pago para creadores de 100 a 20 dólares",
       "tokens": {
-        "in": 1297,
-        "out": 483
+        "in": 1301,
+        "out": 458
       },
       "excerpt": "",
       "cta_text": "",
@@ -3697,12 +3791,12 @@
       "takeaways": [],
       "meta_title": "",
       "paragraphs": [
-        "Un nuevo estudio demuestra que los creadores de YouTube que enumeran sus fuentes en las descripciones de los vídeos ganan más confianza entre los espectadores y logran que las audiencias estén más dispuestas a compartir su contenido. También concluye que adoptar hábitos propios de una redacción, como citar, aportar contexto y corregir errores, mejora la percepción de fiabilidad de los vídeos de noticias, una lección que va más allá de los periodistas y que sirve también para marcas y creadores.",
-        "Los canales deportivos que publican explicativos, análisis tácticos, desgloses de estadísticas o novedades sobre fichajes y lesiones pueden aplicarlo directamente. Enlazar en las descripciones a proveedores oficiales de datos, comunicados de las ligas o entrevistas originales ayuda a clubes y deportistas a diferenciarse de las cuentas de rumores, a proteger su credibilidad y, potencialmente, a lograr que compartan más los aficionados que buscan información fiable."
+        "YouTube está probando una reducción de los ingresos mínimos que los creadores deben alcanzar antes de cobrar, rebajándolos de 100 a 20 dólares. El cambio ayudaría a los canales más pequeños, que actualmente esperan meses hasta alcanzar el umbral y recibir algún ingreso, y se interpreta como un esfuerzo por atraer y retener a creadores emergentes mientras Instagram avanza hacia el vídeo de formato largo.",
+        "Para las organizaciones deportivas, unos pagos más rápidos podrían animar a más creadores de nicho, ex jugadores y canales de base a profesionalizarse. Eso amplía el grupo de creadores más pequeños y con mucho engagement con los que los clubes y los patrocinadores pueden colaborar en campañas segmentadas, como contenido de cantera, cobertura de equipos femeninos o programas locales dirigidos por aficionados, a menudo a un coste menor que el de los grandes nombres."
       ],
       "image_title": "",
-      "translated_at": "2026-11-05T15:30:15.920Z",
-      "source_changed": "2026-11-05T14:33:06.48491+00:00",
+      "translated_at": "2026-11-05T15:30:20.586Z",
+      "source_changed": "2026-11-05T14:33:06.074643+00:00",
       "meta_description": ""
     }
   },
@@ -3754,32 +3848,32 @@
     }
   },
   {
-    "id": 210,
-    "url": "https://socialgeekpro.beehiiv.com/p/instagram-va-a-por-youtube#2",
+    "id": 211,
+    "url": "https://socialgeekpro.beehiiv.com/p/instagram-va-a-por-youtube#3",
     "source_name": "SocialGeek News",
     "platform": "youtube",
-    "title": "YouTube tests lowering creator payout threshold from 100 to 20 dollars",
+    "title": "Study finds citing sources in YouTube descriptions boosts trust and sharing",
     "paragraphs": [
-      "YouTube is testing a reduction of the minimum earnings creators must reach before getting paid, cutting it from 100 to 20 dollars. The change would help smaller channels that currently wait months to hit the threshold and receive any income, and is read as an effort to attract and keep emerging creators as Instagram moves into long-form video.",
-      "For sports organizations, faster payouts could encourage more niche fan creators, ex-players and grassroots channels to professionalize. That widens the pool of smaller, highly engaged creators that clubs and sponsors can partner with for targeted campaigns, such as academy content, women's teams coverage or local fan-led shows, often at lower cost than big names."
+      "A new study shows that YouTube creators who list their sources in video descriptions earn more viewer trust and make audiences more willing to share their content. It also found that adopting newsroom habits, such as citing, adding context and correcting errors, improves how trustworthy news videos are perceived, a lesson that extends beyond journalists to brands and creators.",
+      "Sports channels publishing explainers, tactical analysis, stats breakdowns or transfer and injury updates can apply this directly. Linking official data providers, league statements or original interviews in descriptions helps clubs and athletes stand out from rumor accounts, protect credibility and potentially increase shares among fans who want reliable information."
     ],
     "relevant": true,
     "published_at": "2026-11-05T12:13:00+00:00",
-    "created_at": "2026-11-05T14:33:06.074643+00:00",
+    "created_at": "2026-11-05T14:33:06.48491+00:00",
     "edited_at": null,
-    "slug": "youtube-tests-lowering-creator-payout-threshold-from-100-to-20-dollars-210",
+    "slug": "study-finds-citing-sources-in-youtube-descriptions-boosts-trust-and-211",
     "meta_title": null,
     "meta_description": null,
     "takeaways": [],
     "faq": [],
-    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/f9e88369fdeb6c17-16x9.jpg",
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/f972c0f35f28857c-16x9.jpg",
     "es": {
       "faq": [],
       "model": "claude-sonnet-5-5",
-      "title": "YouTube prueba a reducir el umbral de pago para creadores de 100 a 20 dólares",
+      "title": "Un estudio revela que citar las fuentes en las descripciones de YouTube aumenta la confianza y las veces que se comparte",
       "tokens": {
-        "in": 1301,
-        "out": 458
+        "in": 1297,
+        "out": 483
       },
       "excerpt": "",
       "cta_text": "",
@@ -3789,12 +3883,12 @@
       "takeaways": [],
       "meta_title": "",
       "paragraphs": [
-        "YouTube está probando una reducción de los ingresos mínimos que los creadores deben alcanzar antes de cobrar, rebajándolos de 100 a 20 dólares. El cambio ayudaría a los canales más pequeños, que actualmente esperan meses hasta alcanzar el umbral y recibir algún ingreso, y se interpreta como un esfuerzo por atraer y retener a creadores emergentes mientras Instagram avanza hacia el vídeo de formato largo.",
-        "Para las organizaciones deportivas, unos pagos más rápidos podrían animar a más creadores de nicho, ex jugadores y canales de base a profesionalizarse. Eso amplía el grupo de creadores más pequeños y con mucho engagement con los que los clubes y los patrocinadores pueden colaborar en campañas segmentadas, como contenido de cantera, cobertura de equipos femeninos o programas locales dirigidos por aficionados, a menudo a un coste menor que el de los grandes nombres."
+        "Un nuevo estudio demuestra que los creadores de YouTube que enumeran sus fuentes en las descripciones de los vídeos ganan más confianza entre los espectadores y logran que las audiencias estén más dispuestas a compartir su contenido. También concluye que adoptar hábitos propios de una redacción, como citar, aportar contexto y corregir errores, mejora la percepción de fiabilidad de los vídeos de noticias, una lección que va más allá de los periodistas y que sirve también para marcas y creadores.",
+        "Los canales deportivos que publican explicativos, análisis tácticos, desgloses de estadísticas o novedades sobre fichajes y lesiones pueden aplicarlo directamente. Enlazar en las descripciones a proveedores oficiales de datos, comunicados de las ligas o entrevistas originales ayuda a clubes y deportistas a diferenciarse de las cuentas de rumores, a proteger su credibilidad y, potencialmente, a lograr que compartan más los aficionados que buscan información fiable."
       ],
       "image_title": "",
-      "translated_at": "2026-11-05T15:30:20.586Z",
-      "source_changed": "2026-11-05T14:33:06.074643+00:00",
+      "translated_at": "2026-11-05T15:30:15.920Z",
+      "source_changed": "2026-11-05T14:33:06.48491+00:00",
       "meta_description": ""
     }
   },
@@ -4410,53 +4504,6 @@
     }
   },
   {
-    "id": 82,
-    "url": "https://socialgeekpro.beehiiv.com/p/facebook-quiere-cobrarte-por-los-enlaces",
-    "source_name": "SocialGeek News",
-    "platform": "facebook",
-    "title": "Facebook tests charging Pages to post links beyond a small monthly quota",
-    "paragraphs": [
-      "Facebook is testing a cap on how many link posts a Page can publish. Some Pages are now limited to two link posts per month, after which a prompt invites them to subscribe through Meta One: $50 a month for eight links, $150 for 20, or $500 for unlimited. Links to compatible affiliates, Creator Storefront and Meta products remain unrestricted. Meta calls it a test, though it has reportedly reached nonprofit and library Pages that were meant to be exempt.",
-      "For clubs and leagues that push fans from Facebook to ticketing, shop or news pages, this signals that outbound traffic is getting more expensive. Social teams should audit how much web traffic Facebook really drives and reserve link posts for high-value moments like ticket drops or kit launches.",
-      "The bigger lesson is to invest in owned channels such as newsletters, apps and membership communities. Native formats like video, photo galleries and in-feed match updates can keep Facebook audiences engaged without relying on links."
-    ],
-    "relevant": true,
-    "published_at": "2026-10-29T12:12:00+00:00",
-    "created_at": "2026-10-29T12:54:19.971122+00:00",
-    "edited_at": null,
-    "slug": "facebook-tests-charging-pages-to-post-links-beyond-a-small-monthly-82",
-    "meta_title": null,
-    "meta_description": null,
-    "takeaways": [],
-    "faq": [],
-    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/linkedin-meta-links-16x9.jpg",
-    "es": {
-      "faq": [],
-      "model": "claude-sonnet-5-5",
-      "title": "Facebook prueba a cobrar a las Páginas por publicar enlaces más allá de una pequeña cuota mensual",
-      "tokens": {
-        "in": 1400,
-        "out": 620
-      },
-      "excerpt": "",
-      "cta_text": "",
-      "body_html": "",
-      "cta_title": "",
-      "image_alt": "",
-      "takeaways": [],
-      "meta_title": "",
-      "paragraphs": [
-        "Facebook está probando un límite al número de publicaciones con enlace que puede hacer una Página. Algunas Páginas ya están limitadas a dos publicaciones con enlace al mes, y después un aviso les invita a suscribirse a través de Meta One: 50 $ al mes por ocho enlaces, 150 $ por 20 o 500 $ por enlaces ilimitados. Los enlaces a afiliados compatibles, a Creator Storefront y a productos de Meta siguen sin restricciones. Meta lo presenta como una prueba, aunque según se ha informado ha llegado a Páginas de organizaciones sin ánimo de lucro y de bibliotecas que debían estar exentas.",
-        "Para los clubes y las ligas que llevan a los aficionados desde Facebook a páginas de venta de entradas, de la tienda o de noticias, esto indica que el tráfico saliente se está encareciendo. Los equipos de redes sociales deberían analizar cuánto tráfico web genera realmente Facebook y reservar las publicaciones con enlace para momentos de alto valor, como el lanzamiento de entradas o de equipaciones.",
-        "La lección de fondo es invertir en canales propios como newsletters, apps y comunidades de socios. Los formatos nativos, como el vídeo, las galerías de fotos y las actualizaciones del partido en el feed, pueden mantener el engagement de las audiencias de Facebook sin depender de los enlaces."
-      ],
-      "image_title": "",
-      "translated_at": "2026-10-29T16:10:21.391Z",
-      "source_changed": "2026-10-29T12:54:19.971122+00:00",
-      "meta_description": ""
-    }
-  },
-  {
     "id": 83,
     "url": "https://socialgeekpro.beehiiv.com/p/facebook-quiere-cobrarte-por-los-enlaces#2",
     "source_name": "SocialGeek News",
@@ -4500,6 +4547,53 @@
       "image_title": "",
       "translated_at": "2026-10-29T16:10:15.419Z",
       "source_changed": "2026-10-29T12:54:20.149885+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 82,
+    "url": "https://socialgeekpro.beehiiv.com/p/facebook-quiere-cobrarte-por-los-enlaces",
+    "source_name": "SocialGeek News",
+    "platform": "facebook",
+    "title": "Facebook tests charging Pages to post links beyond a small monthly quota",
+    "paragraphs": [
+      "Facebook is testing a cap on how many link posts a Page can publish. Some Pages are now limited to two link posts per month, after which a prompt invites them to subscribe through Meta One: $50 a month for eight links, $150 for 20, or $500 for unlimited. Links to compatible affiliates, Creator Storefront and Meta products remain unrestricted. Meta calls it a test, though it has reportedly reached nonprofit and library Pages that were meant to be exempt.",
+      "For clubs and leagues that push fans from Facebook to ticketing, shop or news pages, this signals that outbound traffic is getting more expensive. Social teams should audit how much web traffic Facebook really drives and reserve link posts for high-value moments like ticket drops or kit launches.",
+      "The bigger lesson is to invest in owned channels such as newsletters, apps and membership communities. Native formats like video, photo galleries and in-feed match updates can keep Facebook audiences engaged without relying on links."
+    ],
+    "relevant": true,
+    "published_at": "2026-10-29T12:12:00+00:00",
+    "created_at": "2026-10-29T12:54:19.971122+00:00",
+    "edited_at": null,
+    "slug": "facebook-tests-charging-pages-to-post-links-beyond-a-small-monthly-82",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/linkedin-meta-links-16x9.jpg",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Facebook prueba a cobrar a las Páginas por publicar enlaces más allá de una pequeña cuota mensual",
+      "tokens": {
+        "in": 1400,
+        "out": 620
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Facebook está probando un límite al número de publicaciones con enlace que puede hacer una Página. Algunas Páginas ya están limitadas a dos publicaciones con enlace al mes, y después un aviso les invita a suscribirse a través de Meta One: 50 $ al mes por ocho enlaces, 150 $ por 20 o 500 $ por enlaces ilimitados. Los enlaces a afiliados compatibles, a Creator Storefront y a productos de Meta siguen sin restricciones. Meta lo presenta como una prueba, aunque según se ha informado ha llegado a Páginas de organizaciones sin ánimo de lucro y de bibliotecas que debían estar exentas.",
+        "Para los clubes y las ligas que llevan a los aficionados desde Facebook a páginas de venta de entradas, de la tienda o de noticias, esto indica que el tráfico saliente se está encareciendo. Los equipos de redes sociales deberían analizar cuánto tráfico web genera realmente Facebook y reservar las publicaciones con enlace para momentos de alto valor, como el lanzamiento de entradas o de equipaciones.",
+        "La lección de fondo es invertir en canales propios como newsletters, apps y comunidades de socios. Los formatos nativos, como el vídeo, las galerías de fotos y las actualizaciones del partido en el feed, pueden mantener el engagement de las audiencias de Facebook sin depender de los enlaces."
+      ],
+      "image_title": "",
+      "translated_at": "2026-10-29T16:10:21.391Z",
+      "source_changed": "2026-10-29T12:54:19.971122+00:00",
       "meta_description": ""
     }
   },
@@ -5491,53 +5585,6 @@
     }
   },
   {
-    "id": 39,
-    "url": "https://www.socialmediatoday.com/news/tiktok-us-shares-q2-account-enforcement-data/833907/",
-    "source_name": "Social Media Today",
-    "platform": "tiktok",
-    "title": "TikTok US removes 14.6 million fake accounts and 781 million fake followers in Q2",
-    "paragraphs": [
-      "TikTok USDS, the US-based group running the app's American operations since January, released its second enforcement report, covering April to June. It removed 14.6 million fake accounts, blocked 64.8 million spam accounts at sign-up, stripped 781.4 million fake followers and stopped 403.2 million fake follow requests, a clear jump on the first quarter. Video removals and livestream warnings or demonetizations also rose.",
-      "Most video takedowns fell under regulated goods and services, a broad category covering gambling, alcohol, counterfeit products and services selling fake likes, views and followers. TikTok also said it disrupted 30 covert networks trying to manipulate engagement, removing more than 76,000 accounts and 4.8 million posts, as it ramps up integrity efforts ahead of the US midterms.",
-      "For sports social teams, larger fake-follower sweeps can cause sudden drops in follower counts, so expect some fluctuation and report engagement rate rather than raw totals to sponsors. Clubs working with betting or alcohol partners should review branded content carefully against TikTok's regulated-goods rules, and anyone tempted by bought growth should note that these services are a prime enforcement target."
-    ],
-    "relevant": true,
-    "published_at": "2026-10-25T22:13:46+00:00",
-    "created_at": "2026-10-27T12:04:45.467727+00:00",
-    "edited_at": null,
-    "slug": "tiktok-us-removes-14-6-million-fake-accounts-and-781-million-fake-39",
-    "meta_title": null,
-    "meta_description": null,
-    "takeaways": [],
-    "faq": [],
-    "image_url": "https://imgproxy.divecdn.com/12K6ogX9lcgDYYC0J9LHBG_Vz43JSghdwOStO8_Cc34/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aWt0b2tfdXNkc2p2LnBuZw==.webp",
-    "es": {
-      "faq": [],
-      "model": "claude-sonnet-5-5",
-      "title": "TikTok EE. UU. elimina 14,6 millones de cuentas falsas y 781 millones de seguidores falsos en el segundo trimestre",
-      "tokens": {
-        "in": 1476,
-        "out": 773
-      },
-      "excerpt": "",
-      "cta_text": "",
-      "body_html": "",
-      "cta_title": "",
-      "image_alt": "",
-      "takeaways": [],
-      "meta_title": "",
-      "paragraphs": [
-        "TikTok USDS, el grupo con sede en EE. UU. que gestiona las operaciones estadounidenses de la app desde enero, ha publicado su segundo informe de cumplimiento, que abarca de abril a junio. Eliminó 14,6 millones de cuentas falsas, bloqueó 64,8 millones de cuentas de spam en el registro, retiró 781,4 millones de seguidores falsos y detuvo 403,2 millones de solicitudes de seguimiento falsas, un claro aumento respecto al primer trimestre. También aumentaron las eliminaciones de vídeos y las advertencias o desmonetizaciones en directos.",
-        "La mayoría de las retiradas de vídeos correspondieron a bienes y servicios regulados, una categoría amplia que incluye apuestas, alcohol, productos falsificados y servicios que venden likes, visualizaciones y seguidores falsos. TikTok también explicó que desarticuló 30 redes encubiertas que intentaban manipular el engagement, eliminando más de 76.000 cuentas y 4,8 millones de publicaciones, mientras intensifica sus esfuerzos de integridad de cara a las elecciones de mitad de mandato de EE. UU.",
-        "Para los equipos de redes sociales deportivas, las limpiezas más amplias de seguidores falsos pueden provocar caídas repentinas en el número de seguidores, así que espera cierta fluctuación e informa a los patrocinadores de la tasa de engagement en lugar de los totales brutos. Los clubes que trabajan con socios de apuestas o alcohol deben revisar con cuidado el contenido de marca según las normas de TikTok sobre bienes regulados, y quien se sienta tentado por el crecimiento comprado debe tener en cuenta que estos servicios son un objetivo prioritario de las medidas de cumplimiento."
-      ],
-      "image_title": "",
-      "translated_at": "2026-10-27T13:15:03.983Z",
-      "source_changed": "2026-10-27T12:04:45.467727+00:00",
-      "meta_description": ""
-    }
-  },
-  {
     "id": 17,
     "url": "https://www.socialmediatoday.com/news/tiktok-us-shares-second-quarter-account-enforcement-data/833907/",
     "source_name": "Social Media Today",
@@ -5581,6 +5628,53 @@
       "image_title": "",
       "translated_at": "2026-10-26T22:11:27.862Z",
       "source_changed": "2026-10-26T22:03:14.65779+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 39,
+    "url": "https://www.socialmediatoday.com/news/tiktok-us-shares-q2-account-enforcement-data/833907/",
+    "source_name": "Social Media Today",
+    "platform": "tiktok",
+    "title": "TikTok US removes 14.6 million fake accounts and 781 million fake followers in Q2",
+    "paragraphs": [
+      "TikTok USDS, the US-based group running the app's American operations since January, released its second enforcement report, covering April to June. It removed 14.6 million fake accounts, blocked 64.8 million spam accounts at sign-up, stripped 781.4 million fake followers and stopped 403.2 million fake follow requests, a clear jump on the first quarter. Video removals and livestream warnings or demonetizations also rose.",
+      "Most video takedowns fell under regulated goods and services, a broad category covering gambling, alcohol, counterfeit products and services selling fake likes, views and followers. TikTok also said it disrupted 30 covert networks trying to manipulate engagement, removing more than 76,000 accounts and 4.8 million posts, as it ramps up integrity efforts ahead of the US midterms.",
+      "For sports social teams, larger fake-follower sweeps can cause sudden drops in follower counts, so expect some fluctuation and report engagement rate rather than raw totals to sponsors. Clubs working with betting or alcohol partners should review branded content carefully against TikTok's regulated-goods rules, and anyone tempted by bought growth should note that these services are a prime enforcement target."
+    ],
+    "relevant": true,
+    "published_at": "2026-10-25T22:13:46+00:00",
+    "created_at": "2026-10-27T12:04:45.467727+00:00",
+    "edited_at": null,
+    "slug": "tiktok-us-removes-14-6-million-fake-accounts-and-781-million-fake-39",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/12K6ogX9lcgDYYC0J9LHBG_Vz43JSghdwOStO8_Cc34/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aWt0b2tfdXNkc2p2LnBuZw==.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "TikTok EE. UU. elimina 14,6 millones de cuentas falsas y 781 millones de seguidores falsos en el segundo trimestre",
+      "tokens": {
+        "in": 1476,
+        "out": 773
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "TikTok USDS, el grupo con sede en EE. UU. que gestiona las operaciones estadounidenses de la app desde enero, ha publicado su segundo informe de cumplimiento, que abarca de abril a junio. Eliminó 14,6 millones de cuentas falsas, bloqueó 64,8 millones de cuentas de spam en el registro, retiró 781,4 millones de seguidores falsos y detuvo 403,2 millones de solicitudes de seguimiento falsas, un claro aumento respecto al primer trimestre. También aumentaron las eliminaciones de vídeos y las advertencias o desmonetizaciones en directos.",
+        "La mayoría de las retiradas de vídeos correspondieron a bienes y servicios regulados, una categoría amplia que incluye apuestas, alcohol, productos falsificados y servicios que venden likes, visualizaciones y seguidores falsos. TikTok también explicó que desarticuló 30 redes encubiertas que intentaban manipular el engagement, eliminando más de 76.000 cuentas y 4,8 millones de publicaciones, mientras intensifica sus esfuerzos de integridad de cara a las elecciones de mitad de mandato de EE. UU.",
+        "Para los equipos de redes sociales deportivas, las limpiezas más amplias de seguidores falsos pueden provocar caídas repentinas en el número de seguidores, así que espera cierta fluctuación e informa a los patrocinadores de la tasa de engagement en lugar de los totales brutos. Los clubes que trabajan con socios de apuestas o alcohol deben revisar con cuidado el contenido de marca según las normas de TikTok sobre bienes regulados, y quien se sienta tentado por el crecimiento comprado debe tener en cuenta que estos servicios son un objetivo prioritario de las medidas de cumplimiento."
+      ],
+      "image_title": "",
+      "translated_at": "2026-10-27T13:15:03.983Z",
+      "source_changed": "2026-10-27T12:04:45.467727+00:00",
       "meta_description": ""
     }
   },
