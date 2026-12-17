@@ -21,29 +21,29 @@
     "faq": [],
     "image_url": "https://frontofficesports.com/wp-content/uploads/2026/12/FOSN_261215_JAREN_JACKSON_JR_YT_THUMB.jpg?quality=80&w=1024",
     "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
       "title": "Jaren Jackson Jr. lanza Slowmo Studios para construir su propia marca de medios y contenido",
+      "tokens": {
+        "in": 1416,
+        "out": 619
+      },
       "excerpt": "",
-      "body_html": "",
-      "meta_title": "",
-      "meta_description": "",
-      "cta_title": "",
       "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
       "image_alt": "",
-      "image_title": "",
+      "takeaways": [],
+      "meta_title": "",
       "paragraphs": [
         "El alero de Utah Jazz Jaren Jackson Jr. se sentó con Front Office Sports para hablar de Slowmo Studios, la productora y empresa de medios que ha puesto en marcha. También habló de cómo presenta su programa Off Script, en el que han participado invitados como Dwyane Wade, y explicó cómo grabar vlogs durante la COVID le ayudó a acabar haciendo música rap.",
         "La conversación también abordó los videojuegos, incluido jugar a GTA 6 sin perder el foco en el entrenamiento, y su recuperación de una rotura del MCL en medio del debate más amplio de la NBA sobre las lesiones. En conjunto, estos temas muestran a un jugador en activo que se presenta como creador, con intereses que van mucho más allá de la pista.",
         "Para los equipos de redes sociales deportivas, es otra señal de que los atletas son cada vez más dueños de sus canales de medios y de su producción. Los clubes y las ligas pueden beneficiarse asociándose con estudios liderados por jugadores para coproducir contenido, compartir en varias plataformas clips de los programas de los atletas y crear acceso en torno a las pasiones personales de los jugadores, como la música o los videojuegos. Las marcas también pueden encontrar oportunidades de patrocinio auténticas dentro de estos formatos presentados por atletas, en lugar de depender solo de los canales tradicionales de los equipos."
       ],
-      "takeaways": [],
-      "faq": [],
-      "source_changed": "2026-12-16T23:59:05.000017+00:00",
-      "model": "claude-sonnet-5-5",
+      "image_title": "",
       "translated_at": "2026-12-17T00:08:22.047Z",
-      "tokens": {
-        "in": 1416,
-        "out": 619
-      }
+      "source_changed": "2026-12-16T23:59:05.000017+00:00",
+      "meta_description": ""
     }
   },
   {
