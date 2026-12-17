@@ -20,73 +20,28 @@
     "faq": [],
     "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/manual-2026-12-16-insta-v2.jpg",
     "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
       "title": "Instagram empieza a mostrar vídeos horizontales a todo el ancho dentro de las cuadrículas de perfil",
+      "tokens": {
+        "in": 1333,
+        "out": 478
+      },
       "excerpt": "",
-      "body_html": "",
-      "meta_title": "",
-      "meta_description": "",
-      "cta_title": "",
       "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
       "image_alt": "",
-      "image_title": "",
+      "takeaways": [],
+      "meta_title": "",
       "paragraphs": [
         "Instagram sigue apostando por el vídeo horizontal. Tras mostrar recientemente clips en 16:9 en su pestaña Explorar, la plataforma ahora permite que el formato ocupe más espacio en algunos perfiles. Un ejemplo citado es el del creador @omgadrian, ganador de los Instagram Rings de 2025, cuya cuadrícula muestra un vídeo horizontal que se extiende a todo su ancho, rompiendo con el diseño tradicional del feed.",
         "Este movimiento sugiere que Instagram va a por el territorio del contenido largo de YouTube, además de competir con TikTok en vertical. Para los equipos deportivos, es una oportunidad de publicar ruedas de prensa, pódcasts, documentales entre bastidores y resúmenes de partidos en su formato panorámico original en lugar de recortarlos a 9:16. Probar una pieza horizontal destacada en la parte superior del perfil también podría hacer que la cuadrícula de un club sea más distintiva."
       ],
-      "takeaways": [],
-      "faq": [],
-      "source_changed": "2026-12-17T12:54:09.303581+00:00",
-      "model": "claude-sonnet-5-5",
-      "translated_at": "2026-12-17T13:11:21.821Z",
-      "tokens": {
-        "in": 1333,
-        "out": 478
-      }
-    }
-  },
-  {
-    "id": 813,
-    "url": "https://socialgeekpro.beehiiv.com/p/edita-tus-v-deos-con-claude#3",
-    "source_name": "SocialGeek News",
-    "platform": "ai",
-    "title": "Meta's AI app Muse tops EU App Store with a single viral use case",
-    "paragraphs": [
-      "Muse, Meta's AI app, reached the top of the App Store in all 27 European Union countries. Rather than promoting its general AI capabilities, Meta built the launch around one curiosity-driven question for Instagram users: who do you follow that does not follow you back? The app compares followers and followings and returns the list within seconds.",
-      "The lesson for sports marketers is that a concrete, easy-to-grasp hook beats a long feature list. When launching a club app, membership perk or new digital product, teams should lead with one specific fan benefit, such as instant ticket alerts or personalised stats, rather than listing everything it can do. The next challenge, as with Muse, is giving fans a reason to come back."
-    ],
-    "relevant": true,
-    "published_at": "2026-12-17T12:11:00+00:00",
-    "created_at": "2026-12-17T12:54:09.454695+00:00",
-    "edited_at": null,
-    "slug": "meta-s-ai-app-muse-tops-eu-app-store-with-a-single-viral-use-case-813",
-    "meta_title": null,
-    "meta_description": null,
-    "takeaways": [],
-    "faq": [],
-    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/manual-2026-12-16-muse-v2.jpg",
-    "es": {
-      "title": "Muse, la app de IA de Meta, lidera la App Store de la UE con un único caso de uso viral",
-      "excerpt": "",
-      "body_html": "",
-      "meta_title": "",
-      "meta_description": "",
-      "cta_title": "",
-      "cta_text": "",
-      "image_alt": "",
       "image_title": "",
-      "paragraphs": [
-        "Muse, la app de IA de Meta, llegó al primer puesto de la App Store en los 27 países de la Unión Europea. En lugar de promocionar sus capacidades generales de IA, Meta construyó el lanzamiento en torno a una pregunta que despierta la curiosidad de los usuarios de Instagram: ¿a quién sigues que no te sigue de vuelta? La app compara seguidores y seguidos y devuelve la lista en cuestión de segundos.",
-        "La lección para los profesionales del marketing deportivo es que un hook concreto y fácil de entender funciona mejor que una larga lista de funciones. Al lanzar la app de un club, una ventaja para socios o un nuevo producto digital, los equipos deberían empezar por un beneficio específico para el aficionado, como las alertas instantáneas de entradas o las estadísticas personalizadas, en lugar de enumerar todo lo que puede hacer. El siguiente reto, como con Muse, es dar a los aficionados una razón para volver."
-      ],
-      "takeaways": [],
-      "faq": [],
-      "source_changed": "2026-12-17T12:54:09.454695+00:00",
-      "model": "claude-sonnet-5-5",
-      "translated_at": "2026-12-17T13:11:26.420Z",
-      "tokens": {
-        "in": 1303,
-        "out": 463
-      }
+      "translated_at": "2026-12-17T13:11:21.821Z",
+      "source_changed": "2026-12-17T12:54:09.303581+00:00",
+      "meta_description": ""
     }
   },
   {
@@ -111,29 +66,74 @@
     "faq": [],
     "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/manual-2026-12-16-claude-v4.jpg",
     "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
       "title": "Cómo editar vídeos para redes sociales con Claude Code usando clips de referencia y metraje en bruto",
+      "tokens": {
+        "in": 1409,
+        "out": 634
+      },
       "excerpt": "",
-      "body_html": "",
-      "meta_title": "",
-      "meta_description": "",
-      "cta_title": "",
       "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
       "image_alt": "",
-      "image_title": "",
+      "takeaways": [],
+      "meta_title": "",
       "paragraphs": [
         "Una newsletter dirigida a creadores ha descrito un flujo de trabajo para editar vídeos con Claude Code, sin necesidad de saber programar. Los usuarios preparan una carpeta con cuatro o cinco vídeos de referencia, el metraje en bruto y un espacio para los archivos finalizados. Después, un prompt le indica a Claude que utilice ffmpeg y Whisper, que estudie el ritmo de corte, los subtítulos, los zooms y el color de las referencias, que transcriba el clip en bruto y que elimine silencios, muletillas y tomas fallidas.",
         "El proceso incluye dos puntos de control. Primero, Claude propone una edición y espera la aprobación; después, renderiza una prueba de 15 segundos antes de generar el corte final con jump cuts, zooms, subtítulos con estilo y audio normalizado a -14 LUFS. La principal conclusión del autor es que unos vídeos de referencia claros importan más que la propia IA.",
         "Para los equipos de medios de clubes y deportistas que producen un gran volumen de clips cortos, esto podría agilizar la entrega de entrevistas, contenido de entrenamientos y vlogs de jugadores. Crear una biblioteca de vídeos de referencia que encajen con la identidad visual del club ayudaría a mantener las ediciones automatizadas dentro de la línea de la marca, mientras que los pasos de aprobación dejan la decisión final en manos del equipo de redes sociales."
       ],
-      "takeaways": [],
-      "faq": [],
-      "source_changed": "2026-12-17T12:54:08.857391+00:00",
-      "model": "claude-sonnet-5-5",
+      "image_title": "",
       "translated_at": "2026-12-17T13:11:32.261Z",
+      "source_changed": "2026-12-17T12:54:08.857391+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 813,
+    "url": "https://socialgeekpro.beehiiv.com/p/edita-tus-v-deos-con-claude#3",
+    "source_name": "SocialGeek News",
+    "platform": "ai",
+    "title": "Meta's AI app Muse tops EU App Store with a single viral use case",
+    "paragraphs": [
+      "Muse, Meta's AI app, reached the top of the App Store in all 27 European Union countries. Rather than promoting its general AI capabilities, Meta built the launch around one curiosity-driven question for Instagram users: who do you follow that does not follow you back? The app compares followers and followings and returns the list within seconds.",
+      "The lesson for sports marketers is that a concrete, easy-to-grasp hook beats a long feature list. When launching a club app, membership perk or new digital product, teams should lead with one specific fan benefit, such as instant ticket alerts or personalised stats, rather than listing everything it can do. The next challenge, as with Muse, is giving fans a reason to come back."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-17T12:11:00+00:00",
+    "created_at": "2026-12-17T12:54:09.454695+00:00",
+    "edited_at": null,
+    "slug": "meta-s-ai-app-muse-tops-eu-app-store-with-a-single-viral-use-case-813",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/manual-2026-12-16-muse-v2.jpg",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Muse, la app de IA de Meta, lidera la App Store de la UE con un único caso de uso viral",
       "tokens": {
-        "in": 1409,
-        "out": 634
-      }
+        "in": 1303,
+        "out": 463
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Muse, la app de IA de Meta, llegó al primer puesto de la App Store en los 27 países de la Unión Europea. En lugar de promocionar sus capacidades generales de IA, Meta construyó el lanzamiento en torno a una pregunta que despierta la curiosidad de los usuarios de Instagram: ¿a quién sigues que no te sigue de vuelta? La app compara seguidores y seguidos y devuelve la lista en cuestión de segundos.",
+        "La lección para los profesionales del marketing deportivo es que un hook concreto y fácil de entender funciona mejor que una larga lista de funciones. Al lanzar la app de un club, una ventaja para socios o un nuevo producto digital, los equipos deberían empezar por un beneficio específico para el aficionado, como las alertas instantáneas de entradas o las estadísticas personalizadas, en lugar de enumerar todo lo que puede hacer. El siguiente reto, como con Muse, es dar a los aficionados una razón para volver."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-17T13:11:26.420Z",
+      "source_changed": "2026-12-17T12:54:09.454695+00:00",
+      "meta_description": ""
     }
   },
   {
@@ -158,29 +158,29 @@
     "faq": [],
     "image_url": "https://imgproxy.divecdn.com/unfmmF8wZI6o8OjVajckhaX-bwum9_eI6HzStBjd2MY/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS94X2xvZ28zLnBuZw==.webp",
     "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
       "title": "X oculta discretamente el número de visualizaciones de los posts en el feed principal y lo mantiene en los posts ampliados",
+      "tokens": {
+        "in": 1406,
+        "out": 661
+      },
       "excerpt": "",
-      "body_html": "",
-      "meta_title": "",
-      "meta_description": "",
-      "cta_title": "",
       "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
       "image_alt": "",
-      "image_title": "",
+      "takeaways": [],
+      "meta_title": "",
       "paragraphs": [
         "X ha dejado de mostrar el número de visualizaciones de los posts en el timeline principal, tanto en web como en móvil, sin ningún anuncio oficial. Las cifras siguen siendo visibles cuando los usuarios abren un post concreto, y el chatbot de la plataforma, Grok, aseguró que los recuentos se siguen registrando. La medida da marcha atrás al impulso de Elon Musk en 2022 de poner las visualizaciones en primer plano como señal de actividad en la app.",
         "Social Media Today apunta a que el bajo alcance orgánico podría ser el motivo: uno de sus propios posts llegó solo a alrededor del 0,13 % de sus seguidores en el primer día. Ver públicamente cifras tan pequeñas puede desanimar a publicar, y los datos de Buffer ya habían mostrado que los suscriptores Premium obtienen un alcance notablemente mayor que las cuentas que no pagan.",
         "Para los equipos de redes sociales de clubes y deportistas, el cambio implica que aficionados y patrocinadores verán las visualizaciones de forma menos destacada, así que la prueba social pública dependerá más de los likes, los reposts y las respuestas. Los equipos deberían seguir extrayendo los datos de visualizaciones del detalle de los posts y de las analíticas para los informes a patrocinadores, centrar la creatividad en formatos que generen conversación y reevaluar si el alcance orgánico en X justifica su lugar en el mix de contenidos frente a las opciones de pago o Premium."
       ],
-      "takeaways": [],
-      "faq": [],
-      "source_changed": "2026-12-17T12:54:17.32881+00:00",
-      "model": "claude-sonnet-5-5",
+      "image_title": "",
       "translated_at": "2026-12-17T13:11:41.502Z",
-      "tokens": {
-        "in": 1406,
-        "out": 661
-      }
+      "source_changed": "2026-12-17T12:54:17.32881+00:00",
+      "meta_description": ""
     }
   },
   {

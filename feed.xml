@@ -6,7 +6,17 @@
     <atom:link href="https://sportscontentplaybook.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Sports social media content ideas, trends and analysis.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Sports Reels ideas: turn a viral play into tickets</title>
+      <link>https://sportscontentplaybook.com/blog/sports-reels-ideas-turn-a-viral-play-into-tickets.html</link>
+      <guid isPermaLink="true">https://sportscontentplaybook.com/blog/sports-reels-ideas-turn-a-viral-play-into-tickets.html</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
+      <dc:creator>Martí Ruiz</dc:creator>
+      <description>A 14-second handball goal reached 3.5 million views while the hall held about 300 people. Here is how to turn a play that travels into a date and a ticket.</description>
+      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-turn-a-viral-play-into-tickets.jpg" length="214643" type="image/jpeg"/>
+      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-turn-a-viral-play-into-tickets.jpg" medium="image" type="image/jpeg"/>
+    </item>
     <item>
       <title>Sports Reels ideas: script the explainer, film the emotion unscripted</title>
       <link>https://sportscontentplaybook.com/blog/sports-reels-ideas-script-the-explainer-film-the-emotion.html</link>
@@ -296,16 +306,6 @@
       <description>Edits now includes speed curves and automatic audio balance. The tool is no longer the excuse: what matters is which moment you choose to slow down.</description>
       <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-speed-curves-edits-highlights.jpg" length="201102" type="image/jpeg"/>
       <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-speed-curves-edits-highlights.jpg" medium="image" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Sports Reels ideas: make arrivals and warm-ups your non-match-day format</title>
-      <link>https://sportscontentplaybook.com/blog/sports-reels-ideas-arrivals-warm-ups-non-match-days.html</link>
-      <guid isPermaLink="true">https://sportscontentplaybook.com/blog/sports-reels-ideas-arrivals-warm-ups-non-match-days.html</guid>
-      <pubDate>Sat, 14 Nov 2026 08:00:00 GMT</pubDate>
-      <dc:creator>Martí Ruiz</dc:creator>
-      <description>This week, some of the most viewed Reels in sport had no goal and no point played. Here is the pattern behind arrivals and warm-ups, and how to copy it.</description>
-      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-arrivals-warm-ups-non-match-days.jpg" length="279756" type="image/jpeg"/>
-      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-arrivals-warm-ups-non-match-days.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,17 @@
     <atom:link href="https://sportscontentplaybook.com/es/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Ideas, tendencias y análisis de contenido deportivo en redes sociales.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Ideas de Reels deportivos: convierte una jugada viral en entradas</title>
+      <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-turn-a-viral-play-into-tickets.html</link>
+      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/sports-reels-ideas-turn-a-viral-play-into-tickets.html</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
+      <dc:creator>Martí Ruiz</dc:creator>
+      <description>Un gol de balonmano de 14 segundos alcanzó 3,5 millones de visualizaciones mientras el pabellón albergaba a unas 300 personas. Así puedes convertir una jugada que viaja en una fecha y una entrada.</description>
+      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-turn-a-viral-play-into-tickets.jpg" length="214643" type="image/jpeg"/>
+      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-turn-a-viral-play-into-tickets.jpg" medium="image" type="image/jpeg"/>
+    </item>
     <item>
       <title>Ideas de Reels deportivos: escribe el guion del vídeo explicativo y graba la emoción sin guion</title>
       <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-script-the-explainer-film-the-emotion.html</link>
@@ -296,16 +306,6 @@
       <description>Edits ya incluye curvas de velocidad y balance automático de audio. La herramienta ya no es excusa: lo importante es qué momento eliges ralentizar.</description>
       <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-speed-curves-edits-highlights.jpg" length="201102" type="image/jpeg"/>
       <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-speed-curves-edits-highlights.jpg" medium="image" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Ideas de Reels deportivos: convierte las llegadas y los calentamientos en tu formato para los días sin partido</title>
-      <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-arrivals-warm-ups-non-match-days.html</link>
-      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/sports-reels-ideas-arrivals-warm-ups-non-match-days.html</guid>
-      <pubDate>Sat, 14 Nov 2026 08:00:00 GMT</pubDate>
-      <dc:creator>Martí Ruiz</dc:creator>
-      <description>Esta semana, algunos de los Reels más vistos del deporte no tenían ningún gol ni ningún punto jugado. Este es el patrón que hay detrás de las llegadas y los calentamientos, y cómo copiarlo.</description>
-      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-arrivals-warm-ups-non-match-days.jpg" length="279756" type="image/jpeg"/>
-      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-arrivals-warm-ups-non-match-days.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
