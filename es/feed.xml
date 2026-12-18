@@ -6,7 +6,17 @@
     <atom:link href="https://sportscontentplaybook.com/es/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Ideas, tendencias y análisis de contenido deportivo en redes sociales.</description>
     <language>es</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Ideas de contenido para redes sociales de fútbol: convierte un ritual en una causa</title>
+      <link>https://sportscontentplaybook.com/es/blog/football-social-media-content-ideas-turn-a-ritual-into-a-cause.html</link>
+      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/football-social-media-content-ideas-turn-a-ritual-into-a-cause.html</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <dc:creator>Martí Ruiz</dc:creator>
+      <description>El Espanyol saltó al campo con 11 perros que buscaban un hogar y el Reel alcanzó 11,1 millones de visualizaciones. Este es el patrón que hay detrás y cómo puede aplicarlo cualquier club.</description>
+      <enclosure url="https://sportscontentplaybook.com/assets/blog/football-social-media-content-ideas-turn-a-ritual-into-a-cause.jpg" length="234028" type="image/jpeg"/>
+      <media:content url="https://sportscontentplaybook.com/assets/blog/football-social-media-content-ideas-turn-a-ritual-into-a-cause.jpg" medium="image" type="image/jpeg"/>
+    </item>
     <item>
       <title>Ideas de Reels deportivos: convierte una jugada viral en entradas</title>
       <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-turn-a-viral-play-into-tickets.html</link>
@@ -296,16 +306,6 @@
       <description>Un Reel con un sonómetro en el estadio alcanzó 2,1 millones de visualizaciones y, esa misma semana, la decisión de patrocinio de un club siguió la voz de sus socios. Este es el patrón de contenido que hay detrás.</description>
       <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-social-media-strategy-fans-as-asset-sponsor-fit.jpg" length="192416" type="image/jpeg"/>
       <media:content url="https://sportscontentplaybook.com/assets/blog/sports-social-media-strategy-fans-as-asset-sponsor-fit.jpg" medium="image" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Ideas para Reels deportivos: usa las curvas de velocidad de Edits para elegir el momento que los fans repiten</title>
-      <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-speed-curves-edits-highlights.html</link>
-      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/sports-reels-ideas-speed-curves-edits-highlights.html</guid>
-      <pubDate>Sun, 15 Nov 2026 08:00:00 GMT</pubDate>
-      <dc:creator>Martí Ruiz</dc:creator>
-      <description>Edits ya incluye curvas de velocidad y balance automático de audio. La herramienta ya no es excusa: lo importante es qué momento eliges ralentizar.</description>
-      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-speed-curves-edits-highlights.jpg" length="201102" type="image/jpeg"/>
-      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-speed-curves-edits-highlights.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>

@@ -1,25 +1,25 @@
 {
   "blog": {
-    "title": "Sports Reels ideas: turn a viral play into tickets",
-    "href": "blog/sports-reels-ideas-turn-a-viral-play-into-tickets.html",
-    "image": "assets/blog/sports-reels-ideas-turn-a-viral-play-into-tickets.jpg",
-    "date": "2026-12-17"
+    "title": "Football social media content ideas: turn a ritual into a cause",
+    "href": "blog/football-social-media-content-ideas-turn-a-ritual-into-a-cause.html",
+    "image": "assets/blog/football-social-media-content-ideas-turn-a-ritual-into-a-cause.jpg",
+    "date": "2026-12-18"
   },
   "news": {
-    "title": "Instagram starts showing full-width horizontal videos inside profile grids",
-    "href": "news/instagram-starts-showing-full-width-horizontal-videos-inside-profile-812.html",
-    "image": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/manual-2026-12-16-insta-v2.jpg",
-    "platform": "instagram",
-    "date": "2026-12-17"
+    "title": "Sponsor-driven stunts keep non-playoff college bowl games thriving on social media",
+    "href": "news/sponsor-driven-stunts-keep-non-playoff-college-bowl-games-thriving-on-832.html",
+    "image": "https://frontofficesports.com/wp-content/uploads/2026/12/2025-12-28T005634Z_584493442_MT1USATODAY27890435_RTRMADP_3_NCAA-FOOTBALL-POP-TARTS-BOWL-GEORGIA-TECH-VS-BRIGHAM-YOUNG-scaled-e1797539399549.jpg?quality=80&w=1024",
+    "platform": "other",
+    "date": "2026-12-18"
   },
   "es": {
     "blog": {
-      "title": "Ideas de Reels deportivos: convierte una jugada viral en entradas",
-      "href": "es/blog/sports-reels-ideas-turn-a-viral-play-into-tickets.html"
+      "title": "Ideas de contenido para redes sociales de fútbol: convierte un ritual en una causa",
+      "href": "es/blog/football-social-media-content-ideas-turn-a-ritual-into-a-cause.html"
     },
     "news": {
-      "title": "Instagram empieza a mostrar vídeos horizontales a todo el ancho dentro de las cuadrículas de perfil",
-      "href": "es/news/instagram-starts-showing-full-width-horizontal-videos-inside-profile-812.html"
+      "title": "Las acciones impulsadas por patrocinadores mantienen vivos en las redes sociales los bowls universitarios ajenos a los playoffs",
+      "href": "es/news/sponsor-driven-stunts-keep-non-playoff-college-bowl-games-thriving-on-832.html"
     }
   }
 }
