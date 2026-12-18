@@ -36,12 +36,6 @@
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735489.jpg"
   },
   {
-    "account": "mercedesroa",
-    "account_platform": "tiktok",
-    "views": 359200,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/726/726233.jpg?v=mxidqr9s"
-  },
-  {
     "account": "fcbayern",
     "account_platform": "instagram",
     "views": 248354,
@@ -178,5 +172,11 @@
     "account_platform": "instagram",
     "views": 33061,
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735545.jpg"
+  },
+  {
+    "account": "scfreiburg",
+    "account_platform": "instagram",
+    "views": 32936,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735655.jpg"
   }
 ]
