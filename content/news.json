@@ -21,29 +21,29 @@
     "faq": [],
     "image_url": "https://frontofficesports.com/wp-content/uploads/2026/12/2026-12-12T000138Z_640192990_MT1USATODAY30567917_RTRMADP_3_NBA-EMIRATES-CUP-SAN-ANTONIO-SPURS-AT-BOSTON-CELTICS-scaled-e1797636934672.jpg?quality=80&w=1024",
     "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
       "title": "La visión de hiperpersonalización con IA de Adam Silver para las retransmisiones de la NBA genera rechazo entre voces de los medios",
+      "tokens": {
+        "in": 1481,
+        "out": 706
+      },
       "excerpt": "",
-      "body_html": "",
-      "meta_title": "",
-      "meta_description": "",
-      "cta_title": "",
       "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
       "image_alt": "",
-      "image_title": "",
+      "takeaways": [],
+      "meta_title": "",
       "paragraphs": [
         "Adam Silver, comisionado de la NBA, habló en el programa digital TBPN junto al CEO de AT&T, John Stankey, y describió la hiperpersonalización como el objetivo final de la experiencia del aficionado: feeds centrados en un jugador, por ejemplo uno que siga solo a Jalen Brunson, acompañados de gráficos y de comentarios humanos o de IA que expliquen la táctica y las probabilidades de tiro. El clip se hizo viral y superó el millón de visualizaciones en aproximadamente un día.",
         "Numerosas figuras destacadas de los medios deportivos criticaron la idea y argumentaron que el visionado individualizado erosiona el carácter comunitario y compartido de ver los partidos. Una fuente explicó a Front Office Sports que la NBA considera estos feeds mejorados con IA y centrados en la divulgación como opciones adicionales, no como sustitutos de las retransmisiones tradicionales. El medio también señaló que el contenido generado por IA de equipos y emisoras sigue sin gustar a muchos aficionados.",
         "Para los equipos de redes sociales de clubes y ligas, este episodio es una advertencia útil: las herramientas de personalización, como las cámaras centradas en jugadores, los clips aislados y los análisis explicados con IA, pueden aumentar el engagement, pero conviene presentarlas como complementos del momento colectivo. Combina el contenido personalizado con formatos impulsados por la comunidad, como posts para ver los partidos en grupo y reacciones en directo, y sé transparente cuando intervengan voces de IA o automatización para evitar el rechazo de los aficionados."
       ],
-      "takeaways": [],
-      "faq": [],
-      "source_changed": "2026-12-19T11:55:26.315066+00:00",
-      "model": "claude-sonnet-5-5",
+      "image_title": "",
       "translated_at": "2026-12-19T12:30:18.615Z",
-      "tokens": {
-        "in": 1481,
-        "out": 706
-      }
+      "source_changed": "2026-12-19T11:55:26.315066+00:00",
+      "meta_description": ""
     }
   },
   {

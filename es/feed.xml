@@ -6,7 +6,17 @@
     <atom:link href="https://sportscontentplaybook.com/es/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Ideas, tendencias y análisis de contenido deportivo en redes sociales.</description>
     <language>es</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Ideas de contenido de Instagram deportivo: diseña el Reel que los fans envían, no solo el que les gusta</title>
+      <link>https://sportscontentplaybook.com/es/blog/sports-instagram-content-ideas-reels-fans-send.html</link>
+      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/sports-instagram-content-ideas-reels-fans-send.html</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 GMT</pubDate>
+      <dc:creator>Martí Ruiz</dc:creator>
+      <description>Una sola jugada de voleibol y un aficionado con un billete de un dólar superaron en envíos a una clasificación para la final y a un gran gol. Este es el patrón y diez formas de copiarlo.</description>
+      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-instagram-content-ideas-reels-fans-send.jpg" length="72649" type="image/jpeg"/>
+      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-instagram-content-ideas-reels-fans-send.jpg" medium="image" type="image/jpeg"/>
+    </item>
     <item>
       <title>Ideas de contenido para redes sociales de fútbol: convierte un ritual en una causa</title>
       <link>https://sportscontentplaybook.com/es/blog/football-social-media-content-ideas-turn-a-ritual-into-a-cause.html</link>
@@ -296,16 +306,6 @@
       <description>Un reportaje sobre el catering de un viaje a un partido fuera de casa logró 485K visualizaciones en YouTube en cuatro días. Este es el patrón que hay detrás y cómo cualquier equipo puede aplicarlo a sus rutinas, sus socios y los clips cortos.</description>
       <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-social-media-strategy-sponsor-routines-youtube-series.jpg" length="139233" type="image/jpeg"/>
       <media:content url="https://sportscontentplaybook.com/assets/blog/sports-social-media-strategy-sponsor-routines-youtube-series.jpg" medium="image" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Estrategia de redes sociales deportivas: haz de tus aficionados el activo y comprueba el encaje del patrocinador</title>
-      <link>https://sportscontentplaybook.com/es/blog/sports-social-media-strategy-fans-as-asset-sponsor-fit.html</link>
-      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/sports-social-media-strategy-fans-as-asset-sponsor-fit.html</guid>
-      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
-      <dc:creator>Martí Ruiz</dc:creator>
-      <description>Un Reel con un sonómetro en el estadio alcanzó 2,1 millones de visualizaciones y, esa misma semana, la decisión de patrocinio de un club siguió la voz de sus socios. Este es el patrón de contenido que hay detrás.</description>
-      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-social-media-strategy-fans-as-asset-sponsor-fit.jpg" length="192416" type="image/jpeg"/>
-      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-social-media-strategy-fans-as-asset-sponsor-fit.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
