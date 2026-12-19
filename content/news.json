@@ -1,5 +1,52 @@
 [
   {
+    "id": 847,
+    "url": "https://frontofficesports.com/article/adam-silver-ai-comments-met-with-unease/",
+    "source_name": "Front Office Sports",
+    "platform": "ai",
+    "title": "Adam Silver's AI hyper-personalization vision for NBA broadcasts draws pushback from media voices",
+    "paragraphs": [
+      "NBA commissioner Adam Silver, speaking on the TBPN digital show alongside AT&T CEO John Stankey, described hyper-personalization as the ultimate goal for the fan experience: player-specific feeds, such as one following only Jalen Brunson, paired with graphics and human or AI commentary explaining tactics and shot probabilities. The clip went viral, passing a million views in roughly a day.",
+      "Many prominent sports media figures criticized the idea, arguing that individualized viewing erodes the communal, shared nature of watching games. A source told Front Office Sports the NBA sees such AI-enhanced, education-focused feeds as extra options rather than replacements for traditional broadcasts. The outlet also noted that AI-generated content from teams and broadcasters remains unpopular with many fans.",
+      "For club and league social teams, the episode is a useful warning: personalization tools like player cams, isolated clips and AI-explained breakdowns can deepen engagement, but should be framed as add-ons that complement the collective moment. Pair personalized content with community-driven formats such as watch-party posts and live reactions, and be transparent when AI voices or automation are involved to avoid fan backlash."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-18T23:37:15+00:00",
+    "created_at": "2026-12-19T11:55:26.315066+00:00",
+    "edited_at": null,
+    "slug": "adam-silver-s-ai-hyper-personalization-vision-for-nba-broadcasts-847",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://frontofficesports.com/wp-content/uploads/2026/12/2026-12-12T000138Z_640192990_MT1USATODAY30567917_RTRMADP_3_NBA-EMIRATES-CUP-SAN-ANTONIO-SPURS-AT-BOSTON-CELTICS-scaled-e1797636934672.jpg?quality=80&w=1024",
+    "es": {
+      "title": "La visión de hiperpersonalización con IA de Adam Silver para las retransmisiones de la NBA genera rechazo entre voces de los medios",
+      "excerpt": "",
+      "body_html": "",
+      "meta_title": "",
+      "meta_description": "",
+      "cta_title": "",
+      "cta_text": "",
+      "image_alt": "",
+      "image_title": "",
+      "paragraphs": [
+        "Adam Silver, comisionado de la NBA, habló en el programa digital TBPN junto al CEO de AT&T, John Stankey, y describió la hiperpersonalización como el objetivo final de la experiencia del aficionado: feeds centrados en un jugador, por ejemplo uno que siga solo a Jalen Brunson, acompañados de gráficos y de comentarios humanos o de IA que expliquen la táctica y las probabilidades de tiro. El clip se hizo viral y superó el millón de visualizaciones en aproximadamente un día.",
+        "Numerosas figuras destacadas de los medios deportivos criticaron la idea y argumentaron que el visionado individualizado erosiona el carácter comunitario y compartido de ver los partidos. Una fuente explicó a Front Office Sports que la NBA considera estos feeds mejorados con IA y centrados en la divulgación como opciones adicionales, no como sustitutos de las retransmisiones tradicionales. El medio también señaló que el contenido generado por IA de equipos y emisoras sigue sin gustar a muchos aficionados.",
+        "Para los equipos de redes sociales de clubes y ligas, este episodio es una advertencia útil: las herramientas de personalización, como las cámaras centradas en jugadores, los clips aislados y los análisis explicados con IA, pueden aumentar el engagement, pero conviene presentarlas como complementos del momento colectivo. Combina el contenido personalizado con formatos impulsados por la comunidad, como posts para ver los partidos en grupo y reacciones en directo, y sé transparente cuando intervengan voces de IA o automatización para evitar el rechazo de los aficionados."
+      ],
+      "takeaways": [],
+      "faq": [],
+      "source_changed": "2026-12-19T11:55:26.315066+00:00",
+      "model": "claude-sonnet-5-5",
+      "translated_at": "2026-12-19T12:30:18.615Z",
+      "tokens": {
+        "in": 1481,
+        "out": 706
+      }
+    }
+  },
+  {
     "id": 844,
     "url": "https://frontofficesports.com/article/keegan-bradley-is-first-to-wear-tgl-team-logo-full-time-on-pga-tour/",
     "source_name": "Front Office Sports",
@@ -2720,53 +2767,6 @@
     }
   },
   {
-    "id": 441,
-    "url": "https://www.socialmediatoday.com/news/meta-launches-shopping-platform-in-brazil/875290/",
-    "source_name": "Social Media Today",
-    "platform": "facebook",
-    "title": "Meta tests Achados, a Brazil-only shopping app merging Facebook and Instagram listings",
-    "paragraphs": [
-      "Meta has launched Achados, an experimental marketplace app currently available only in Brazil and only on Android. It pulls product listings from Facebook Marketplace, Facebook Groups and items sellers have shared on Instagram into one feed of what people nearby are selling. The app adds price comparisons against similar products across Meta's apps, plus seller profiles, customer reviews and sales histories.",
-      "Achados is one of several experimental apps Meta has released this year, though most of its tests see limited use and mainly inform features in its core apps. The launch comes shortly after Meta extended its Creator Fast Track program to Brazilian creators, a sign the company sees growing opportunity in the country.",
-      "For clubs, leagues and athletes selling merchandise, the trend matters even outside Brazil. Meta is pushing to unify commerce across its platforms, so official stores should keep Instagram product posts and Facebook shop listings accurate and consistent. Brazilian clubs could monitor how their official kits and fan items appear next to unofficial sellers, using strong reviews and verified profiles to stand out and steer fans toward authentic products."
-    ],
-    "relevant": true,
-    "published_at": "2026-11-19T22:33:57+00:00",
-    "created_at": "2026-11-21T14:34:42.286836+00:00",
-    "edited_at": null,
-    "slug": "meta-tests-achados-a-brazil-only-shopping-app-merging-facebook-and-441",
-    "meta_title": null,
-    "meta_description": null,
-    "takeaways": [],
-    "faq": [],
-    "image_url": "https://imgproxy.divecdn.com/WGA3slNC-hI9T2zaCLOawvUfbWalFXTAxsYwIUuboOc/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hY2hhZG9zLnBuZw==.webp",
-    "es": {
-      "faq": [],
-      "model": "claude-sonnet-5-5",
-      "title": "Meta prueba Achados, una app de compras solo para Brasil que fusiona los anuncios de Facebook e Instagram",
-      "tokens": {
-        "in": 1452,
-        "out": 680
-      },
-      "excerpt": "",
-      "cta_text": "",
-      "body_html": "",
-      "cta_title": "",
-      "image_alt": "",
-      "takeaways": [],
-      "meta_title": "",
-      "paragraphs": [
-        "Meta ha lanzado Achados, una app de marketplace experimental disponible por ahora solo en Brasil y únicamente en Android. Reúne en un único feed los anuncios de Facebook Marketplace, de los Grupos de Facebook y de los artículos que los vendedores han compartido en Instagram, para mostrar lo que vende la gente cercana. La app añade comparaciones de precios con productos similares en las apps de Meta, además de perfiles de vendedor, reseñas de clientes e historiales de ventas.",
-        "Achados es una de las varias apps experimentales que Meta ha lanzado este año, aunque la mayoría de sus pruebas tienen un uso limitado y sirven sobre todo para dar forma a funciones de sus apps principales. El lanzamiento llega poco después de que Meta ampliara su programa Creator Fast Track a creadores brasileños, señal de que la compañía ve una oportunidad creciente en el país.",
-        "Para clubes, ligas y deportistas que venden merchandising, esta tendencia importa incluso fuera de Brasil. Meta está impulsando la unificación del comercio en todas sus plataformas, así que las tiendas oficiales deberían mantener precisas y coherentes tanto las publicaciones de producto en Instagram como los anuncios de sus tiendas en Facebook. Los clubes brasileños podrían vigilar cómo aparecen sus equipaciones oficiales y sus artículos para aficionados junto a vendedores no oficiales, y apoyarse en buenas reseñas y perfiles verificados para destacar y llevar a los aficionados hacia productos auténticos."
-      ],
-      "image_title": "",
-      "translated_at": "2026-11-21T16:13:35.508Z",
-      "source_changed": "2026-11-21T14:34:42.286836+00:00",
-      "meta_description": ""
-    }
-  },
-  {
     "id": 412,
     "url": "https://www.socialmediatoday.com/news/meta-launches-shopping-platform-achados-in-brazil/875290/",
     "source_name": "Social Media Today",
@@ -2810,6 +2810,53 @@
       "image_title": "",
       "translated_at": "2026-11-20T03:20:22.762Z",
       "source_changed": "2026-11-20T00:35:21.291885+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 441,
+    "url": "https://www.socialmediatoday.com/news/meta-launches-shopping-platform-in-brazil/875290/",
+    "source_name": "Social Media Today",
+    "platform": "facebook",
+    "title": "Meta tests Achados, a Brazil-only shopping app merging Facebook and Instagram listings",
+    "paragraphs": [
+      "Meta has launched Achados, an experimental marketplace app currently available only in Brazil and only on Android. It pulls product listings from Facebook Marketplace, Facebook Groups and items sellers have shared on Instagram into one feed of what people nearby are selling. The app adds price comparisons against similar products across Meta's apps, plus seller profiles, customer reviews and sales histories.",
+      "Achados is one of several experimental apps Meta has released this year, though most of its tests see limited use and mainly inform features in its core apps. The launch comes shortly after Meta extended its Creator Fast Track program to Brazilian creators, a sign the company sees growing opportunity in the country.",
+      "For clubs, leagues and athletes selling merchandise, the trend matters even outside Brazil. Meta is pushing to unify commerce across its platforms, so official stores should keep Instagram product posts and Facebook shop listings accurate and consistent. Brazilian clubs could monitor how their official kits and fan items appear next to unofficial sellers, using strong reviews and verified profiles to stand out and steer fans toward authentic products."
+    ],
+    "relevant": true,
+    "published_at": "2026-11-19T22:33:57+00:00",
+    "created_at": "2026-11-21T14:34:42.286836+00:00",
+    "edited_at": null,
+    "slug": "meta-tests-achados-a-brazil-only-shopping-app-merging-facebook-and-441",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/WGA3slNC-hI9T2zaCLOawvUfbWalFXTAxsYwIUuboOc/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hY2hhZG9zLnBuZw==.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Meta prueba Achados, una app de compras solo para Brasil que fusiona los anuncios de Facebook e Instagram",
+      "tokens": {
+        "in": 1452,
+        "out": 680
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Meta ha lanzado Achados, una app de marketplace experimental disponible por ahora solo en Brasil y únicamente en Android. Reúne en un único feed los anuncios de Facebook Marketplace, de los Grupos de Facebook y de los artículos que los vendedores han compartido en Instagram, para mostrar lo que vende la gente cercana. La app añade comparaciones de precios con productos similares en las apps de Meta, además de perfiles de vendedor, reseñas de clientes e historiales de ventas.",
+        "Achados es una de las varias apps experimentales que Meta ha lanzado este año, aunque la mayoría de sus pruebas tienen un uso limitado y sirven sobre todo para dar forma a funciones de sus apps principales. El lanzamiento llega poco después de que Meta ampliara su programa Creator Fast Track a creadores brasileños, señal de que la compañía ve una oportunidad creciente en el país.",
+        "Para clubes, ligas y deportistas que venden merchandising, esta tendencia importa incluso fuera de Brasil. Meta está impulsando la unificación del comercio en todas sus plataformas, así que las tiendas oficiales deberían mantener precisas y coherentes tanto las publicaciones de producto en Instagram como los anuncios de sus tiendas en Facebook. Los clubes brasileños podrían vigilar cómo aparecen sus equipaciones oficiales y sus artículos para aficionados junto a vendedores no oficiales, y apoyarse en buenas reseñas y perfiles verificados para destacar y llevar a los aficionados hacia productos auténticos."
+      ],
+      "image_title": "",
+      "translated_at": "2026-11-21T16:13:35.508Z",
+      "source_changed": "2026-11-21T14:34:42.286836+00:00",
       "meta_description": ""
     }
   },
@@ -3707,51 +3754,6 @@
     }
   },
   {
-    "id": 297,
-    "url": "https://socialgeekpro.beehiiv.com/p/espa-a-estudia-suspender-tiktok#3",
-    "source_name": "SocialGeek News",
-    "platform": "other",
-    "title": "EU draft rules would require influencers to clearly label sponsored content",
-    "paragraphs": [
-      "The European Union's draft Digital Fairness Act seeks to make influencers clearly label sponsored content. The proposal is also expected to include measures to limit compulsive use of online platforms.",
-      "Sports organisations that pay athletes, ambassadors or creators to promote partners should review their disclosure practices before the rules take shape. Clubs activating sponsorships through player accounts or creator collaborations will need clear, consistent ad labels in contracts and briefs, which also protects fan trust. Planning compliant formats now avoids last-minute changes to campaigns across EU markets."
-    ],
-    "relevant": true,
-    "published_at": "2026-11-12T12:13:00+00:00",
-    "created_at": "2026-11-12T15:05:05.26406+00:00",
-    "edited_at": null,
-    "slug": "eu-draft-rules-would-require-influencers-to-clearly-label-sponsored-297",
-    "meta_title": null,
-    "meta_description": null,
-    "takeaways": [],
-    "faq": [],
-    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/d222c491c3e6614e-16x9.jpg",
-    "es": {
-      "faq": [],
-      "model": "claude-sonnet-5-5",
-      "title": "El borrador de normas de la UE obligaría a los influencers a etiquetar claramente el contenido patrocinado",
-      "tokens": {
-        "in": 1262,
-        "out": 416
-      },
-      "excerpt": "",
-      "cta_text": "",
-      "body_html": "",
-      "cta_title": "",
-      "image_alt": "",
-      "takeaways": [],
-      "meta_title": "",
-      "paragraphs": [
-        "El borrador de la Ley de Equidad Digital (Digital Fairness Act) de la Unión Europea busca que los influencers etiqueten claramente el contenido patrocinado. También se espera que la propuesta incluya medidas para limitar el uso compulsivo de las plataformas online.",
-        "Las organizaciones deportivas que pagan a deportistas, embajadores o creadores para promocionar a sus socios deberían revisar sus prácticas de transparencia antes de que las normas tomen forma. Los clubes que activan patrocinios a través de cuentas de jugadores o colaboraciones con creadores necesitarán etiquetas publicitarias claras y coherentes en contratos y briefs, algo que además protege la confianza de los aficionados. Planificar ahora formatos conformes a la normativa evita cambios de última hora en las campañas en los mercados de la UE."
-      ],
-      "image_title": "",
-      "translated_at": "2026-11-12T16:54:05.321Z",
-      "source_changed": "2026-11-12T15:05:05.26406+00:00",
-      "meta_description": ""
-    }
-  },
-  {
     "id": 296,
     "url": "https://socialgeekpro.beehiiv.com/p/espa-a-estudia-suspender-tiktok#2",
     "source_name": "SocialGeek News",
@@ -3795,6 +3797,51 @@
       "image_title": "",
       "translated_at": "2026-11-12T16:54:11.153Z",
       "source_changed": "2026-11-12T15:05:04.855566+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 297,
+    "url": "https://socialgeekpro.beehiiv.com/p/espa-a-estudia-suspender-tiktok#3",
+    "source_name": "SocialGeek News",
+    "platform": "other",
+    "title": "EU draft rules would require influencers to clearly label sponsored content",
+    "paragraphs": [
+      "The European Union's draft Digital Fairness Act seeks to make influencers clearly label sponsored content. The proposal is also expected to include measures to limit compulsive use of online platforms.",
+      "Sports organisations that pay athletes, ambassadors or creators to promote partners should review their disclosure practices before the rules take shape. Clubs activating sponsorships through player accounts or creator collaborations will need clear, consistent ad labels in contracts and briefs, which also protects fan trust. Planning compliant formats now avoids last-minute changes to campaigns across EU markets."
+    ],
+    "relevant": true,
+    "published_at": "2026-11-12T12:13:00+00:00",
+    "created_at": "2026-11-12T15:05:05.26406+00:00",
+    "edited_at": null,
+    "slug": "eu-draft-rules-would-require-influencers-to-clearly-label-sponsored-297",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/d222c491c3e6614e-16x9.jpg",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "El borrador de normas de la UE obligaría a los influencers a etiquetar claramente el contenido patrocinado",
+      "tokens": {
+        "in": 1262,
+        "out": 416
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "El borrador de la Ley de Equidad Digital (Digital Fairness Act) de la Unión Europea busca que los influencers etiqueten claramente el contenido patrocinado. También se espera que la propuesta incluya medidas para limitar el uso compulsivo de las plataformas online.",
+        "Las organizaciones deportivas que pagan a deportistas, embajadores o creadores para promocionar a sus socios deberían revisar sus prácticas de transparencia antes de que las normas tomen forma. Los clubes que activan patrocinios a través de cuentas de jugadores o colaboraciones con creadores necesitarán etiquetas publicitarias claras y coherentes en contratos y briefs, algo que además protege la confianza de los aficionados. Planificar ahora formatos conformes a la normativa evita cambios de última hora en las campañas en los mercados de la UE."
+      ],
+      "image_title": "",
+      "translated_at": "2026-11-12T16:54:05.321Z",
+      "source_changed": "2026-11-12T15:05:05.26406+00:00",
       "meta_description": ""
     }
   },

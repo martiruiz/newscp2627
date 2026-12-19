@@ -1,11 +1,5 @@
 [
   {
-    "account": "fcbayern",
-    "account_platform": "instagram",
-    "views": 1558382,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735552.jpg"
-  },
-  {
     "account": "bundesliga",
     "account_platform": "instagram",
     "views": 1222318,
@@ -24,76 +18,10 @@
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/746/746143.jpg?v=mxo3jwc4"
   },
   {
-    "account": "memezar",
-    "account_platform": "instagram",
-    "views": 920920,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735516.jpg"
-  },
-  {
-    "account": "premierleague",
-    "account_platform": "instagram",
-    "views": 575161,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735489.jpg"
-  },
-  {
-    "account": "fcbayern",
-    "account_platform": "instagram",
-    "views": 248354,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735551.jpg"
-  },
-  {
-    "account": "manutd",
-    "account_platform": "instagram",
-    "views": 221095,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735523.jpg"
-  },
-  {
-    "account": "premierleague",
-    "account_platform": "instagram",
-    "views": 129532,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735488.jpg"
-  },
-  {
     "account": "iman.alidib",
     "account_platform": "instagram",
     "views": 92514,
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735426.jpg"
-  },
-  {
-    "account": "laliga",
-    "account_platform": "instagram",
-    "views": 81717,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735483.jpg"
-  },
-  {
-    "account": "juventus",
-    "account_platform": "instagram",
-    "views": 81519,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735559.jpg"
-  },
-  {
-    "account": "psg",
-    "account_platform": "instagram",
-    "views": 78714,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735548.jpg"
-  },
-  {
-    "account": "bvb09",
-    "account_platform": "instagram",
-    "views": 69594,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735555.jpg"
-  },
-  {
-    "account": "atleticodemadrid",
-    "account_platform": "instagram",
-    "views": 64830,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735518.jpg"
-  },
-  {
-    "account": "officialasroma",
-    "account_platform": "instagram",
-    "views": 60045,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735626.jpg"
   },
   {
     "account": "intermiamicf",
@@ -108,75 +36,51 @@
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/743/743112.jpg?v=mxmo1jib"
   },
   {
-    "account": "olympiquedemarseille",
-    "account_platform": "instagram",
-    "views": 49386,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735686.jpg"
-  },
-  {
-    "account": "world_aquatics",
-    "account_platform": "instagram",
-    "views": 48250,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735836.jpg"
-  },
-  {
-    "account": "arsenal",
-    "account_platform": "instagram",
-    "views": 47289,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735542.jpg"
-  },
-  {
-    "account": "mancity",
-    "account_platform": "instagram",
-    "views": 43772,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735533.jpg"
-  },
-  {
-    "account": "thehomeofhandball",
-    "account_platform": "instagram",
-    "views": 40159,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735795.jpg"
-  },
-  {
     "account": "nfl",
     "account_platform": "tiktok",
     "views": 39600,
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/747/747658.jpg?v=mxo3hw5n"
   },
   {
-    "account": "dazn_futbol",
+    "account": "acbcom",
     "account_platform": "instagram",
-    "views": 37843,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735617.jpg"
+    "views": 32908,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/750/750205.jpg?v=mxpiztfa"
   },
   {
-    "account": "realsociedad",
+    "account": "sunderlandafc",
     "account_platform": "instagram",
-    "views": 36470,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735707.jpg"
+    "views": 28483,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/748/748531.jpg?v=mxot8x5g"
   },
   {
-    "account": "wizproblema",
+    "account": "astonvilla",
     "account_platform": "instagram",
-    "views": 35740,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735430.jpg"
+    "views": 20215,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735628.jpg"
   },
   {
-    "account": "bayer04fussball",
+    "account": "spurs",
     "account_platform": "instagram",
-    "views": 33181,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735638.jpg"
+    "views": 16332,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/750/750818.jpg?v=mxpiz0le"
   },
   {
-    "account": "spursofficial",
+    "account": "getafecf",
     "account_platform": "instagram",
-    "views": 33061,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735545.jpg"
+    "views": 4038,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/742/742155.jpg?v=mxmo4jlr"
   },
   {
-    "account": "scfreiburg",
+    "account": "pelicansnba",
+    "account_platform": "tiktok",
+    "views": 2292,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/747/747574.jpg?v=mxo3i00q"
+  },
+  {
+    "account": "balonmano_caserio",
     "account_platform": "instagram",
-    "views": 32936,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735655.jpg"
+    "views": 440,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/735/735421.jpg"
   }
 ]
