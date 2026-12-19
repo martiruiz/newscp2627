@@ -53,5 +53,8 @@ insert into public.resources (slug, title, description, bullets, status, cover_u
   'assets/resources/november-cover.webp', 'assets/resources/Content-Ideas-November-2026.pdf', null, 40, true),
  ('content-ideas-december-2026', '6 Content Ideas for December 2026', 'Six content ideas for sports teams and brands, with real examples from the library, steps, hook templates and the key dates of the month.',
   E'6 ideas with steps and hook templates\n12 real examples from the SCP library, each with a link\nKey dates of December', 'live',
-  'assets/resources/december-cover.webp', 'assets/resources/Content-Ideas-December-2026.pdf', null, 50, true)
+  'assets/resources/december-cover.webp', 'assets/resources/Content-Ideas-December-2026.pdf', null, 50, true),
+ ('content-ideas-january-2027', '6 Content Ideas for January 2027', 'Six content ideas for sports teams and brands, with real examples from the library, steps, hook templates and the key dates of the month.',
+  E'6 ideas with steps and hook templates\n12 real examples from the SCP library, each with a link\nKey dates of January', 'live',
+  'assets/resources/january-cover.webp', 'assets/resources/Content-Ideas-January-2027.pdf', null, 60, true)
 on conflict (slug) do nothing;

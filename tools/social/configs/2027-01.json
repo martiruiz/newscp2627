@@ -1,0 +1,111 @@
+{
+ "month": "January",
+ "year": 2027,
+ "slug": "2027-01",
+ "ideas": [
+  {
+   "title": "Give every signing a <span class='g'>one-template reveal</span>",
+   "desc": "If your league has a winter window, a repeatable reveal turns each arrival into a short, clear post: who, where from and why fans should care.",
+   "tags": ["Reusable template", "Works in any sport"],
+   "posts": [
+    {"id": 661352, "likes": "459.4K", "url": "https://www.instagram.com/reel/DgINx7clbBR/"},
+    {"id": 584050, "likes": "976.3K", "url": "https://www.instagram.com/p/DfM5dmdDuTq/"}
+   ],
+   "steps": [
+    "Fix one template: photo, name, number and a single line of context.",
+    "Film a 10-second arrival or first-training clip to go with it.",
+    "Post it with a pinned welcome comment and share it to Stories."
+   ],
+   "hooks": ["It's official: [name] is a [club] player.", "Meet [name]. Here is what he brings to [team]."],
+   "why": "Hypothesis: a consistent reveal format makes each signing easy to recognise and share, so it may travel further than a plain announcement."
+  },
+  {
+   "title": "Turn a <span class='g'>guessing game</span> into a quiet-week series",
+   "desc": "A short challenge with players needs no match footage: one prompt, one reaction and one question for the comments.",
+   "tags": ["Cheap to produce", "Players do the work"],
+   "posts": [
+    {"id": 630081, "likes": "924.2K", "url": "https://www.instagram.com/reel/DfxbB0zRH9J/"},
+    {"id": 595128, "likes": "150.8K", "url": "https://www.instagram.com/reel/DfalWMrKZ8p/"}
+   ],
+   "steps": [
+    "Pick one repeatable prompt, such as guess the player or finish the sequence.",
+    "Film 3-4 players in one session and cut each into its own short clip.",
+    "Ask one clear question in the caption and reply to the first comments."
+   ],
+   "hooks": ["Can you guess all [N] in [N] seconds?", "[Player] vs [player]: who gets it first?"],
+   "why": "Hypothesis: a simple game invites an answer in the comments, so it may drive more interaction than a passive clip."
+  },
+  {
+   "title": "Hand the camera to your <span class='g'>athletes</span> during the big events",
+   "desc": "When the Handball World Championship and the Australian Open fill the feed, let your athletes explain, react and cheer in their own words.",
+   "tags": ["Rides the news cycle", "Authentic and low cost"],
+   "posts": [
+    {"id": 645122, "likes": "259.6K", "url": "https://www.instagram.com/reel/Df8zRuvR9GM/"},
+    {"id": 616733, "likes": "244.8K", "url": "https://www.instagram.com/reel/Dfn-6YYxEWm/"}
+   ],
+   "steps": [
+    "Choose 2-3 athletes who follow the event or are playing in it.",
+    "Give them a prompt: a prediction, a favourite moment or a message for fans.",
+    "Post within hours of the key match and tag the event account."
+   ],
+   "hooks": ["[Player] on what he just saw at [event].", "Our pick for [event]: [player] explains why."],
+   "why": "Hypothesis: first-person takes from familiar faces may stand out during a busy event, when fans are already looking for reactions."
+  },
+  {
+   "title": "Open the second half with a <span class='g'>training-ground clip</span>",
+   "desc": "For teams coming back from a break, the first session back is a natural moment: who is in, who looks sharp, what changed.",
+   "tags": ["Behind the scenes", "One session, many clips"],
+   "posts": [
+    {"id": 594001, "likes": "1.6M", "url": "https://www.instagram.com/reel/DfVIw-QJZRd/"},
+    {"id": 713251, "likes": "1.2M", "url": "https://www.instagram.com/reel/DfvAWH5o7Eh/"}
+   ],
+   "steps": [
+    "Ask the media team to film the first full session back.",
+    "Cut one clip per player or a 20-second montage with the original sound.",
+    "Post it the day before the first match back."
+   ],
+   "hooks": ["Back to work. [Team] returns for the second half.", "First session of [year]. Everyone is in."],
+   "why": "Hypothesis: training clips fill the gap between matches and may keep fans engaged when there is no game to talk about."
+  },
+  {
+   "title": "Pair your <span class='g'>sponsor's offer</span> with one athlete",
+   "desc": "January sales and new-year resets are a natural time for a partner offer. One athlete, one product, one clear action.",
+   "tags": ["Good for sponsors", "Clear call to action"],
+   "posts": [
+    {"id": 613747, "likes": "393.4K", "url": "https://www.instagram.com/p/DfkbwOaCCz9/"},
+    {"id": 654520, "likes": "171.8K", "url": "https://www.instagram.com/p/DgF15BviCtA/"}
+   ],
+   "steps": [
+    "Pick one partner product that fits the new-year mood: kit, boots, recovery or fitness.",
+    "Film the athlete using it in a real moment, not a product shot.",
+    "Add one action in the caption (link, code or comment) and tag the partner."
+   ],
+   "hooks": ["[Athlete] is starting [year] with [product].", "New year, new [product]. [Athlete] explains."],
+   "why": "Hypothesis: an offer fronted by a known athlete reads as a recommendation rather than an ad, which may help the partner's call to action."
+  },
+  {
+   "title": "Build a <span class='g'>daily results card</span> fans check every night",
+   "desc": "During a tournament or a busy week, one clean card with scores, tomorrow's matches and where to watch becomes a habit.",
+   "tags": ["Reusable template", "Ready for the Handball Worlds"],
+   "posts": [
+    {"id": 588407, "likes": "396.5K", "url": "https://www.instagram.com/p/DfRWu54kYnX/"},
+    {"id": 713855, "likes": "292.8K", "url": "https://www.instagram.com/p/DgqIk7rub_T/"}
+   ],
+   "steps": [
+    "Design one card: scores on top, next matches below, broadcast info at the bottom.",
+    "Publish it in the same slot every day, with the same colours and order.",
+    "Share each card to Stories and keep the series in a highlight."
+   ],
+   "hooks": ["Tonight's scores and tomorrow's matches.", "[Event], day [N]: all the results."],
+   "why": "Hypothesis: a card that always appears in the same format becomes a daily check-in, which may build a habit during a multi-week event."
+  }
+ ],
+ "dates": [
+  ["1 Jan", "New Year's Day"],
+  ["13–31 Jan", "Men's Handball World Championship, Germany"],
+  ["17–31 Jan", "Australian Open main draw, Melbourne"],
+  ["14 Feb", "Super Bowl LXI, SoFi Stadium"]
+ ],
+ "word": "JANUARY",
+ "slug_res": "content-ideas-january-2027"
+}
