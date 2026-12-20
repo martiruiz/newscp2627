@@ -6,7 +6,17 @@
     <atom:link href="https://sportscontentplaybook.com/es/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Ideas, tendencias y análisis de contenido deportivo en redes sociales.</description>
     <language>es</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Ideas de Reels deportivos: publica la decisión sobre la que los aficionados discutirán, no solo al ganador</title>
+      <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-post-the-decision-fans-will-argue-about.html</link>
+      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/sports-reels-ideas-post-the-decision-fans-will-argue-about.html</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 GMT</pubDate>
+      <dc:creator>Martí Ruiz</dc:creator>
+      <description>En el Mundial de Dardos, el Reel sobre una decisión abucheada superó al Reel de la victoria. Te explicamos por qué la duda llega más lejos que la certeza y cómo grabarla.</description>
+      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-post-the-decision-fans-will-argue-about.jpg" length="147556" type="image/jpeg"/>
+      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-post-the-decision-fans-will-argue-about.jpg" medium="image" type="image/jpeg"/>
+    </item>
     <item>
       <title>Ideas de contenido de Instagram deportivo: diseña el Reel que los fans envían, no solo el que les gusta</title>
       <link>https://sportscontentplaybook.com/es/blog/sports-instagram-content-ideas-reels-fans-send.html</link>
@@ -296,16 +306,6 @@
       <description>La nueva Protección de contenido de Instagram encuentra copias de tus Reels y te permite bloquearlas o añadir un enlace de «original de». Así pueden usarla los equipos deportivos.</description>
       <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-social-media-strategy-instagram-content-protection.jpg" length="158252" type="image/jpeg"/>
       <media:content url="https://sportscontentplaybook.com/assets/blog/sports-social-media-strategy-instagram-content-protection.jpg" medium="image" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Estrategia de redes sociales deportivas: convierte tus rutinas en una serie patrocinada de YouTube</title>
-      <link>https://sportscontentplaybook.com/es/blog/sports-social-media-strategy-sponsor-routines-youtube-series.html</link>
-      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/sports-social-media-strategy-sponsor-routines-youtube-series.html</guid>
-      <pubDate>Tue, 17 Nov 2026 08:00:00 GMT</pubDate>
-      <dc:creator>Martí Ruiz</dc:creator>
-      <description>Un reportaje sobre el catering de un viaje a un partido fuera de casa logró 485K visualizaciones en YouTube en cuatro días. Este es el patrón que hay detrás y cómo cualquier equipo puede aplicarlo a sus rutinas, sus socios y los clips cortos.</description>
-      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-social-media-strategy-sponsor-routines-youtube-series.jpg" length="139233" type="image/jpeg"/>
-      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-social-media-strategy-sponsor-routines-youtube-series.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
