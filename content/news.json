@@ -21,29 +21,29 @@
     "faq": [],
     "image_url": "https://imgproxy.divecdn.com/p38E3aeFc4oZAHPTZJReB6plQGn91z3N9TKOc3_K3VY/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS95b3V0dWJlX2VmZmVjdF9tYWtlci5wbmc=.webp",
     "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
       "title": "YouTube Effect Maker incorpora IA conversacional para crear efectos personalizados para Shorts",
+      "tokens": {
+        "in": 1424,
+        "out": 643
+      },
       "excerpt": "",
-      "body_html": "",
-      "meta_title": "",
-      "meta_description": "",
-      "cta_title": "",
       "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
       "image_alt": "",
-      "image_title": "",
+      "takeaways": [],
+      "meta_title": "",
       "paragraphs": [
         "YouTube ha presentado una opción asistida por IA en su app Effect Maker que permite a los creadores diseñar efectos visuales para Shorts describiendo lo que quieren. Un nuevo punto de entrada, \"build AI effect\", guía a los usuarios durante el proceso a partir de plantillas básicas, y después se puede usar la herramienta conversacional para perfeccionar y revisar el resultado. La función funciona con el modelo Nano Banana 2 de Google.",
         "Los efectos pueden ser utilizados por sus creadores y por otros usuarios dentro del flujo de Shorts, de forma similar a las herramientas de lentes con IA que ya ofrecen Snapchat, Meta y TikTok. Effect Maker está disponible en la mayoría de las regiones, pero las funciones de IA no se ofrecen actualmente en la UE ni en el Reino Unido, algo que importa a los clubes y ligas europeos que planifiquen en torno a ella.",
         "Para los equipos de redes sociales deportivas, esto reduce la barrera para crear efectos de marca para Shorts sin conocimientos de diseño ni de programación. Un club podría crear un filtro con los colores de la camiseta, un overlay para el día de partido o un efecto con la mascota para que los aficionados lo usen en sus propios Shorts, convirtiendo a los seguidores en distribuidores. Los deportistas y los patrocinadores también podrían cocrear efectos para campañas y medir su uso como señal de engagement de los aficionados."
       ],
-      "takeaways": [],
-      "faq": [],
-      "source_changed": "2026-12-21T14:59:22.780172+00:00",
-      "model": "claude-sonnet-5-5",
+      "image_title": "",
       "translated_at": "2026-12-21T17:59:22.324Z",
-      "tokens": {
-        "in": 1424,
-        "out": 643
-      }
+      "source_changed": "2026-12-21T14:59:22.780172+00:00",
+      "meta_description": ""
     }
   },
   {
@@ -68,29 +68,29 @@
     "faq": [],
     "image_url": "https://imgproxy.divecdn.com/xYKhDbY0emAyzw8_Rxx_HELslVWhWdnAo05B16beD0g/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9pbnN0YV9sb2dvX3VwZGF0ZS5wbmc=.webp",
     "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
       "title": "Mosseri asegura que «link in bio» no perjudica el alcance en Instagram, pero las promos aburridas quizá sí",
+      "tokens": {
+        "in": 1433,
+        "out": 701
+      },
       "excerpt": "",
-      "body_html": "",
-      "meta_title": "",
-      "meta_description": "",
-      "cta_title": "",
       "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
       "image_alt": "",
-      "image_title": "",
+      "takeaways": [],
+      "meta_title": "",
       "paragraphs": [
         "El responsable de Instagram, Adam Mosseri, ha vuelto a rechazar la creencia, muy extendida desde hace tiempo, de que mencionar «link in bio», «sale» o incluso «algorithm» en un post reduce el alcance. Repitió lo que ya dijo en julio de 2025: el lenguaje promocional en sí no se penaliza, pero los posts que empujan productos sin ofrecer valor creativo tienen menos probabilidades de funcionar, ya que los compartidos son ahora una señal clave para llegar a nuevas audiencias.",
         "Para los equipos de redes sociales de clubes y ligas, esto significa que los lanzamientos de entradas, de merchandising y las ofertas de patrocinadores pueden dirigir con tranquilidad a los aficionados al enlace de la bio. El riesgo real es publicar posts planos, con aspecto de anuncio. Instagram premia el contenido que la gente quiere enviar a sus amigos, así que los objetivos promocionales deben envolverse en formatos que funcionen por sí mismos, como presentaciones protagonizadas por jugadores, clips del detrás de las cámaras o lanzamientos de equipaciones con un toque de humor.",
         "Un enfoque práctico: crea primero el contenido y añade después la llamada a la acción. Mide los envíos y los compartidos junto a los likes, porque Instagram afirma que los likes importan más para llegar a los seguidores actuales, mientras que los compartidos pesan más en el descubrimiento a mayor escala. Es probable que las activaciones de patrocinadores diseñadas para compartirse rindan más que los anuncios de socios sin más."
       ],
-      "takeaways": [],
-      "faq": [],
-      "source_changed": "2026-12-21T14:59:30.021719+00:00",
-      "model": "claude-sonnet-5-5",
+      "image_title": "",
       "translated_at": "2026-12-21T17:59:28.956Z",
-      "tokens": {
-        "in": 1433,
-        "out": 701
-      }
+      "source_changed": "2026-12-21T14:59:30.021719+00:00",
+      "meta_description": ""
     }
   },
   {
