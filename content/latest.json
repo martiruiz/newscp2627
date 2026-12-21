@@ -1,25 +1,25 @@
 {
   "blog": {
-    "title": "Sports Reels ideas: post the decision fans will argue about, not just the winner",
-    "href": "blog/sports-reels-ideas-post-the-decision-fans-will-argue-about.html",
-    "image": "assets/blog/sports-reels-ideas-post-the-decision-fans-will-argue-about.jpg",
-    "date": "2026-12-20"
+    "title": "Sports social media trends: YouTube channel video headers are here, and sport has barely noticed",
+    "href": "blog/sports-social-media-trends-youtube-video-channel-header.html",
+    "image": "assets/blog/sports-social-media-trends-youtube-video-channel-header.jpg",
+    "date": "2026-12-21"
   },
   "news": {
-    "title": "Adam Silver's AI hyper-personalization vision for NBA broadcasts draws pushback from media voices",
-    "href": "news/adam-silver-s-ai-hyper-personalization-vision-for-nba-broadcasts-847.html",
-    "image": "https://frontofficesports.com/wp-content/uploads/2026/12/2026-12-12T000138Z_640192990_MT1USATODAY30567917_RTRMADP_3_NBA-EMIRATES-CUP-SAN-ANTONIO-SPURS-AT-BOSTON-CELTICS-scaled-e1797636934672.jpg?quality=80&w=1024",
-    "platform": "ai",
-    "date": "2026-12-18"
+    "title": "YouTube Effect Maker adds conversational AI to build custom Shorts effects",
+    "href": "news/youtube-effect-maker-adds-conversational-ai-to-build-custom-shorts-861.html",
+    "image": "https://imgproxy.divecdn.com/p38E3aeFc4oZAHPTZJReB6plQGn91z3N9TKOc3_K3VY/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS95b3V0dWJlX2VmZmVjdF9tYWtlci5wbmc=.webp",
+    "platform": "youtube",
+    "date": "2026-12-20"
   },
   "es": {
     "blog": {
-      "title": "Ideas de Reels deportivos: publica la decisión sobre la que los aficionados discutirán, no solo al ganador",
-      "href": "es/blog/sports-reels-ideas-post-the-decision-fans-will-argue-about.html"
+      "title": "Tendencias de redes sociales deportivas: los encabezados de vídeo en los canales de YouTube ya están aquí y el deporte apenas se ha dado cuenta",
+      "href": "es/blog/sports-social-media-trends-youtube-video-channel-header.html"
     },
     "news": {
-      "title": "La visión de hiperpersonalización con IA de Adam Silver para las retransmisiones de la NBA genera rechazo entre voces de los medios",
-      "href": "es/news/adam-silver-s-ai-hyper-personalization-vision-for-nba-broadcasts-847.html"
+      "title": "YouTube Effect Maker incorpora IA conversacional para crear efectos personalizados para Shorts",
+      "href": "es/news/youtube-effect-maker-adds-conversational-ai-to-build-custom-shorts-861.html"
     }
   }
 }

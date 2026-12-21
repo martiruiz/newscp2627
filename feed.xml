@@ -6,7 +6,17 @@
     <atom:link href="https://sportscontentplaybook.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Sports social media content ideas, trends and analysis.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Sports social media trends: YouTube channel video headers are here, and sport has barely noticed</title>
+      <link>https://sportscontentplaybook.com/blog/sports-social-media-trends-youtube-video-channel-header.html</link>
+      <guid isPermaLink="true">https://sportscontentplaybook.com/blog/sports-social-media-trends-youtube-video-channel-header.html</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 GMT</pubDate>
+      <dc:creator>Martí Ruiz</dc:creator>
+      <description>YouTube lets channels replace the still banner with a looping video. We checked more than 30 sports channels: only one uses it. Here is how to set it up and which clip to pick.</description>
+      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-social-media-trends-youtube-video-channel-header.jpg" length="203634" type="image/jpeg"/>
+      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-social-media-trends-youtube-video-channel-header.jpg" medium="image" type="image/jpeg"/>
+    </item>
     <item>
       <title>Sports Reels ideas: post the decision fans will argue about, not just the winner</title>
       <link>https://sportscontentplaybook.com/blog/sports-reels-ideas-post-the-decision-fans-will-argue-about.html</link>
@@ -296,16 +306,6 @@
       <description>After a 7-0 win, the Reel that flew was not the highlights but a locker-room farewell. Here are twelve ideas to film people, not just scores.</description>
       <enclosure url="https://sportscontentplaybook.com/assets/blog/football-social-media-content-ideas-locker-room-over-scoreboard.jpg" length="132976" type="image/jpeg"/>
       <media:content url="https://sportscontentplaybook.com/assets/blog/football-social-media-content-ideas-locker-room-over-scoreboard.jpg" medium="image" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Sports social media strategy: turn copied Reels into an audience with Instagram's Content protection</title>
-      <link>https://sportscontentplaybook.com/blog/sports-social-media-strategy-instagram-content-protection.html</link>
-      <guid isPermaLink="true">https://sportscontentplaybook.com/blog/sports-social-media-strategy-instagram-content-protection.html</guid>
-      <pubDate>Wed, 18 Nov 2026 08:00:00 GMT</pubDate>
-      <dc:creator>Martí Ruiz</dc:creator>
-      <description>Instagram's new Content protection finds copies of your Reels and lets you block them or add an 'original by' link. Here is how sports teams can use it.</description>
-      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-social-media-strategy-instagram-content-protection.jpg" length="158252" type="image/jpeg"/>
-      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-social-media-strategy-instagram-content-protection.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>

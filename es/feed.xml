@@ -6,7 +6,17 @@
     <atom:link href="https://sportscontentplaybook.com/es/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Ideas, tendencias y análisis de contenido deportivo en redes sociales.</description>
     <language>es</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Tendencias de redes sociales deportivas: los encabezados de vídeo en los canales de YouTube ya están aquí y el deporte apenas se ha dado cuenta</title>
+      <link>https://sportscontentplaybook.com/es/blog/sports-social-media-trends-youtube-video-channel-header.html</link>
+      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/sports-social-media-trends-youtube-video-channel-header.html</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 GMT</pubDate>
+      <dc:creator>Martí Ruiz</dc:creator>
+      <description>YouTube permite a los canales sustituir el banner estático por un vídeo en bucle. Revisamos más de 30 canales deportivos: solo uno lo usa. Te contamos cómo configurarlo y qué clip elegir.</description>
+      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-social-media-trends-youtube-video-channel-header.jpg" length="203634" type="image/jpeg"/>
+      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-social-media-trends-youtube-video-channel-header.jpg" medium="image" type="image/jpeg"/>
+    </item>
     <item>
       <title>Ideas de Reels deportivos: publica la decisión sobre la que los aficionados discutirán, no solo al ganador</title>
       <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-post-the-decision-fans-will-argue-about.html</link>
@@ -296,16 +306,6 @@
       <description>Tras una victoria por 7-0, el Reel que voló no fue el de los highlights, sino una despedida en el vestuario. Aquí tienes doce ideas para grabar a las personas, no solo los resultados.</description>
       <enclosure url="https://sportscontentplaybook.com/assets/blog/football-social-media-content-ideas-locker-room-over-scoreboard.jpg" length="132976" type="image/jpeg"/>
       <media:content url="https://sportscontentplaybook.com/assets/blog/football-social-media-content-ideas-locker-room-over-scoreboard.jpg" medium="image" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Estrategia de redes sociales deportivas: convierte los Reels copiados en audiencia con la Protección de contenido de Instagram</title>
-      <link>https://sportscontentplaybook.com/es/blog/sports-social-media-strategy-instagram-content-protection.html</link>
-      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/sports-social-media-strategy-instagram-content-protection.html</guid>
-      <pubDate>Wed, 18 Nov 2026 08:00:00 GMT</pubDate>
-      <dc:creator>Martí Ruiz</dc:creator>
-      <description>La nueva Protección de contenido de Instagram encuentra copias de tus Reels y te permite bloquearlas o añadir un enlace de «original de». Así pueden usarla los equipos deportivos.</description>
-      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-social-media-strategy-instagram-content-protection.jpg" length="158252" type="image/jpeg"/>
-      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-social-media-strategy-instagram-content-protection.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>

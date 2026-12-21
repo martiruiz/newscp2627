@@ -1,5 +1,99 @@
 [
   {
+    "id": 861,
+    "url": "https://www.socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395/",
+    "source_name": "Social Media Today",
+    "platform": "youtube",
+    "title": "YouTube Effect Maker adds conversational AI to build custom Shorts effects",
+    "paragraphs": [
+      "YouTube has introduced an AI-assisted option in its Effect Maker app that lets creators design visual effects for Shorts by describing what they want. A new \"build AI effect\" entry point guides users through the process, starting from basic templates, and the conversational tool can then be used to refine and revise the result. The feature runs on Google's Nano Banana 2 model.",
+      "The effects can be used by their creators and by others inside the Shorts flow, similar to AI lens tools already offered by Snapchat, Meta and TikTok. Effect Maker is available in most regions, but the AI features are not currently offered in the EU or the UK, which matters for European clubs and leagues planning around it.",
+      "For sports social teams, this lowers the barrier to building branded Shorts effects without design or coding skills. A club could create a kit-colour filter, a matchday overlay or a mascot-themed effect for fans to use in their own Shorts, turning supporters into distributors. Athletes and sponsors could also co-create effects for campaigns, tracking usage as a fan engagement signal."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-20T23:20:37+00:00",
+    "created_at": "2026-12-21T14:59:22.780172+00:00",
+    "edited_at": null,
+    "slug": "youtube-effect-maker-adds-conversational-ai-to-build-custom-shorts-861",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/p38E3aeFc4oZAHPTZJReB6plQGn91z3N9TKOc3_K3VY/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS95b3V0dWJlX2VmZmVjdF9tYWtlci5wbmc=.webp",
+    "es": {
+      "title": "YouTube Effect Maker incorpora IA conversacional para crear efectos personalizados para Shorts",
+      "excerpt": "",
+      "body_html": "",
+      "meta_title": "",
+      "meta_description": "",
+      "cta_title": "",
+      "cta_text": "",
+      "image_alt": "",
+      "image_title": "",
+      "paragraphs": [
+        "YouTube ha presentado una opción asistida por IA en su app Effect Maker que permite a los creadores diseñar efectos visuales para Shorts describiendo lo que quieren. Un nuevo punto de entrada, \"build AI effect\", guía a los usuarios durante el proceso a partir de plantillas básicas, y después se puede usar la herramienta conversacional para perfeccionar y revisar el resultado. La función funciona con el modelo Nano Banana 2 de Google.",
+        "Los efectos pueden ser utilizados por sus creadores y por otros usuarios dentro del flujo de Shorts, de forma similar a las herramientas de lentes con IA que ya ofrecen Snapchat, Meta y TikTok. Effect Maker está disponible en la mayoría de las regiones, pero las funciones de IA no se ofrecen actualmente en la UE ni en el Reino Unido, algo que importa a los clubes y ligas europeos que planifiquen en torno a ella.",
+        "Para los equipos de redes sociales deportivas, esto reduce la barrera para crear efectos de marca para Shorts sin conocimientos de diseño ni de programación. Un club podría crear un filtro con los colores de la camiseta, un overlay para el día de partido o un efecto con la mascota para que los aficionados lo usen en sus propios Shorts, convirtiendo a los seguidores en distribuidores. Los deportistas y los patrocinadores también podrían cocrear efectos para campañas y medir su uso como señal de engagement de los aficionados."
+      ],
+      "takeaways": [],
+      "faq": [],
+      "source_changed": "2026-12-21T14:59:22.780172+00:00",
+      "model": "claude-sonnet-5-5",
+      "translated_at": "2026-12-21T17:59:22.324Z",
+      "tokens": {
+        "in": 1424,
+        "out": 643
+      }
+    }
+  },
+  {
+    "id": 862,
+    "url": "https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/",
+    "source_name": "Social Media Today",
+    "platform": "instagram",
+    "title": "Mosseri says 'link in bio' does not hurt Instagram reach, but dull promos might",
+    "paragraphs": [
+      "Instagram head Adam Mosseri has again rejected the long-running belief that mentioning 'link in bio', 'sale' or even 'algorithm' in a post leads to reduced reach. He repeated a point he made in July 2025: promotional wording itself is not penalised, but posts that push products without offering creative value are less likely to perform, since shares are now a key signal for reaching new audiences.",
+      "For club and league social teams, this means ticket drops, merch launches and sponsor offers can safely point fans to a bio link. The real risk is publishing flat, ad-style posts. Instagram rewards content people want to send to friends, so promotional goals should be wrapped in formats that work on their own merits, such as player-led reveals, behind-the-scenes clips or playful kit launches.",
+      "A practical approach: build the content first, then add the call to action. Track sends and shares alongside likes, because Instagram says likes matter more for reaching existing followers while shares carry more weight for broader discovery. Sponsor activations designed to be shareable will likely outperform straightforward partner announcements."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-20T23:17:11+00:00",
+    "created_at": "2026-12-21T14:59:30.021719+00:00",
+    "edited_at": null,
+    "slug": "mosseri-says-link-in-bio-does-not-hurt-instagram-reach-but-dull-862",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/xYKhDbY0emAyzw8_Rxx_HELslVWhWdnAo05B16beD0g/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9pbnN0YV9sb2dvX3VwZGF0ZS5wbmc=.webp",
+    "es": {
+      "title": "Mosseri asegura que «link in bio» no perjudica el alcance en Instagram, pero las promos aburridas quizá sí",
+      "excerpt": "",
+      "body_html": "",
+      "meta_title": "",
+      "meta_description": "",
+      "cta_title": "",
+      "cta_text": "",
+      "image_alt": "",
+      "image_title": "",
+      "paragraphs": [
+        "El responsable de Instagram, Adam Mosseri, ha vuelto a rechazar la creencia, muy extendida desde hace tiempo, de que mencionar «link in bio», «sale» o incluso «algorithm» en un post reduce el alcance. Repitió lo que ya dijo en julio de 2025: el lenguaje promocional en sí no se penaliza, pero los posts que empujan productos sin ofrecer valor creativo tienen menos probabilidades de funcionar, ya que los compartidos son ahora una señal clave para llegar a nuevas audiencias.",
+        "Para los equipos de redes sociales de clubes y ligas, esto significa que los lanzamientos de entradas, de merchandising y las ofertas de patrocinadores pueden dirigir con tranquilidad a los aficionados al enlace de la bio. El riesgo real es publicar posts planos, con aspecto de anuncio. Instagram premia el contenido que la gente quiere enviar a sus amigos, así que los objetivos promocionales deben envolverse en formatos que funcionen por sí mismos, como presentaciones protagonizadas por jugadores, clips del detrás de las cámaras o lanzamientos de equipaciones con un toque de humor.",
+        "Un enfoque práctico: crea primero el contenido y añade después la llamada a la acción. Mide los envíos y los compartidos junto a los likes, porque Instagram afirma que los likes importan más para llegar a los seguidores actuales, mientras que los compartidos pesan más en el descubrimiento a mayor escala. Es probable que las activaciones de patrocinadores diseñadas para compartirse rindan más que los anuncios de socios sin más."
+      ],
+      "takeaways": [],
+      "faq": [],
+      "source_changed": "2026-12-21T14:59:30.021719+00:00",
+      "model": "claude-sonnet-5-5",
+      "translated_at": "2026-12-21T17:59:28.956Z",
+      "tokens": {
+        "in": 1433,
+        "out": 701
+      }
+    }
+  },
+  {
     "id": 847,
     "url": "https://frontofficesports.com/article/adam-silver-ai-comments-met-with-unease/",
     "source_name": "Front Office Sports",
@@ -2767,53 +2861,6 @@
     }
   },
   {
-    "id": 412,
-    "url": "https://www.socialmediatoday.com/news/meta-launches-shopping-platform-achados-in-brazil/875290/",
-    "source_name": "Social Media Today",
-    "platform": "facebook",
-    "title": "Meta tests Achados, a Brazil-only shopping app merging Marketplace, Groups and Instagram listings",
-    "paragraphs": [
-      "Meta has released Achados, an experimental shopping app currently available only on Android in Brazil. It pulls items for sale from Facebook Marketplace, Facebook Groups and Instagram sellers into a single local feed. It adds price comparisons against similar products across Meta's apps, plus seller profiles, customer reviews and sales histories. It is one of several new apps Meta has launched this year.",
-      "For sports organisations, the signal is Meta's push to treat Instagram and Facebook posts as shoppable inventory. Clubs, fan shops and sports brands in Brazil that already sell merchandise, tickets-adjacent products or matchday gear through Instagram or Facebook could gain extra visibility without building new storefronts. Because listings sit next to price comparisons, consistent pricing and clear product posts become more important.",
-      "Most Meta experiments stay small and feed features back into the main apps, so teams should watch rather than rebuild strategies around Achados. A practical step now is tidying Facebook and Instagram shop listings and seller profiles, collecting reviews, and monitoring how unofficial merchandise appears. Combined with Meta's recent expansion of Creator Fast Track to Brazil, the market looks like a growing priority for the company."
-    ],
-    "relevant": true,
-    "published_at": "2026-11-19T22:33:57+00:00",
-    "created_at": "2026-11-20T00:35:21.291885+00:00",
-    "edited_at": null,
-    "slug": "meta-tests-achados-a-brazil-only-shopping-app-merging-marketplace-412",
-    "meta_title": null,
-    "meta_description": null,
-    "takeaways": [],
-    "faq": [],
-    "image_url": "https://imgproxy.divecdn.com/WGA3slNC-hI9T2zaCLOawvUfbWalFXTAxsYwIUuboOc/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hY2hhZG9zLnBuZw==.webp",
-    "es": {
-      "faq": [],
-      "model": "claude-sonnet-5-5",
-      "title": "Meta prueba Achados, una app de compras solo para Brasil que reúne Marketplace, Grupos y anuncios de Instagram",
-      "tokens": {
-        "in": 1498,
-        "out": 699
-      },
-      "excerpt": "",
-      "cta_text": "",
-      "body_html": "",
-      "cta_title": "",
-      "image_alt": "",
-      "takeaways": [],
-      "meta_title": "",
-      "paragraphs": [
-        "Meta ha lanzado Achados, una app de compras experimental disponible por ahora solo en Android en Brasil. Reúne en un único feed local los artículos en venta de Facebook Marketplace, los Grupos de Facebook y los vendedores de Instagram. Añade comparaciones de precios con productos similares en las apps de Meta, además de perfiles de vendedores, reseñas de clientes e historiales de ventas. Es una de las varias apps nuevas que Meta ha lanzado este año.",
-        "Para las organizaciones deportivas, la señal es el empeño de Meta en tratar los posts de Instagram y Facebook como inventario comprable. Los clubes, las tiendas de aficionados y las marcas deportivas de Brasil que ya venden merchandising, productos relacionados con las entradas o artículos para el día de partido a través de Instagram o Facebook podrían ganar visibilidad extra sin crear nuevas tiendas. Como los anuncios aparecen junto a comparaciones de precios, la coherencia en los precios y los posts de producto claros cobran más importancia.",
-        "La mayoría de los experimentos de Meta se quedan en pequeño y acaban aportando funciones a las apps principales, así que los equipos deberían observar en lugar de rehacer sus estrategias en torno a Achados. Un paso práctico ahora es ordenar los anuncios de las tiendas de Facebook e Instagram y los perfiles de vendedor, recopilar reseñas y vigilar cómo aparece el merchandising no oficial. Junto con la reciente ampliación de Creator Fast Track a Brasil, el mercado parece una prioridad creciente para la compañía."
-      ],
-      "image_title": "",
-      "translated_at": "2026-11-20T03:20:22.762Z",
-      "source_changed": "2026-11-20T00:35:21.291885+00:00",
-      "meta_description": ""
-    }
-  },
-  {
     "id": 441,
     "url": "https://www.socialmediatoday.com/news/meta-launches-shopping-platform-in-brazil/875290/",
     "source_name": "Social Media Today",
@@ -2857,6 +2904,53 @@
       "image_title": "",
       "translated_at": "2026-11-21T16:13:35.508Z",
       "source_changed": "2026-11-21T14:34:42.286836+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 412,
+    "url": "https://www.socialmediatoday.com/news/meta-launches-shopping-platform-achados-in-brazil/875290/",
+    "source_name": "Social Media Today",
+    "platform": "facebook",
+    "title": "Meta tests Achados, a Brazil-only shopping app merging Marketplace, Groups and Instagram listings",
+    "paragraphs": [
+      "Meta has released Achados, an experimental shopping app currently available only on Android in Brazil. It pulls items for sale from Facebook Marketplace, Facebook Groups and Instagram sellers into a single local feed. It adds price comparisons against similar products across Meta's apps, plus seller profiles, customer reviews and sales histories. It is one of several new apps Meta has launched this year.",
+      "For sports organisations, the signal is Meta's push to treat Instagram and Facebook posts as shoppable inventory. Clubs, fan shops and sports brands in Brazil that already sell merchandise, tickets-adjacent products or matchday gear through Instagram or Facebook could gain extra visibility without building new storefronts. Because listings sit next to price comparisons, consistent pricing and clear product posts become more important.",
+      "Most Meta experiments stay small and feed features back into the main apps, so teams should watch rather than rebuild strategies around Achados. A practical step now is tidying Facebook and Instagram shop listings and seller profiles, collecting reviews, and monitoring how unofficial merchandise appears. Combined with Meta's recent expansion of Creator Fast Track to Brazil, the market looks like a growing priority for the company."
+    ],
+    "relevant": true,
+    "published_at": "2026-11-19T22:33:57+00:00",
+    "created_at": "2026-11-20T00:35:21.291885+00:00",
+    "edited_at": null,
+    "slug": "meta-tests-achados-a-brazil-only-shopping-app-merging-marketplace-412",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/WGA3slNC-hI9T2zaCLOawvUfbWalFXTAxsYwIUuboOc/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hY2hhZG9zLnBuZw==.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Meta prueba Achados, una app de compras solo para Brasil que reúne Marketplace, Grupos y anuncios de Instagram",
+      "tokens": {
+        "in": 1498,
+        "out": 699
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Meta ha lanzado Achados, una app de compras experimental disponible por ahora solo en Android en Brasil. Reúne en un único feed local los artículos en venta de Facebook Marketplace, los Grupos de Facebook y los vendedores de Instagram. Añade comparaciones de precios con productos similares en las apps de Meta, además de perfiles de vendedores, reseñas de clientes e historiales de ventas. Es una de las varias apps nuevas que Meta ha lanzado este año.",
+        "Para las organizaciones deportivas, la señal es el empeño de Meta en tratar los posts de Instagram y Facebook como inventario comprable. Los clubes, las tiendas de aficionados y las marcas deportivas de Brasil que ya venden merchandising, productos relacionados con las entradas o artículos para el día de partido a través de Instagram o Facebook podrían ganar visibilidad extra sin crear nuevas tiendas. Como los anuncios aparecen junto a comparaciones de precios, la coherencia en los precios y los posts de producto claros cobran más importancia.",
+        "La mayoría de los experimentos de Meta se quedan en pequeño y acaban aportando funciones a las apps principales, así que los equipos deberían observar en lugar de rehacer sus estrategias en torno a Achados. Un paso práctico ahora es ordenar los anuncios de las tiendas de Facebook e Instagram y los perfiles de vendedor, recopilar reseñas y vigilar cómo aparece el merchandising no oficial. Junto con la reciente ampliación de Creator Fast Track a Brasil, el mercado parece una prioridad creciente para la compañía."
+      ],
+      "image_title": "",
+      "translated_at": "2026-11-20T03:20:22.762Z",
+      "source_changed": "2026-11-20T00:35:21.291885+00:00",
       "meta_description": ""
     }
   },
@@ -5017,33 +5111,33 @@
     }
   },
   {
-    "id": 82,
-    "url": "https://socialgeekpro.beehiiv.com/p/facebook-quiere-cobrarte-por-los-enlaces",
+    "id": 83,
+    "url": "https://socialgeekpro.beehiiv.com/p/facebook-quiere-cobrarte-por-los-enlaces#2",
     "source_name": "SocialGeek News",
-    "platform": "facebook",
-    "title": "Facebook tests charging Pages to post links beyond a small monthly quota",
+    "platform": "ai",
+    "title": "CapCut announces ChatGPT plugin to edit videos through conversation",
     "paragraphs": [
-      "Facebook is testing a cap on how many link posts a Page can publish. Some Pages are now limited to two link posts per month, after which a prompt invites them to subscribe through Meta One: $50 a month for eight links, $150 for 20, or $500 for unlimited. Links to compatible affiliates, Creator Storefront and Meta products remain unrestricted. Meta calls it a test, though it has reportedly reached nonprofit and library Pages that were meant to be exempt.",
-      "For clubs and leagues that push fans from Facebook to ticketing, shop or news pages, this signals that outbound traffic is getting more expensive. Social teams should audit how much web traffic Facebook really drives and reserve link posts for high-value moments like ticket drops or kit launches.",
-      "The bigger lesson is to invest in owned channels such as newsletters, apps and membership communities. Native formats like video, photo galleries and in-feed match updates can keep Facebook audiences engaged without relying on links."
+      "At its CapCut World event in Los Angeles, CapCut, which reports more than 700 million monthly users, unveiled a ChatGPT plugin coming in the next few months. Users will be able to shape an idea in ChatGPT, let CapCut assemble a first cut, and refine it by chatting, such as extending a shot or lowering music under voiceover. Manual timeline edits are understood by the conversation too.",
+      "CapCut also introduced EditPilot on desktop for natural-language edits of complex or repetitive tasks, plus more image, video and audio generation on web and an AI Lab in the mobile app that turns photos and clips into vlogs or recaps.",
+      "For sports social teams, this could speed up matchday recaps, player highlight packages and behind-the-scenes edits, especially for smaller clubs with limited staff. The tool lowers production effort, but storytelling and editorial judgment will still separate standout club content from the rest."
     ],
     "relevant": true,
     "published_at": "2026-10-29T12:12:00+00:00",
-    "created_at": "2026-10-29T12:54:19.971122+00:00",
+    "created_at": "2026-10-29T12:54:20.149885+00:00",
     "edited_at": null,
-    "slug": "facebook-tests-charging-pages-to-post-links-beyond-a-small-monthly-82",
+    "slug": "capcut-announces-chatgpt-plugin-to-edit-videos-through-conversation-83",
     "meta_title": null,
     "meta_description": null,
     "takeaways": [],
     "faq": [],
-    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/linkedin-meta-links-16x9.jpg",
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/d111e67e2e467a7e-16x9.jpg",
     "es": {
       "faq": [],
       "model": "claude-sonnet-5-5",
-      "title": "Facebook prueba a cobrar a las Páginas por publicar enlaces más allá de una pequeña cuota mensual",
+      "title": "CapCut anuncia un plugin de ChatGPT para editar vídeos a través de una conversación",
       "tokens": {
-        "in": 1400,
-        "out": 620
+        "in": 1382,
+        "out": 559
       },
       "excerpt": "",
       "cta_text": "",
@@ -5053,13 +5147,13 @@
       "takeaways": [],
       "meta_title": "",
       "paragraphs": [
-        "Facebook está probando un límite al número de publicaciones con enlace que puede hacer una Página. Algunas Páginas ya están limitadas a dos publicaciones con enlace al mes, y después un aviso les invita a suscribirse a través de Meta One: 50 $ al mes por ocho enlaces, 150 $ por 20 o 500 $ por enlaces ilimitados. Los enlaces a afiliados compatibles, a Creator Storefront y a productos de Meta siguen sin restricciones. Meta lo presenta como una prueba, aunque según se ha informado ha llegado a Páginas de organizaciones sin ánimo de lucro y de bibliotecas que debían estar exentas.",
-        "Para los clubes y las ligas que llevan a los aficionados desde Facebook a páginas de venta de entradas, de la tienda o de noticias, esto indica que el tráfico saliente se está encareciendo. Los equipos de redes sociales deberían analizar cuánto tráfico web genera realmente Facebook y reservar las publicaciones con enlace para momentos de alto valor, como el lanzamiento de entradas o de equipaciones.",
-        "La lección de fondo es invertir en canales propios como newsletters, apps y comunidades de socios. Los formatos nativos, como el vídeo, las galerías de fotos y las actualizaciones del partido en el feed, pueden mantener el engagement de las audiencias de Facebook sin depender de los enlaces."
+        "En su evento CapCut World, celebrado en Los Ángeles, CapCut, que asegura tener más de 700 millones de usuarios mensuales, presentó un plugin de ChatGPT que llegará en los próximos meses. Los usuarios podrán dar forma a una idea en ChatGPT, dejar que CapCut monte un primer corte y perfeccionarlo chateando, por ejemplo alargando un plano o bajando la música bajo una voz en off. La conversación también entiende las ediciones manuales hechas en la línea de tiempo.",
+        "CapCut también presentó EditPilot en escritorio, para editar con lenguaje natural tareas complejas o repetitivas, además de más generación de imágenes, vídeo y audio en la web y un AI Lab en la app móvil que convierte fotos y clips en vlogs o resúmenes.",
+        "Para los equipos de redes sociales deportivas, esto podría acelerar los resúmenes del día de partido, los paquetes de mejores jugadas de los jugadores y las ediciones de behind-the-scenes, sobre todo en clubes pequeños con poco personal. La herramienta reduce el esfuerzo de producción, pero la narrativa y el criterio editorial seguirán marcando la diferencia entre el contenido destacado de un club y el resto."
       ],
       "image_title": "",
-      "translated_at": "2026-10-29T16:10:21.391Z",
-      "source_changed": "2026-10-29T12:54:19.971122+00:00",
+      "translated_at": "2026-10-29T16:10:15.419Z",
+      "source_changed": "2026-10-29T12:54:20.149885+00:00",
       "meta_description": ""
     }
   },
@@ -5111,33 +5205,33 @@
     }
   },
   {
-    "id": 83,
-    "url": "https://socialgeekpro.beehiiv.com/p/facebook-quiere-cobrarte-por-los-enlaces#2",
+    "id": 82,
+    "url": "https://socialgeekpro.beehiiv.com/p/facebook-quiere-cobrarte-por-los-enlaces",
     "source_name": "SocialGeek News",
-    "platform": "ai",
-    "title": "CapCut announces ChatGPT plugin to edit videos through conversation",
+    "platform": "facebook",
+    "title": "Facebook tests charging Pages to post links beyond a small monthly quota",
     "paragraphs": [
-      "At its CapCut World event in Los Angeles, CapCut, which reports more than 700 million monthly users, unveiled a ChatGPT plugin coming in the next few months. Users will be able to shape an idea in ChatGPT, let CapCut assemble a first cut, and refine it by chatting, such as extending a shot or lowering music under voiceover. Manual timeline edits are understood by the conversation too.",
-      "CapCut also introduced EditPilot on desktop for natural-language edits of complex or repetitive tasks, plus more image, video and audio generation on web and an AI Lab in the mobile app that turns photos and clips into vlogs or recaps.",
-      "For sports social teams, this could speed up matchday recaps, player highlight packages and behind-the-scenes edits, especially for smaller clubs with limited staff. The tool lowers production effort, but storytelling and editorial judgment will still separate standout club content from the rest."
+      "Facebook is testing a cap on how many link posts a Page can publish. Some Pages are now limited to two link posts per month, after which a prompt invites them to subscribe through Meta One: $50 a month for eight links, $150 for 20, or $500 for unlimited. Links to compatible affiliates, Creator Storefront and Meta products remain unrestricted. Meta calls it a test, though it has reportedly reached nonprofit and library Pages that were meant to be exempt.",
+      "For clubs and leagues that push fans from Facebook to ticketing, shop or news pages, this signals that outbound traffic is getting more expensive. Social teams should audit how much web traffic Facebook really drives and reserve link posts for high-value moments like ticket drops or kit launches.",
+      "The bigger lesson is to invest in owned channels such as newsletters, apps and membership communities. Native formats like video, photo galleries and in-feed match updates can keep Facebook audiences engaged without relying on links."
     ],
     "relevant": true,
     "published_at": "2026-10-29T12:12:00+00:00",
-    "created_at": "2026-10-29T12:54:20.149885+00:00",
+    "created_at": "2026-10-29T12:54:19.971122+00:00",
     "edited_at": null,
-    "slug": "capcut-announces-chatgpt-plugin-to-edit-videos-through-conversation-83",
+    "slug": "facebook-tests-charging-pages-to-post-links-beyond-a-small-monthly-82",
     "meta_title": null,
     "meta_description": null,
     "takeaways": [],
     "faq": [],
-    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/d111e67e2e467a7e-16x9.jpg",
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/linkedin-meta-links-16x9.jpg",
     "es": {
       "faq": [],
       "model": "claude-sonnet-5-5",
-      "title": "CapCut anuncia un plugin de ChatGPT para editar vídeos a través de una conversación",
+      "title": "Facebook prueba a cobrar a las Páginas por publicar enlaces más allá de una pequeña cuota mensual",
       "tokens": {
-        "in": 1382,
-        "out": 559
+        "in": 1400,
+        "out": 620
       },
       "excerpt": "",
       "cta_text": "",
@@ -5147,13 +5241,13 @@
       "takeaways": [],
       "meta_title": "",
       "paragraphs": [
-        "En su evento CapCut World, celebrado en Los Ángeles, CapCut, que asegura tener más de 700 millones de usuarios mensuales, presentó un plugin de ChatGPT que llegará en los próximos meses. Los usuarios podrán dar forma a una idea en ChatGPT, dejar que CapCut monte un primer corte y perfeccionarlo chateando, por ejemplo alargando un plano o bajando la música bajo una voz en off. La conversación también entiende las ediciones manuales hechas en la línea de tiempo.",
-        "CapCut también presentó EditPilot en escritorio, para editar con lenguaje natural tareas complejas o repetitivas, además de más generación de imágenes, vídeo y audio en la web y un AI Lab en la app móvil que convierte fotos y clips en vlogs o resúmenes.",
-        "Para los equipos de redes sociales deportivas, esto podría acelerar los resúmenes del día de partido, los paquetes de mejores jugadas de los jugadores y las ediciones de behind-the-scenes, sobre todo en clubes pequeños con poco personal. La herramienta reduce el esfuerzo de producción, pero la narrativa y el criterio editorial seguirán marcando la diferencia entre el contenido destacado de un club y el resto."
+        "Facebook está probando un límite al número de publicaciones con enlace que puede hacer una Página. Algunas Páginas ya están limitadas a dos publicaciones con enlace al mes, y después un aviso les invita a suscribirse a través de Meta One: 50 $ al mes por ocho enlaces, 150 $ por 20 o 500 $ por enlaces ilimitados. Los enlaces a afiliados compatibles, a Creator Storefront y a productos de Meta siguen sin restricciones. Meta lo presenta como una prueba, aunque según se ha informado ha llegado a Páginas de organizaciones sin ánimo de lucro y de bibliotecas que debían estar exentas.",
+        "Para los clubes y las ligas que llevan a los aficionados desde Facebook a páginas de venta de entradas, de la tienda o de noticias, esto indica que el tráfico saliente se está encareciendo. Los equipos de redes sociales deberían analizar cuánto tráfico web genera realmente Facebook y reservar las publicaciones con enlace para momentos de alto valor, como el lanzamiento de entradas o de equipaciones.",
+        "La lección de fondo es invertir en canales propios como newsletters, apps y comunidades de socios. Los formatos nativos, como el vídeo, las galerías de fotos y las actualizaciones del partido en el feed, pueden mantener el engagement de las audiencias de Facebook sin depender de los enlaces."
       ],
       "image_title": "",
-      "translated_at": "2026-10-29T16:10:15.419Z",
-      "source_changed": "2026-10-29T12:54:20.149885+00:00",
+      "translated_at": "2026-10-29T16:10:21.391Z",
+      "source_changed": "2026-10-29T12:54:19.971122+00:00",
       "meta_description": ""
     }
   },
@@ -6145,53 +6239,6 @@
     }
   },
   {
-    "id": 39,
-    "url": "https://www.socialmediatoday.com/news/tiktok-us-shares-q2-account-enforcement-data/833907/",
-    "source_name": "Social Media Today",
-    "platform": "tiktok",
-    "title": "TikTok US removes 14.6 million fake accounts and 781 million fake followers in Q2",
-    "paragraphs": [
-      "TikTok USDS, the US-based group running the app's American operations since January, released its second enforcement report, covering April to June. It removed 14.6 million fake accounts, blocked 64.8 million spam accounts at sign-up, stripped 781.4 million fake followers and stopped 403.2 million fake follow requests, a clear jump on the first quarter. Video removals and livestream warnings or demonetizations also rose.",
-      "Most video takedowns fell under regulated goods and services, a broad category covering gambling, alcohol, counterfeit products and services selling fake likes, views and followers. TikTok also said it disrupted 30 covert networks trying to manipulate engagement, removing more than 76,000 accounts and 4.8 million posts, as it ramps up integrity efforts ahead of the US midterms.",
-      "For sports social teams, larger fake-follower sweeps can cause sudden drops in follower counts, so expect some fluctuation and report engagement rate rather than raw totals to sponsors. Clubs working with betting or alcohol partners should review branded content carefully against TikTok's regulated-goods rules, and anyone tempted by bought growth should note that these services are a prime enforcement target."
-    ],
-    "relevant": true,
-    "published_at": "2026-10-25T22:13:46+00:00",
-    "created_at": "2026-10-27T12:04:45.467727+00:00",
-    "edited_at": null,
-    "slug": "tiktok-us-removes-14-6-million-fake-accounts-and-781-million-fake-39",
-    "meta_title": null,
-    "meta_description": null,
-    "takeaways": [],
-    "faq": [],
-    "image_url": "https://imgproxy.divecdn.com/12K6ogX9lcgDYYC0J9LHBG_Vz43JSghdwOStO8_Cc34/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aWt0b2tfdXNkc2p2LnBuZw==.webp",
-    "es": {
-      "faq": [],
-      "model": "claude-sonnet-5-5",
-      "title": "TikTok EE. UU. elimina 14,6 millones de cuentas falsas y 781 millones de seguidores falsos en el segundo trimestre",
-      "tokens": {
-        "in": 1476,
-        "out": 773
-      },
-      "excerpt": "",
-      "cta_text": "",
-      "body_html": "",
-      "cta_title": "",
-      "image_alt": "",
-      "takeaways": [],
-      "meta_title": "",
-      "paragraphs": [
-        "TikTok USDS, el grupo con sede en EE. UU. que gestiona las operaciones estadounidenses de la app desde enero, ha publicado su segundo informe de cumplimiento, que abarca de abril a junio. Eliminó 14,6 millones de cuentas falsas, bloqueó 64,8 millones de cuentas de spam en el registro, retiró 781,4 millones de seguidores falsos y detuvo 403,2 millones de solicitudes de seguimiento falsas, un claro aumento respecto al primer trimestre. También aumentaron las eliminaciones de vídeos y las advertencias o desmonetizaciones en directos.",
-        "La mayoría de las retiradas de vídeos correspondieron a bienes y servicios regulados, una categoría amplia que incluye apuestas, alcohol, productos falsificados y servicios que venden likes, visualizaciones y seguidores falsos. TikTok también explicó que desarticuló 30 redes encubiertas que intentaban manipular el engagement, eliminando más de 76.000 cuentas y 4,8 millones de publicaciones, mientras intensifica sus esfuerzos de integridad de cara a las elecciones de mitad de mandato de EE. UU.",
-        "Para los equipos de redes sociales deportivas, las limpiezas más amplias de seguidores falsos pueden provocar caídas repentinas en el número de seguidores, así que espera cierta fluctuación e informa a los patrocinadores de la tasa de engagement en lugar de los totales brutos. Los clubes que trabajan con socios de apuestas o alcohol deben revisar con cuidado el contenido de marca según las normas de TikTok sobre bienes regulados, y quien se sienta tentado por el crecimiento comprado debe tener en cuenta que estos servicios son un objetivo prioritario de las medidas de cumplimiento."
-      ],
-      "image_title": "",
-      "translated_at": "2026-10-27T13:15:03.983Z",
-      "source_changed": "2026-10-27T12:04:45.467727+00:00",
-      "meta_description": ""
-    }
-  },
-  {
     "id": 17,
     "url": "https://www.socialmediatoday.com/news/tiktok-us-shares-second-quarter-account-enforcement-data/833907/",
     "source_name": "Social Media Today",
@@ -6235,6 +6282,53 @@
       "image_title": "",
       "translated_at": "2026-10-26T22:11:27.862Z",
       "source_changed": "2026-10-26T22:03:14.65779+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 39,
+    "url": "https://www.socialmediatoday.com/news/tiktok-us-shares-q2-account-enforcement-data/833907/",
+    "source_name": "Social Media Today",
+    "platform": "tiktok",
+    "title": "TikTok US removes 14.6 million fake accounts and 781 million fake followers in Q2",
+    "paragraphs": [
+      "TikTok USDS, the US-based group running the app's American operations since January, released its second enforcement report, covering April to June. It removed 14.6 million fake accounts, blocked 64.8 million spam accounts at sign-up, stripped 781.4 million fake followers and stopped 403.2 million fake follow requests, a clear jump on the first quarter. Video removals and livestream warnings or demonetizations also rose.",
+      "Most video takedowns fell under regulated goods and services, a broad category covering gambling, alcohol, counterfeit products and services selling fake likes, views and followers. TikTok also said it disrupted 30 covert networks trying to manipulate engagement, removing more than 76,000 accounts and 4.8 million posts, as it ramps up integrity efforts ahead of the US midterms.",
+      "For sports social teams, larger fake-follower sweeps can cause sudden drops in follower counts, so expect some fluctuation and report engagement rate rather than raw totals to sponsors. Clubs working with betting or alcohol partners should review branded content carefully against TikTok's regulated-goods rules, and anyone tempted by bought growth should note that these services are a prime enforcement target."
+    ],
+    "relevant": true,
+    "published_at": "2026-10-25T22:13:46+00:00",
+    "created_at": "2026-10-27T12:04:45.467727+00:00",
+    "edited_at": null,
+    "slug": "tiktok-us-removes-14-6-million-fake-accounts-and-781-million-fake-39",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/12K6ogX9lcgDYYC0J9LHBG_Vz43JSghdwOStO8_Cc34/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aWt0b2tfdXNkc2p2LnBuZw==.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "TikTok EE. UU. elimina 14,6 millones de cuentas falsas y 781 millones de seguidores falsos en el segundo trimestre",
+      "tokens": {
+        "in": 1476,
+        "out": 773
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "TikTok USDS, el grupo con sede en EE. UU. que gestiona las operaciones estadounidenses de la app desde enero, ha publicado su segundo informe de cumplimiento, que abarca de abril a junio. Eliminó 14,6 millones de cuentas falsas, bloqueó 64,8 millones de cuentas de spam en el registro, retiró 781,4 millones de seguidores falsos y detuvo 403,2 millones de solicitudes de seguimiento falsas, un claro aumento respecto al primer trimestre. También aumentaron las eliminaciones de vídeos y las advertencias o desmonetizaciones en directos.",
+        "La mayoría de las retiradas de vídeos correspondieron a bienes y servicios regulados, una categoría amplia que incluye apuestas, alcohol, productos falsificados y servicios que venden likes, visualizaciones y seguidores falsos. TikTok también explicó que desarticuló 30 redes encubiertas que intentaban manipular el engagement, eliminando más de 76.000 cuentas y 4,8 millones de publicaciones, mientras intensifica sus esfuerzos de integridad de cara a las elecciones de mitad de mandato de EE. UU.",
+        "Para los equipos de redes sociales deportivas, las limpiezas más amplias de seguidores falsos pueden provocar caídas repentinas en el número de seguidores, así que espera cierta fluctuación e informa a los patrocinadores de la tasa de engagement en lugar de los totales brutos. Los clubes que trabajan con socios de apuestas o alcohol deben revisar con cuidado el contenido de marca según las normas de TikTok sobre bienes regulados, y quien se sienta tentado por el crecimiento comprado debe tener en cuenta que estos servicios son un objetivo prioritario de las medidas de cumplimiento."
+      ],
+      "image_title": "",
+      "translated_at": "2026-10-27T13:15:03.983Z",
+      "source_changed": "2026-10-27T12:04:45.467727+00:00",
       "meta_description": ""
     }
   },
