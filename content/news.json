@@ -21,29 +21,29 @@
     "faq": [],
     "image_url": "https://imgproxy.divecdn.com/uUN90vqXThcsZSgp-a_EZC2aDcHxXXdXGc_C-Cc78WU/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9saW5rX2FuYWx5c2lzX2xpbmtlZGluX2J1ZmZlci5wbmc=.webp",
     "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
       "title": "Estudio de Buffer: las publicaciones de LinkedIn con vista previa de enlace obtienen un 28% menos de impresiones",
+      "tokens": {
+        "in": 1430,
+        "out": 639
+      },
       "excerpt": "",
-      "body_html": "",
-      "meta_title": "",
-      "meta_description": "",
-      "cta_title": "",
       "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
       "image_alt": "",
-      "image_title": "",
+      "takeaways": [],
+      "meta_title": "",
       "paragraphs": [
         "Buffer comparó 3,1 millones de posts de LinkedIn que contenían un enlace con 3,1 millones de posts sin enlaces de las mismas cuentas. Los posts con tarjeta de vista previa del enlace lograron un 28% menos de impresiones y una tasa de engagement un 22% más baja. Pegar la URL como texto plano, sin vista previa, funcionó mejor, mientras que colocar el enlace en el primer comentario fue la opción que mejor rindió de todas las probadas para compartir enlaces.",
         "LinkedIn sostiene que no penaliza los enlaces de forma deliberada. Sus directivos explican que los posts con enlace rinden menos porque buscan sacar a la gente de la plataforma en lugar de generar conversación en el feed, y que las señales de engagement determinan el posicionamiento. Su consejo es que cada post se sostenga por sí solo y que cualquier enlace se trate como un complemento y no como el objetivo principal.",
         "Para los clubes, las ligas y las marcas deportivas que usan LinkedIn para patrocinios, alianzas y storytelling de negocio, la conclusión es empezar por la idea en sí: cifras clave de una activación con un socio, lecciones de una campaña comercial o la historia detrás de un fichaje. Incluye el valor en el propio post, deja el enlace al artículo, al informe o a las entradas en el primer comentario y compara los resultados con tus propios posts con vista previa de enlace."
       ],
-      "takeaways": [],
-      "faq": [],
-      "source_changed": "2026-12-22T13:53:06.278803+00:00",
-      "model": "claude-sonnet-5-5",
+      "image_title": "",
       "translated_at": "2026-12-22T15:57:17.434Z",
-      "tokens": {
-        "in": 1430,
-        "out": 639
-      }
+      "source_changed": "2026-12-22T13:53:06.278803+00:00",
+      "meta_description": ""
     }
   },
   {
@@ -68,29 +68,29 @@
     "faq": [],
     "image_url": "https://imgproxy.divecdn.com/MIOdsZDbyRAQ2BO2WEPlMqZTHWD400xm3VFzLt_p0b8/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9zbmFwY2hhdF9hZF9wYXRlbnQucG5n.webp",
     "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
       "title": "Snap patenta anuncios en vídeo generados con IA que colocan la cara del propio usuario en las promociones",
+      "tokens": {
+        "in": 1433,
+        "out": 679
+      },
       "excerpt": "",
-      "body_html": "",
-      "meta_title": "",
-      "meta_description": "",
-      "cta_title": "",
       "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
       "image_alt": "",
-      "image_title": "",
+      "takeaways": [],
+      "meta_title": "",
       "paragraphs": [
         "Snap Inc. ha registrado una patente de un sistema que genera anuncios de vídeo cortos, de hasta 10 segundos y posiblemente más largos en el futuro, protagonizados por una versión de la propia cara del espectador. Se apoya en la función My Selfie de Snapchat, cuyas condiciones ya permiten a Snap usar caras en anuncios. Meta ha probado ideas similares, pero ninguna de las dos plataformas las ha lanzado todavía de forma amplia.",
         "Este movimiento encaja con el plan declarado del CEO Evan Spiegel de avanzar hacia una publicidad generativa que parta de los intereses del usuario y no del anunciante. Snapchat también está introduciendo Camera Roll Understanding, que, con permiso, analiza las fotos y los vídeos de los usuarios para personalizar las experiencias dentro de la app, incluidos los anuncios. Los analistas señalan que este enfoque puede resultar invasivo para mucha gente.",
         "Para clubes, ligas y patrocinadores, esto apunta a un futuro en el que los aficionados podrían verse a sí mismos en el lanzamiento de una equipación o en una promo del día de partido. Merece la pena seguirlo de cara a activaciones de marca, pero los equipos deben sopesar con cuidado el consentimiento, la confianza y la sensibilidad de los datos. Los formatos voluntarios e impulsados por los aficionados, como las lentes de AR que colocan a los seguidores con la ropa del equipo, siguen siendo hoy una forma más segura de probar creatividades personalizadas."
       ],
-      "takeaways": [],
-      "faq": [],
-      "source_changed": "2026-12-22T13:53:14.476701+00:00",
-      "model": "claude-sonnet-5-5",
+      "image_title": "",
       "translated_at": "2026-12-22T15:57:23.385Z",
-      "tokens": {
-        "in": 1433,
-        "out": 679
-      }
+      "source_changed": "2026-12-22T13:53:14.476701+00:00",
+      "meta_description": ""
     }
   },
   {
