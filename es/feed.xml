@@ -6,7 +6,17 @@
     <atom:link href="https://sportscontentplaybook.com/es/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Ideas, tendencias y análisis de contenido deportivo en redes sociales.</description>
     <language>es</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Ideas de Reels deportivos: monta un set navideño y graba seis piezas</title>
+      <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-one-christmas-set-six-reels.html</link>
+      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/sports-reels-ideas-one-christmas-set-six-reels.html</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 GMT</pubDate>
+      <dc:creator>Martí Ruiz</dc:creator>
+      <description>Un gran club europeo grabó tres Reels en un solo set navideño. El que más likes tuvo no tenía a ningún jugador. Aquí tienes el plan y seis piezas que puedes copiar.</description>
+      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-one-christmas-set-six-reels.jpg" length="63105" type="image/jpeg"/>
+      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-one-christmas-set-six-reels.jpg" medium="image" type="image/jpeg"/>
+    </item>
     <item>
       <title>Tendencias de redes sociales deportivas: los encabezados de vídeo en los canales de YouTube ya están aquí y el deporte apenas se ha dado cuenta</title>
       <link>https://sportscontentplaybook.com/es/blog/sports-social-media-trends-youtube-video-channel-header.html</link>
@@ -296,16 +306,6 @@
       <description>Un teaser sin balón alcanzó 10,9 millones de visualizaciones. Te contamos por qué funciona una noche temática y cómo puede montar una tu club con un partner.</description>
       <enclosure url="https://sportscontentplaybook.com/assets/blog/social-media-ideas-for-sports-teams-themed-night-world.jpg" length="348778" type="image/jpeg"/>
       <media:content url="https://sportscontentplaybook.com/assets/blog/social-media-ideas-for-sports-teams-themed-night-world.jpg" medium="image" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Ideas de contenido para redes sociales de fútbol: graba el vestuario, no solo el marcador</title>
-      <link>https://sportscontentplaybook.com/es/blog/football-social-media-content-ideas-locker-room-over-scoreboard.html</link>
-      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/football-social-media-content-ideas-locker-room-over-scoreboard.html</guid>
-      <pubDate>Thu, 19 Nov 2026 08:00:00 GMT</pubDate>
-      <dc:creator>Martí Ruiz</dc:creator>
-      <description>Tras una victoria por 7-0, el Reel que voló no fue el de los highlights, sino una despedida en el vestuario. Aquí tienes doce ideas para grabar a las personas, no solo los resultados.</description>
-      <enclosure url="https://sportscontentplaybook.com/assets/blog/football-social-media-content-ideas-locker-room-over-scoreboard.jpg" length="132976" type="image/jpeg"/>
-      <media:content url="https://sportscontentplaybook.com/assets/blog/football-social-media-content-ideas-locker-room-over-scoreboard.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>

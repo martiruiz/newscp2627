@@ -1,5 +1,99 @@
 [
   {
+    "id": 882,
+    "url": "https://www.socialmediatoday.com/news/including-links-in-linkedin-posts-limits-reach/886532/",
+    "source_name": "Social Media Today",
+    "platform": "linkedin",
+    "title": "Buffer study: LinkedIn posts with link previews get 28% fewer impressions",
+    "paragraphs": [
+      "Buffer compared 3.1 million LinkedIn posts containing a link with 3.1 million link-free posts from the same accounts. Posts showing a link preview card drew 28% fewer impressions and a 22% lower engagement rate. Pasting the URL as plain text without a preview did better, while placing the link in the first comment performed best of all the link-sharing options tested.",
+      "LinkedIn maintains it does not deliberately penalise links. Company executives say link posts underperform because they aim to push people off the platform rather than spark conversation in the feed, and engagement signals drive ranking. Their advice is that every post should stand on its own, with any link treated as a supplement rather than the main purpose.",
+      "For clubs, leagues and sports brands using LinkedIn for sponsorship, partnership and business storytelling, the takeaway is to lead with the insight itself: key figures from a partner activation, lessons from a commercial campaign or the story behind a hire. Write the value into the post, then drop the article, report or ticket link in the first comment, and compare results against your own link-preview posts."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-22T00:31:18+00:00",
+    "created_at": "2026-12-22T13:53:06.278803+00:00",
+    "edited_at": null,
+    "slug": "buffer-study-linkedin-posts-with-link-previews-get-28-fewer-882",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/uUN90vqXThcsZSgp-a_EZC2aDcHxXXdXGc_C-Cc78WU/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9saW5rX2FuYWx5c2lzX2xpbmtlZGluX2J1ZmZlci5wbmc=.webp",
+    "es": {
+      "title": "Estudio de Buffer: las publicaciones de LinkedIn con vista previa de enlace obtienen un 28% menos de impresiones",
+      "excerpt": "",
+      "body_html": "",
+      "meta_title": "",
+      "meta_description": "",
+      "cta_title": "",
+      "cta_text": "",
+      "image_alt": "",
+      "image_title": "",
+      "paragraphs": [
+        "Buffer comparó 3,1 millones de posts de LinkedIn que contenían un enlace con 3,1 millones de posts sin enlaces de las mismas cuentas. Los posts con tarjeta de vista previa del enlace lograron un 28% menos de impresiones y una tasa de engagement un 22% más baja. Pegar la URL como texto plano, sin vista previa, funcionó mejor, mientras que colocar el enlace en el primer comentario fue la opción que mejor rindió de todas las probadas para compartir enlaces.",
+        "LinkedIn sostiene que no penaliza los enlaces de forma deliberada. Sus directivos explican que los posts con enlace rinden menos porque buscan sacar a la gente de la plataforma en lugar de generar conversación en el feed, y que las señales de engagement determinan el posicionamiento. Su consejo es que cada post se sostenga por sí solo y que cualquier enlace se trate como un complemento y no como el objetivo principal.",
+        "Para los clubes, las ligas y las marcas deportivas que usan LinkedIn para patrocinios, alianzas y storytelling de negocio, la conclusión es empezar por la idea en sí: cifras clave de una activación con un socio, lecciones de una campaña comercial o la historia detrás de un fichaje. Incluye el valor en el propio post, deja el enlace al artículo, al informe o a las entradas en el primer comentario y compara los resultados con tus propios posts con vista previa de enlace."
+      ],
+      "takeaways": [],
+      "faq": [],
+      "source_changed": "2026-12-22T13:53:06.278803+00:00",
+      "model": "claude-sonnet-5-5",
+      "translated_at": "2026-12-22T15:57:17.434Z",
+      "tokens": {
+        "in": 1430,
+        "out": 639
+      }
+    }
+  },
+  {
+    "id": 884,
+    "url": "https://www.socialmediatoday.com/news/snap-inc-patents-ai-ads-featuring-users-likenesses/886522/",
+    "source_name": "Social Media Today",
+    "platform": "snapchat",
+    "title": "Snap patents AI-generated video ads that place users' own faces in promotions",
+    "paragraphs": [
+      "Snap Inc. has registered a patent for a system that generates short video ads, up to 10 seconds and possibly longer later, starring a version of the viewer's own face. It builds on Snapchat's My Selfie feature, whose terms already let Snap use faces in ads. Meta has tested similar ideas, but neither platform has rolled them out widely yet.",
+      "The move fits CEO Evan Spiegel's stated plan to shift toward generative advertising that starts from the user's interests rather than the advertiser. Snapchat is also introducing Camera Roll Understanding, which, with permission, scans users' photos and videos to personalise in-app experiences, including ads. Commentators note the approach may feel intrusive to many people.",
+      "For clubs, leagues and sponsors, this points to a future where fans could see themselves in a kit launch or matchday promo. It is worth watching for brand activations, but teams should weigh consent, trust and data sensitivity carefully. Opt-in, fan-driven formats such as AR lenses placing supporters in team gear remain a safer way to test personalised creative today."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-21T21:42:50+00:00",
+    "created_at": "2026-12-22T13:53:14.476701+00:00",
+    "edited_at": null,
+    "slug": "snap-patents-ai-generated-video-ads-that-place-users-own-faces-in-884",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/MIOdsZDbyRAQ2BO2WEPlMqZTHWD400xm3VFzLt_p0b8/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9zbmFwY2hhdF9hZF9wYXRlbnQucG5n.webp",
+    "es": {
+      "title": "Snap patenta anuncios en vídeo generados con IA que colocan la cara del propio usuario en las promociones",
+      "excerpt": "",
+      "body_html": "",
+      "meta_title": "",
+      "meta_description": "",
+      "cta_title": "",
+      "cta_text": "",
+      "image_alt": "",
+      "image_title": "",
+      "paragraphs": [
+        "Snap Inc. ha registrado una patente de un sistema que genera anuncios de vídeo cortos, de hasta 10 segundos y posiblemente más largos en el futuro, protagonizados por una versión de la propia cara del espectador. Se apoya en la función My Selfie de Snapchat, cuyas condiciones ya permiten a Snap usar caras en anuncios. Meta ha probado ideas similares, pero ninguna de las dos plataformas las ha lanzado todavía de forma amplia.",
+        "Este movimiento encaja con el plan declarado del CEO Evan Spiegel de avanzar hacia una publicidad generativa que parta de los intereses del usuario y no del anunciante. Snapchat también está introduciendo Camera Roll Understanding, que, con permiso, analiza las fotos y los vídeos de los usuarios para personalizar las experiencias dentro de la app, incluidos los anuncios. Los analistas señalan que este enfoque puede resultar invasivo para mucha gente.",
+        "Para clubes, ligas y patrocinadores, esto apunta a un futuro en el que los aficionados podrían verse a sí mismos en el lanzamiento de una equipación o en una promo del día de partido. Merece la pena seguirlo de cara a activaciones de marca, pero los equipos deben sopesar con cuidado el consentimiento, la confianza y la sensibilidad de los datos. Los formatos voluntarios e impulsados por los aficionados, como las lentes de AR que colocan a los seguidores con la ropa del equipo, siguen siendo hoy una forma más segura de probar creatividades personalizadas."
+      ],
+      "takeaways": [],
+      "faq": [],
+      "source_changed": "2026-12-22T13:53:14.476701+00:00",
+      "model": "claude-sonnet-5-5",
+      "translated_at": "2026-12-22T15:57:23.385Z",
+      "tokens": {
+        "in": 1433,
+        "out": 679
+      }
+    }
+  },
+  {
     "id": 871,
     "url": "https://www.sponconsports.com/p/how-arsenal-activated-meta-through-declan-rice-s-contract-extension",
     "source_name": "SponCon Sports",
@@ -1970,53 +2064,6 @@
     }
   },
   {
-    "id": 607,
-    "url": "https://socialgeekpro.beehiiv.com/p/meta-desmonta-facebook-app-a-app#3",
-    "source_name": "SocialGeek News",
-    "platform": "instagram",
-    "title": "Black Friday tactic: long Instagram Lives to hold the top of the Stories tray",
-    "paragraphs": [
-      "Fashion brand EME STUDIOS used a clever Instagram tactic during Black Friday. It started a live broadcast showing a countdown lasting several hours ahead of its discounts of up to 50%, with an early-access link to its website. Because Instagram Lives appear at the front of the Stories tray and stand out visually, the brand stayed in that prime spot for as long as the broadcast ran.",
-      "Sports teams can borrow this cheap, native approach for high-demand moments: ticket releases, new kit launches, merchandise drops, transfer-window deadlines or a countdown to kick-off. A long countdown live keeps the club at the front of fans' Stories and builds anticipation, while an early-access link can drive sales or sign-ups.",
-      "The newsletter notes the trick works only while few accounts use it, so timing matters. Clubs should save it for genuine big moments, pair it with a clear call to action and sponsor integration where relevant, and avoid overusing it so fans do not learn to ignore it."
-    ],
-    "relevant": true,
-    "published_at": "2026-12-03T12:12:00+00:00",
-    "created_at": "2026-12-04T09:38:55.341722+00:00",
-    "edited_at": null,
-    "slug": "black-friday-tactic-long-instagram-lives-to-hold-the-top-of-the-607",
-    "meta_title": null,
-    "meta_description": null,
-    "takeaways": [],
-    "faq": [],
-    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/manual-2026-12-02-4.jpg",
-    "es": {
-      "faq": [],
-      "model": "claude-sonnet-5-5",
-      "title": "Táctica de Black Friday: Lives largos en Instagram para mantener el primer puesto en la bandeja de Stories",
-      "tokens": {
-        "in": 1410,
-        "out": 609
-      },
-      "excerpt": "",
-      "cta_text": "",
-      "body_html": "",
-      "cta_title": "",
-      "image_alt": "",
-      "takeaways": [],
-      "meta_title": "",
-      "paragraphs": [
-        "La marca de moda EME STUDIOS utilizó una táctica muy ingeniosa en Instagram durante el Black Friday. Inició una emisión en directo con una cuenta atrás de varias horas antes de sus descuentos de hasta el 50 %, con un enlace de acceso anticipado a su web. Como los Lives de Instagram aparecen al principio de la bandeja de Stories y destacan visualmente, la marca se mantuvo en ese lugar privilegiado mientras duró la emisión.",
-        "Los equipos deportivos pueden adoptar este enfoque barato y nativo para momentos de mucha demanda: lanzamientos de entradas, presentaciones de nuevas equipaciones, lanzamientos de merchandising, cierres del mercado de fichajes o una cuenta atrás para el inicio del partido. Un live largo con cuenta atrás mantiene al club al principio de las Stories de los aficionados y genera expectación, mientras que un enlace de acceso anticipado puede impulsar las ventas o los registros.",
-        "La newsletter señala que el truco solo funciona mientras pocas cuentas lo utilicen, así que el momento es clave. Los clubes deberían reservarlo para grandes momentos de verdad, combinarlo con una llamada a la acción clara y con la integración de patrocinadores cuando proceda, y evitar abusar de él para que los aficionados no aprendan a ignorarlo."
-      ],
-      "image_title": "",
-      "translated_at": "2026-12-04T09:43:57.949Z",
-      "source_changed": "2026-12-04T09:38:55.341722+00:00",
-      "meta_description": ""
-    }
-  },
-  {
     "id": 606,
     "url": "https://socialgeekpro.beehiiv.com/p/meta-desmonta-facebook-app-a-app#2",
     "source_name": "SocialGeek News",
@@ -2107,6 +2154,53 @@
       "image_title": "",
       "translated_at": "2026-12-04T09:43:52.860Z",
       "source_changed": "2026-12-04T09:38:54.628871+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 607,
+    "url": "https://socialgeekpro.beehiiv.com/p/meta-desmonta-facebook-app-a-app#3",
+    "source_name": "SocialGeek News",
+    "platform": "instagram",
+    "title": "Black Friday tactic: long Instagram Lives to hold the top of the Stories tray",
+    "paragraphs": [
+      "Fashion brand EME STUDIOS used a clever Instagram tactic during Black Friday. It started a live broadcast showing a countdown lasting several hours ahead of its discounts of up to 50%, with an early-access link to its website. Because Instagram Lives appear at the front of the Stories tray and stand out visually, the brand stayed in that prime spot for as long as the broadcast ran.",
+      "Sports teams can borrow this cheap, native approach for high-demand moments: ticket releases, new kit launches, merchandise drops, transfer-window deadlines or a countdown to kick-off. A long countdown live keeps the club at the front of fans' Stories and builds anticipation, while an early-access link can drive sales or sign-ups.",
+      "The newsletter notes the trick works only while few accounts use it, so timing matters. Clubs should save it for genuine big moments, pair it with a clear call to action and sponsor integration where relevant, and avoid overusing it so fans do not learn to ignore it."
+    ],
+    "relevant": true,
+    "published_at": "2026-12-03T12:12:00+00:00",
+    "created_at": "2026-12-04T09:38:55.341722+00:00",
+    "edited_at": null,
+    "slug": "black-friday-tactic-long-instagram-lives-to-hold-the-top-of-the-607",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/manual-2026-12-02-4.jpg",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Táctica de Black Friday: Lives largos en Instagram para mantener el primer puesto en la bandeja de Stories",
+      "tokens": {
+        "in": 1410,
+        "out": 609
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "La marca de moda EME STUDIOS utilizó una táctica muy ingeniosa en Instagram durante el Black Friday. Inició una emisión en directo con una cuenta atrás de varias horas antes de sus descuentos de hasta el 50 %, con un enlace de acceso anticipado a su web. Como los Lives de Instagram aparecen al principio de la bandeja de Stories y destacan visualmente, la marca se mantuvo en ese lugar privilegiado mientras duró la emisión.",
+        "Los equipos deportivos pueden adoptar este enfoque barato y nativo para momentos de mucha demanda: lanzamientos de entradas, presentaciones de nuevas equipaciones, lanzamientos de merchandising, cierres del mercado de fichajes o una cuenta atrás para el inicio del partido. Un live largo con cuenta atrás mantiene al club al principio de las Stories de los aficionados y genera expectación, mientras que un enlace de acceso anticipado puede impulsar las ventas o los registros.",
+        "La newsletter señala que el truco solo funciona mientras pocas cuentas lo utilicen, así que el momento es clave. Los clubes deberían reservarlo para grandes momentos de verdad, combinarlo con una llamada a la acción clara y con la integración de patrocinadores cuando proceda, y evitar abusar de él para que los aficionados no aprendan a ignorarlo."
+      ],
+      "image_title": "",
+      "translated_at": "2026-12-04T09:43:57.949Z",
+      "source_changed": "2026-12-04T09:38:55.341722+00:00",
       "meta_description": ""
     }
   },
@@ -2908,53 +3002,6 @@
     }
   },
   {
-    "id": 441,
-    "url": "https://www.socialmediatoday.com/news/meta-launches-shopping-platform-in-brazil/875290/",
-    "source_name": "Social Media Today",
-    "platform": "facebook",
-    "title": "Meta tests Achados, a Brazil-only shopping app merging Facebook and Instagram listings",
-    "paragraphs": [
-      "Meta has launched Achados, an experimental marketplace app currently available only in Brazil and only on Android. It pulls product listings from Facebook Marketplace, Facebook Groups and items sellers have shared on Instagram into one feed of what people nearby are selling. The app adds price comparisons against similar products across Meta's apps, plus seller profiles, customer reviews and sales histories.",
-      "Achados is one of several experimental apps Meta has released this year, though most of its tests see limited use and mainly inform features in its core apps. The launch comes shortly after Meta extended its Creator Fast Track program to Brazilian creators, a sign the company sees growing opportunity in the country.",
-      "For clubs, leagues and athletes selling merchandise, the trend matters even outside Brazil. Meta is pushing to unify commerce across its platforms, so official stores should keep Instagram product posts and Facebook shop listings accurate and consistent. Brazilian clubs could monitor how their official kits and fan items appear next to unofficial sellers, using strong reviews and verified profiles to stand out and steer fans toward authentic products."
-    ],
-    "relevant": true,
-    "published_at": "2026-11-19T22:33:57+00:00",
-    "created_at": "2026-11-21T14:34:42.286836+00:00",
-    "edited_at": null,
-    "slug": "meta-tests-achados-a-brazil-only-shopping-app-merging-facebook-and-441",
-    "meta_title": null,
-    "meta_description": null,
-    "takeaways": [],
-    "faq": [],
-    "image_url": "https://imgproxy.divecdn.com/WGA3slNC-hI9T2zaCLOawvUfbWalFXTAxsYwIUuboOc/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hY2hhZG9zLnBuZw==.webp",
-    "es": {
-      "faq": [],
-      "model": "claude-sonnet-5-5",
-      "title": "Meta prueba Achados, una app de compras solo para Brasil que fusiona los anuncios de Facebook e Instagram",
-      "tokens": {
-        "in": 1452,
-        "out": 680
-      },
-      "excerpt": "",
-      "cta_text": "",
-      "body_html": "",
-      "cta_title": "",
-      "image_alt": "",
-      "takeaways": [],
-      "meta_title": "",
-      "paragraphs": [
-        "Meta ha lanzado Achados, una app de marketplace experimental disponible por ahora solo en Brasil y únicamente en Android. Reúne en un único feed los anuncios de Facebook Marketplace, de los Grupos de Facebook y de los artículos que los vendedores han compartido en Instagram, para mostrar lo que vende la gente cercana. La app añade comparaciones de precios con productos similares en las apps de Meta, además de perfiles de vendedor, reseñas de clientes e historiales de ventas.",
-        "Achados es una de las varias apps experimentales que Meta ha lanzado este año, aunque la mayoría de sus pruebas tienen un uso limitado y sirven sobre todo para dar forma a funciones de sus apps principales. El lanzamiento llega poco después de que Meta ampliara su programa Creator Fast Track a creadores brasileños, señal de que la compañía ve una oportunidad creciente en el país.",
-        "Para clubes, ligas y deportistas que venden merchandising, esta tendencia importa incluso fuera de Brasil. Meta está impulsando la unificación del comercio en todas sus plataformas, así que las tiendas oficiales deberían mantener precisas y coherentes tanto las publicaciones de producto en Instagram como los anuncios de sus tiendas en Facebook. Los clubes brasileños podrían vigilar cómo aparecen sus equipaciones oficiales y sus artículos para aficionados junto a vendedores no oficiales, y apoyarse en buenas reseñas y perfiles verificados para destacar y llevar a los aficionados hacia productos auténticos."
-      ],
-      "image_title": "",
-      "translated_at": "2026-11-21T16:13:35.508Z",
-      "source_changed": "2026-11-21T14:34:42.286836+00:00",
-      "meta_description": ""
-    }
-  },
-  {
     "id": 412,
     "url": "https://www.socialmediatoday.com/news/meta-launches-shopping-platform-achados-in-brazil/875290/",
     "source_name": "Social Media Today",
@@ -2998,6 +3045,53 @@
       "image_title": "",
       "translated_at": "2026-11-20T03:20:22.762Z",
       "source_changed": "2026-11-20T00:35:21.291885+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 441,
+    "url": "https://www.socialmediatoday.com/news/meta-launches-shopping-platform-in-brazil/875290/",
+    "source_name": "Social Media Today",
+    "platform": "facebook",
+    "title": "Meta tests Achados, a Brazil-only shopping app merging Facebook and Instagram listings",
+    "paragraphs": [
+      "Meta has launched Achados, an experimental marketplace app currently available only in Brazil and only on Android. It pulls product listings from Facebook Marketplace, Facebook Groups and items sellers have shared on Instagram into one feed of what people nearby are selling. The app adds price comparisons against similar products across Meta's apps, plus seller profiles, customer reviews and sales histories.",
+      "Achados is one of several experimental apps Meta has released this year, though most of its tests see limited use and mainly inform features in its core apps. The launch comes shortly after Meta extended its Creator Fast Track program to Brazilian creators, a sign the company sees growing opportunity in the country.",
+      "For clubs, leagues and athletes selling merchandise, the trend matters even outside Brazil. Meta is pushing to unify commerce across its platforms, so official stores should keep Instagram product posts and Facebook shop listings accurate and consistent. Brazilian clubs could monitor how their official kits and fan items appear next to unofficial sellers, using strong reviews and verified profiles to stand out and steer fans toward authentic products."
+    ],
+    "relevant": true,
+    "published_at": "2026-11-19T22:33:57+00:00",
+    "created_at": "2026-11-21T14:34:42.286836+00:00",
+    "edited_at": null,
+    "slug": "meta-tests-achados-a-brazil-only-shopping-app-merging-facebook-and-441",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/WGA3slNC-hI9T2zaCLOawvUfbWalFXTAxsYwIUuboOc/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hY2hhZG9zLnBuZw==.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
+      "title": "Meta prueba Achados, una app de compras solo para Brasil que fusiona los anuncios de Facebook e Instagram",
+      "tokens": {
+        "in": 1452,
+        "out": 680
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "Meta ha lanzado Achados, una app de marketplace experimental disponible por ahora solo en Brasil y únicamente en Android. Reúne en un único feed los anuncios de Facebook Marketplace, de los Grupos de Facebook y de los artículos que los vendedores han compartido en Instagram, para mostrar lo que vende la gente cercana. La app añade comparaciones de precios con productos similares en las apps de Meta, además de perfiles de vendedor, reseñas de clientes e historiales de ventas.",
+        "Achados es una de las varias apps experimentales que Meta ha lanzado este año, aunque la mayoría de sus pruebas tienen un uso limitado y sirven sobre todo para dar forma a funciones de sus apps principales. El lanzamiento llega poco después de que Meta ampliara su programa Creator Fast Track a creadores brasileños, señal de que la compañía ve una oportunidad creciente en el país.",
+        "Para clubes, ligas y deportistas que venden merchandising, esta tendencia importa incluso fuera de Brasil. Meta está impulsando la unificación del comercio en todas sus plataformas, así que las tiendas oficiales deberían mantener precisas y coherentes tanto las publicaciones de producto en Instagram como los anuncios de sus tiendas en Facebook. Los clubes brasileños podrían vigilar cómo aparecen sus equipaciones oficiales y sus artículos para aficionados junto a vendedores no oficiales, y apoyarse en buenas reseñas y perfiles verificados para destacar y llevar a los aficionados hacia productos auténticos."
+      ],
+      "image_title": "",
+      "translated_at": "2026-11-21T16:13:35.508Z",
+      "source_changed": "2026-11-21T14:34:42.286836+00:00",
       "meta_description": ""
     }
   },
@@ -3096,33 +3190,33 @@
     }
   },
   {
-    "id": 400,
-    "url": "https://socialgeekpro.beehiiv.com/p/ya-tenemos-gta-vi#3",
+    "id": 399,
+    "url": "https://socialgeekpro.beehiiv.com/p/ya-tenemos-gta-vi#2",
     "source_name": "SocialGeek News",
-    "platform": "youtube",
-    "title": "YouTube public view counts now estimate people watching together on TV",
+    "platform": "other",
+    "title": "Twitch brings back Hosting and tests shoppable ads at TwitchCon",
     "paragraphs": [
-      "YouTube's public counters now include an estimate of people watching a video together on a TV screen, covering long-form videos, Shorts and live streams. Previously accumulated totals are not being recalculated, and creator payouts are unchanged by the update.",
-      "Sports content is often watched in groups, from highlights on the living-room TV to live shows and watch-alongs, so clubs and leagues may see visible view numbers rise on connected-TV content. Social teams should note the change date when comparing performance over time and when reporting reach to sponsors, since older figures will not be adjusted.",
-      "It also strengthens the case for producing TV-friendly formats: longer match recaps, documentaries and live pre-match shows designed for shared viewing can now better reflect their real audience in public metrics."
+      "At TwitchCon, Twitch announced that Hosting is returning, with tests starting at the end of the year: an offline channel can show another live stream with shared chat, and 'Host Trains' rotate audiences across chosen channels. Streamers will also be able to invite up to seven viewers into Luna games using their phones as controllers, and a new apprentice moderator role can time out users but not ban them.",
+      "On the business side, shoppable ads are in desktop beta for US and Canadian advertisers, letting viewers add products to a cart mid-stream. A skippable ad format enters open beta in December, with international shopping planned for early 2027. Twitch says creators landing sponsorships have quadrupled in a year, while total payouts have doubled.",
+      "For esports teams, clubs and athletes who stream, Hosting and Host Trains are a simple way to share audiences with partner creators or squad members. Sports brands can treat live streams as both a showcase and a store, and sponsorships with gaming streamers look increasingly attractive as live viewing grows."
     ],
     "relevant": true,
     "published_at": "2026-11-19T12:13:00+00:00",
-    "created_at": "2026-11-19T15:40:23.40064+00:00",
+    "created_at": "2026-11-19T15:40:23.071854+00:00",
     "edited_at": null,
-    "slug": "youtube-public-view-counts-now-estimate-people-watching-together-on-tv-400",
+    "slug": "twitch-brings-back-hosting-and-tests-shoppable-ads-at-twitchcon-399",
     "meta_title": null,
     "meta_description": null,
     "takeaways": [],
     "faq": [],
-    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/eae8d166eeaa528b-16x9.jpg",
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/a0ddc3d2de3394f6-16x9.jpg",
     "es": {
       "faq": [],
       "model": "claude-sonnet-5-5",
-      "title": "Los contadores públicos de visualizaciones de YouTube ya estiman a las personas que ven contenido juntas en la tele",
+      "title": "Twitch recupera el Hosting y prueba anuncios con compra integrada en la TwitchCon",
       "tokens": {
-        "in": 1319,
-        "out": 503
+        "in": 1417,
+        "out": 622
       },
       "excerpt": "",
       "cta_text": "",
@@ -3132,13 +3226,13 @@
       "takeaways": [],
       "meta_title": "",
       "paragraphs": [
-        "Los contadores públicos de YouTube ahora incluyen una estimación de las personas que ven un vídeo juntas en una pantalla de televisión, tanto en vídeos de formato largo como en Shorts y directos. Los totales acumulados hasta ahora no se recalculan y los pagos a los creadores no cambian con esta actualización.",
-        "El contenido deportivo se suele ver en grupo, desde los resúmenes en la tele del salón hasta los programas en directo y los watch-alongs, así que clubes y ligas podrían ver subir las cifras visibles de visualizaciones en el contenido de la tele conectada. Los equipos de redes sociales deberían anotar la fecha del cambio al comparar el rendimiento a lo largo del tiempo y al informar del reach a los patrocinadores, ya que las cifras anteriores no se ajustarán.",
-        "También refuerza el argumento para producir formatos pensados para la tele: resúmenes de partidos más largos, documentales y programas previos en directo diseñados para verse en compañía ahora pueden reflejar mejor su audiencia real en las métricas públicas."
+        "En la TwitchCon, Twitch anunció que vuelve el Hosting, con pruebas que empezarán a finales de año: un canal offline podrá mostrar otro directo con chat compartido, y los «Host Trains» rotarán audiencias entre canales elegidos. Los streamers también podrán invitar hasta a siete espectadores a partidas de Luna usando sus móviles como mandos, y un nuevo rol de moderador aprendiz podrá aplicar suspensiones temporales a usuarios, pero no banearlos.",
+        "En el plano comercial, los anuncios con compra integrada están en beta para escritorio para anunciantes de Estados Unidos y Canadá, y permiten a los espectadores añadir productos a un carrito durante el directo. Un formato de anuncio que se puede saltar entra en beta abierta en diciembre, y las compras internacionales están previstas para principios de 2027. Twitch asegura que los creadores que consiguen patrocinios se han cuadruplicado en un año, mientras que los pagos totales se han duplicado.",
+        "Para los equipos de esports, los clubes y los deportistas que hacen streaming, el Hosting y los Host Trains son una forma sencilla de compartir audiencia con creadores aliados o miembros del equipo. Las marcas deportivas pueden tratar los directos como escaparate y tienda a la vez, y los patrocinios con streamers de gaming resultan cada vez más atractivos a medida que crece el consumo en directo."
       ],
       "image_title": "",
-      "translated_at": "2026-11-19T17:27:22.760Z",
-      "source_changed": "2026-11-19T15:40:23.40064+00:00",
+      "translated_at": "2026-11-19T17:27:12.035Z",
+      "source_changed": "2026-11-19T15:40:23.071854+00:00",
       "meta_description": ""
     }
   },
@@ -3190,33 +3284,33 @@
     }
   },
   {
-    "id": 399,
-    "url": "https://socialgeekpro.beehiiv.com/p/ya-tenemos-gta-vi#2",
+    "id": 400,
+    "url": "https://socialgeekpro.beehiiv.com/p/ya-tenemos-gta-vi#3",
     "source_name": "SocialGeek News",
-    "platform": "other",
-    "title": "Twitch brings back Hosting and tests shoppable ads at TwitchCon",
+    "platform": "youtube",
+    "title": "YouTube public view counts now estimate people watching together on TV",
     "paragraphs": [
-      "At TwitchCon, Twitch announced that Hosting is returning, with tests starting at the end of the year: an offline channel can show another live stream with shared chat, and 'Host Trains' rotate audiences across chosen channels. Streamers will also be able to invite up to seven viewers into Luna games using their phones as controllers, and a new apprentice moderator role can time out users but not ban them.",
-      "On the business side, shoppable ads are in desktop beta for US and Canadian advertisers, letting viewers add products to a cart mid-stream. A skippable ad format enters open beta in December, with international shopping planned for early 2027. Twitch says creators landing sponsorships have quadrupled in a year, while total payouts have doubled.",
-      "For esports teams, clubs and athletes who stream, Hosting and Host Trains are a simple way to share audiences with partner creators or squad members. Sports brands can treat live streams as both a showcase and a store, and sponsorships with gaming streamers look increasingly attractive as live viewing grows."
+      "YouTube's public counters now include an estimate of people watching a video together on a TV screen, covering long-form videos, Shorts and live streams. Previously accumulated totals are not being recalculated, and creator payouts are unchanged by the update.",
+      "Sports content is often watched in groups, from highlights on the living-room TV to live shows and watch-alongs, so clubs and leagues may see visible view numbers rise on connected-TV content. Social teams should note the change date when comparing performance over time and when reporting reach to sponsors, since older figures will not be adjusted.",
+      "It also strengthens the case for producing TV-friendly formats: longer match recaps, documentaries and live pre-match shows designed for shared viewing can now better reflect their real audience in public metrics."
     ],
     "relevant": true,
     "published_at": "2026-11-19T12:13:00+00:00",
-    "created_at": "2026-11-19T15:40:23.071854+00:00",
+    "created_at": "2026-11-19T15:40:23.40064+00:00",
     "edited_at": null,
-    "slug": "twitch-brings-back-hosting-and-tests-shoppable-ads-at-twitchcon-399",
+    "slug": "youtube-public-view-counts-now-estimate-people-watching-together-on-tv-400",
     "meta_title": null,
     "meta_description": null,
     "takeaways": [],
     "faq": [],
-    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/a0ddc3d2de3394f6-16x9.jpg",
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/eae8d166eeaa528b-16x9.jpg",
     "es": {
       "faq": [],
       "model": "claude-sonnet-5-5",
-      "title": "Twitch recupera el Hosting y prueba anuncios con compra integrada en la TwitchCon",
+      "title": "Los contadores públicos de visualizaciones de YouTube ya estiman a las personas que ven contenido juntas en la tele",
       "tokens": {
-        "in": 1417,
-        "out": 622
+        "in": 1319,
+        "out": 503
       },
       "excerpt": "",
       "cta_text": "",
@@ -3226,13 +3320,13 @@
       "takeaways": [],
       "meta_title": "",
       "paragraphs": [
-        "En la TwitchCon, Twitch anunció que vuelve el Hosting, con pruebas que empezarán a finales de año: un canal offline podrá mostrar otro directo con chat compartido, y los «Host Trains» rotarán audiencias entre canales elegidos. Los streamers también podrán invitar hasta a siete espectadores a partidas de Luna usando sus móviles como mandos, y un nuevo rol de moderador aprendiz podrá aplicar suspensiones temporales a usuarios, pero no banearlos.",
-        "En el plano comercial, los anuncios con compra integrada están en beta para escritorio para anunciantes de Estados Unidos y Canadá, y permiten a los espectadores añadir productos a un carrito durante el directo. Un formato de anuncio que se puede saltar entra en beta abierta en diciembre, y las compras internacionales están previstas para principios de 2027. Twitch asegura que los creadores que consiguen patrocinios se han cuadruplicado en un año, mientras que los pagos totales se han duplicado.",
-        "Para los equipos de esports, los clubes y los deportistas que hacen streaming, el Hosting y los Host Trains son una forma sencilla de compartir audiencia con creadores aliados o miembros del equipo. Las marcas deportivas pueden tratar los directos como escaparate y tienda a la vez, y los patrocinios con streamers de gaming resultan cada vez más atractivos a medida que crece el consumo en directo."
+        "Los contadores públicos de YouTube ahora incluyen una estimación de las personas que ven un vídeo juntas en una pantalla de televisión, tanto en vídeos de formato largo como en Shorts y directos. Los totales acumulados hasta ahora no se recalculan y los pagos a los creadores no cambian con esta actualización.",
+        "El contenido deportivo se suele ver en grupo, desde los resúmenes en la tele del salón hasta los programas en directo y los watch-alongs, así que clubes y ligas podrían ver subir las cifras visibles de visualizaciones en el contenido de la tele conectada. Los equipos de redes sociales deberían anotar la fecha del cambio al comparar el rendimiento a lo largo del tiempo y al informar del reach a los patrocinadores, ya que las cifras anteriores no se ajustarán.",
+        "También refuerza el argumento para producir formatos pensados para la tele: resúmenes de partidos más largos, documentales y programas previos en directo diseñados para verse en compañía ahora pueden reflejar mejor su audiencia real en las métricas públicas."
       ],
       "image_title": "",
-      "translated_at": "2026-11-19T17:27:12.035Z",
-      "source_changed": "2026-11-19T15:40:23.071854+00:00",
+      "translated_at": "2026-11-19T17:27:22.760Z",
+      "source_changed": "2026-11-19T15:40:23.40064+00:00",
       "meta_description": ""
     }
   },
@@ -4457,32 +4551,32 @@
     }
   },
   {
-    "id": 211,
-    "url": "https://socialgeekpro.beehiiv.com/p/instagram-va-a-por-youtube#3",
+    "id": 210,
+    "url": "https://socialgeekpro.beehiiv.com/p/instagram-va-a-por-youtube#2",
     "source_name": "SocialGeek News",
     "platform": "youtube",
-    "title": "Study finds citing sources in YouTube descriptions boosts trust and sharing",
+    "title": "YouTube tests lowering creator payout threshold from 100 to 20 dollars",
     "paragraphs": [
-      "A new study shows that YouTube creators who list their sources in video descriptions earn more viewer trust and make audiences more willing to share their content. It also found that adopting newsroom habits, such as citing, adding context and correcting errors, improves how trustworthy news videos are perceived, a lesson that extends beyond journalists to brands and creators.",
-      "Sports channels publishing explainers, tactical analysis, stats breakdowns or transfer and injury updates can apply this directly. Linking official data providers, league statements or original interviews in descriptions helps clubs and athletes stand out from rumor accounts, protect credibility and potentially increase shares among fans who want reliable information."
+      "YouTube is testing a reduction of the minimum earnings creators must reach before getting paid, cutting it from 100 to 20 dollars. The change would help smaller channels that currently wait months to hit the threshold and receive any income, and is read as an effort to attract and keep emerging creators as Instagram moves into long-form video.",
+      "For sports organizations, faster payouts could encourage more niche fan creators, ex-players and grassroots channels to professionalize. That widens the pool of smaller, highly engaged creators that clubs and sponsors can partner with for targeted campaigns, such as academy content, women's teams coverage or local fan-led shows, often at lower cost than big names."
     ],
     "relevant": true,
     "published_at": "2026-11-05T12:13:00+00:00",
-    "created_at": "2026-11-05T14:33:06.48491+00:00",
+    "created_at": "2026-11-05T14:33:06.074643+00:00",
     "edited_at": null,
-    "slug": "study-finds-citing-sources-in-youtube-descriptions-boosts-trust-and-211",
+    "slug": "youtube-tests-lowering-creator-payout-threshold-from-100-to-20-dollars-210",
     "meta_title": null,
     "meta_description": null,
     "takeaways": [],
     "faq": [],
-    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/f972c0f35f28857c-16x9.jpg",
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/f9e88369fdeb6c17-16x9.jpg",
     "es": {
       "faq": [],
       "model": "claude-sonnet-5-5",
-      "title": "Un estudio revela que citar las fuentes en las descripciones de YouTube aumenta la confianza y las veces que se comparte",
+      "title": "YouTube prueba a reducir el umbral de pago para creadores de 100 a 20 dólares",
       "tokens": {
-        "in": 1297,
-        "out": 483
+        "in": 1301,
+        "out": 458
       },
       "excerpt": "",
       "cta_text": "",
@@ -4492,12 +4586,12 @@
       "takeaways": [],
       "meta_title": "",
       "paragraphs": [
-        "Un nuevo estudio demuestra que los creadores de YouTube que enumeran sus fuentes en las descripciones de los vídeos ganan más confianza entre los espectadores y logran que las audiencias estén más dispuestas a compartir su contenido. También concluye que adoptar hábitos propios de una redacción, como citar, aportar contexto y corregir errores, mejora la percepción de fiabilidad de los vídeos de noticias, una lección que va más allá de los periodistas y que sirve también para marcas y creadores.",
-        "Los canales deportivos que publican explicativos, análisis tácticos, desgloses de estadísticas o novedades sobre fichajes y lesiones pueden aplicarlo directamente. Enlazar en las descripciones a proveedores oficiales de datos, comunicados de las ligas o entrevistas originales ayuda a clubes y deportistas a diferenciarse de las cuentas de rumores, a proteger su credibilidad y, potencialmente, a lograr que compartan más los aficionados que buscan información fiable."
+        "YouTube está probando una reducción de los ingresos mínimos que los creadores deben alcanzar antes de cobrar, rebajándolos de 100 a 20 dólares. El cambio ayudaría a los canales más pequeños, que actualmente esperan meses hasta alcanzar el umbral y recibir algún ingreso, y se interpreta como un esfuerzo por atraer y retener a creadores emergentes mientras Instagram avanza hacia el vídeo de formato largo.",
+        "Para las organizaciones deportivas, unos pagos más rápidos podrían animar a más creadores de nicho, ex jugadores y canales de base a profesionalizarse. Eso amplía el grupo de creadores más pequeños y con mucho engagement con los que los clubes y los patrocinadores pueden colaborar en campañas segmentadas, como contenido de cantera, cobertura de equipos femeninos o programas locales dirigidos por aficionados, a menudo a un coste menor que el de los grandes nombres."
       ],
       "image_title": "",
-      "translated_at": "2026-11-05T15:30:15.920Z",
-      "source_changed": "2026-11-05T14:33:06.48491+00:00",
+      "translated_at": "2026-11-05T15:30:20.586Z",
+      "source_changed": "2026-11-05T14:33:06.074643+00:00",
       "meta_description": ""
     }
   },
@@ -4549,32 +4643,32 @@
     }
   },
   {
-    "id": 210,
-    "url": "https://socialgeekpro.beehiiv.com/p/instagram-va-a-por-youtube#2",
+    "id": 211,
+    "url": "https://socialgeekpro.beehiiv.com/p/instagram-va-a-por-youtube#3",
     "source_name": "SocialGeek News",
     "platform": "youtube",
-    "title": "YouTube tests lowering creator payout threshold from 100 to 20 dollars",
+    "title": "Study finds citing sources in YouTube descriptions boosts trust and sharing",
     "paragraphs": [
-      "YouTube is testing a reduction of the minimum earnings creators must reach before getting paid, cutting it from 100 to 20 dollars. The change would help smaller channels that currently wait months to hit the threshold and receive any income, and is read as an effort to attract and keep emerging creators as Instagram moves into long-form video.",
-      "For sports organizations, faster payouts could encourage more niche fan creators, ex-players and grassroots channels to professionalize. That widens the pool of smaller, highly engaged creators that clubs and sponsors can partner with for targeted campaigns, such as academy content, women's teams coverage or local fan-led shows, often at lower cost than big names."
+      "A new study shows that YouTube creators who list their sources in video descriptions earn more viewer trust and make audiences more willing to share their content. It also found that adopting newsroom habits, such as citing, adding context and correcting errors, improves how trustworthy news videos are perceived, a lesson that extends beyond journalists to brands and creators.",
+      "Sports channels publishing explainers, tactical analysis, stats breakdowns or transfer and injury updates can apply this directly. Linking official data providers, league statements or original interviews in descriptions helps clubs and athletes stand out from rumor accounts, protect credibility and potentially increase shares among fans who want reliable information."
     ],
     "relevant": true,
     "published_at": "2026-11-05T12:13:00+00:00",
-    "created_at": "2026-11-05T14:33:06.074643+00:00",
+    "created_at": "2026-11-05T14:33:06.48491+00:00",
     "edited_at": null,
-    "slug": "youtube-tests-lowering-creator-payout-threshold-from-100-to-20-dollars-210",
+    "slug": "study-finds-citing-sources-in-youtube-descriptions-boosts-trust-and-211",
     "meta_title": null,
     "meta_description": null,
     "takeaways": [],
     "faq": [],
-    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/f9e88369fdeb6c17-16x9.jpg",
+    "image_url": "https://ujrofkxlb0mdyyqf.public.blob.vercel-storage.com/img/f972c0f35f28857c-16x9.jpg",
     "es": {
       "faq": [],
       "model": "claude-sonnet-5-5",
-      "title": "YouTube prueba a reducir el umbral de pago para creadores de 100 a 20 dólares",
+      "title": "Un estudio revela que citar las fuentes en las descripciones de YouTube aumenta la confianza y las veces que se comparte",
       "tokens": {
-        "in": 1301,
-        "out": 458
+        "in": 1297,
+        "out": 483
       },
       "excerpt": "",
       "cta_text": "",
@@ -4584,12 +4678,12 @@
       "takeaways": [],
       "meta_title": "",
       "paragraphs": [
-        "YouTube está probando una reducción de los ingresos mínimos que los creadores deben alcanzar antes de cobrar, rebajándolos de 100 a 20 dólares. El cambio ayudaría a los canales más pequeños, que actualmente esperan meses hasta alcanzar el umbral y recibir algún ingreso, y se interpreta como un esfuerzo por atraer y retener a creadores emergentes mientras Instagram avanza hacia el vídeo de formato largo.",
-        "Para las organizaciones deportivas, unos pagos más rápidos podrían animar a más creadores de nicho, ex jugadores y canales de base a profesionalizarse. Eso amplía el grupo de creadores más pequeños y con mucho engagement con los que los clubes y los patrocinadores pueden colaborar en campañas segmentadas, como contenido de cantera, cobertura de equipos femeninos o programas locales dirigidos por aficionados, a menudo a un coste menor que el de los grandes nombres."
+        "Un nuevo estudio demuestra que los creadores de YouTube que enumeran sus fuentes en las descripciones de los vídeos ganan más confianza entre los espectadores y logran que las audiencias estén más dispuestas a compartir su contenido. También concluye que adoptar hábitos propios de una redacción, como citar, aportar contexto y corregir errores, mejora la percepción de fiabilidad de los vídeos de noticias, una lección que va más allá de los periodistas y que sirve también para marcas y creadores.",
+        "Los canales deportivos que publican explicativos, análisis tácticos, desgloses de estadísticas o novedades sobre fichajes y lesiones pueden aplicarlo directamente. Enlazar en las descripciones a proveedores oficiales de datos, comunicados de las ligas o entrevistas originales ayuda a clubes y deportistas a diferenciarse de las cuentas de rumores, a proteger su credibilidad y, potencialmente, a lograr que compartan más los aficionados que buscan información fiable."
       ],
       "image_title": "",
-      "translated_at": "2026-11-05T15:30:20.586Z",
-      "source_changed": "2026-11-05T14:33:06.074643+00:00",
+      "translated_at": "2026-11-05T15:30:15.920Z",
+      "source_changed": "2026-11-05T14:33:06.48491+00:00",
       "meta_description": ""
     }
   },
@@ -6286,53 +6380,6 @@
     }
   },
   {
-    "id": 17,
-    "url": "https://www.socialmediatoday.com/news/tiktok-us-shares-second-quarter-account-enforcement-data/833907/",
-    "source_name": "Social Media Today",
-    "platform": "tiktok",
-    "title": "TikTok US removes over 14 million fake accounts in second-quarter enforcement report",
-    "paragraphs": [
-      "TikTok has released account enforcement data for its US operation covering the second quarter. The platform says it removed more than 14 million fake accounts during the period. It also says it blocked close to 65 million spam accounts before they could be created, stopping them at the sign-up stage.",
-      "For sports social teams, large fake-account purges can cause sudden dips in follower counts and engagement figures. Clubs, leagues and athletes should expect occasional drops and avoid treating them as a loss of real fans. Benchmarking against engaged metrics such as watch time, shares and comments gives a more reliable picture than raw follower totals.",
-      "The data is also useful when talking to sponsors. Partners want to know their activations reach genuine audiences, and platform-level cleanups support that case. Teams can audit their own comment sections and follower bases for bot activity, report spam that targets fan content, and show partners verified audience insights rather than headline follower numbers."
-    ],
-    "relevant": true,
-    "published_at": "2026-10-25T22:13:46+00:00",
-    "created_at": "2026-10-26T22:03:14.65779+00:00",
-    "edited_at": null,
-    "slug": "tiktok-us-removes-over-14-million-fake-accounts-in-second-quarter-17",
-    "meta_title": null,
-    "meta_description": null,
-    "takeaways": [],
-    "faq": [],
-    "image_url": "https://imgproxy.divecdn.com/12K6ogX9lcgDYYC0J9LHBG_Vz43JSghdwOStO8_Cc34/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aWt0b2tfdXNkc2p2LnBuZw==.webp",
-    "es": {
-      "faq": [],
-      "model": "claude-haiku-5-5",
-      "title": "TikTok EE. UU. elimina más de 14 millones de cuentas falsas en su informe de moderación del segundo trimestre",
-      "tokens": {
-        "in": 1327,
-        "out": 623
-      },
-      "excerpt": "",
-      "cta_text": "",
-      "body_html": "",
-      "cta_title": "",
-      "image_alt": "",
-      "takeaways": [],
-      "meta_title": "",
-      "paragraphs": [
-        "TikTok ha publicado los datos de moderación de cuentas de su operación en EE. UU. correspondientes al segundo trimestre. La plataforma afirma que eliminó más de 14 millones de cuentas falsas durante el periodo. También asegura que bloqueó cerca de 65 millones de cuentas de spam antes de que pudieran crearse, frenándolas en la fase de registro.",
-        "Para los equipos de redes sociales del deporte, las grandes depuraciones de cuentas falsas pueden provocar caídas repentinas en el número de seguidores y en las cifras de interacción. Clubes, ligas y atletas deben esperar bajadas puntuales y evitar interpretarlas como una pérdida de aficionados reales. Comparar los datos con métricas de interacción real, como el tiempo de visualización, las veces compartido y los comentarios, ofrece una imagen más fiable que el total bruto de seguidores.",
-        "Estos datos también son útiles en las conversaciones con patrocinadores. Los socios quieren saber que sus activaciones llegan a audiencias genuinas, y las limpiezas a nivel de plataforma respaldan ese argumento. Los equipos pueden auditar sus propias secciones de comentarios y bases de seguidores en busca de actividad de bots, denunciar el spam que apunta al contenido de los aficionados y mostrar a los socios datos verificados de la audiencia en lugar de cifras totales de seguidores."
-      ],
-      "image_title": "",
-      "translated_at": "2026-10-26T22:11:27.862Z",
-      "source_changed": "2026-10-26T22:03:14.65779+00:00",
-      "meta_description": ""
-    }
-  },
-  {
     "id": 39,
     "url": "https://www.socialmediatoday.com/news/tiktok-us-shares-q2-account-enforcement-data/833907/",
     "source_name": "Social Media Today",
@@ -6376,6 +6423,53 @@
       "image_title": "",
       "translated_at": "2026-10-27T13:15:03.983Z",
       "source_changed": "2026-10-27T12:04:45.467727+00:00",
+      "meta_description": ""
+    }
+  },
+  {
+    "id": 17,
+    "url": "https://www.socialmediatoday.com/news/tiktok-us-shares-second-quarter-account-enforcement-data/833907/",
+    "source_name": "Social Media Today",
+    "platform": "tiktok",
+    "title": "TikTok US removes over 14 million fake accounts in second-quarter enforcement report",
+    "paragraphs": [
+      "TikTok has released account enforcement data for its US operation covering the second quarter. The platform says it removed more than 14 million fake accounts during the period. It also says it blocked close to 65 million spam accounts before they could be created, stopping them at the sign-up stage.",
+      "For sports social teams, large fake-account purges can cause sudden dips in follower counts and engagement figures. Clubs, leagues and athletes should expect occasional drops and avoid treating them as a loss of real fans. Benchmarking against engaged metrics such as watch time, shares and comments gives a more reliable picture than raw follower totals.",
+      "The data is also useful when talking to sponsors. Partners want to know their activations reach genuine audiences, and platform-level cleanups support that case. Teams can audit their own comment sections and follower bases for bot activity, report spam that targets fan content, and show partners verified audience insights rather than headline follower numbers."
+    ],
+    "relevant": true,
+    "published_at": "2026-10-25T22:13:46+00:00",
+    "created_at": "2026-10-26T22:03:14.65779+00:00",
+    "edited_at": null,
+    "slug": "tiktok-us-removes-over-14-million-fake-accounts-in-second-quarter-17",
+    "meta_title": null,
+    "meta_description": null,
+    "takeaways": [],
+    "faq": [],
+    "image_url": "https://imgproxy.divecdn.com/12K6ogX9lcgDYYC0J9LHBG_Vz43JSghdwOStO8_Cc34/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aWt0b2tfdXNkc2p2LnBuZw==.webp",
+    "es": {
+      "faq": [],
+      "model": "claude-haiku-5-5",
+      "title": "TikTok EE. UU. elimina más de 14 millones de cuentas falsas en su informe de moderación del segundo trimestre",
+      "tokens": {
+        "in": 1327,
+        "out": 623
+      },
+      "excerpt": "",
+      "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
+      "image_alt": "",
+      "takeaways": [],
+      "meta_title": "",
+      "paragraphs": [
+        "TikTok ha publicado los datos de moderación de cuentas de su operación en EE. UU. correspondientes al segundo trimestre. La plataforma afirma que eliminó más de 14 millones de cuentas falsas durante el periodo. También asegura que bloqueó cerca de 65 millones de cuentas de spam antes de que pudieran crearse, frenándolas en la fase de registro.",
+        "Para los equipos de redes sociales del deporte, las grandes depuraciones de cuentas falsas pueden provocar caídas repentinas en el número de seguidores y en las cifras de interacción. Clubes, ligas y atletas deben esperar bajadas puntuales y evitar interpretarlas como una pérdida de aficionados reales. Comparar los datos con métricas de interacción real, como el tiempo de visualización, las veces compartido y los comentarios, ofrece una imagen más fiable que el total bruto de seguidores.",
+        "Estos datos también son útiles en las conversaciones con patrocinadores. Los socios quieren saber que sus activaciones llegan a audiencias genuinas, y las limpiezas a nivel de plataforma respaldan ese argumento. Los equipos pueden auditar sus propias secciones de comentarios y bases de seguidores en busca de actividad de bots, denunciar el spam que apunta al contenido de los aficionados y mostrar a los socios datos verificados de la audiencia en lugar de cifras totales de seguidores."
+      ],
+      "image_title": "",
+      "translated_at": "2026-10-26T22:11:27.862Z",
+      "source_changed": "2026-10-26T22:03:14.65779+00:00",
       "meta_description": ""
     }
   },

@@ -1,20 +1,74 @@
 [
   {
+    "account": "bobdoessports",
+    "account_platform": "youtube",
+    "views": 712990,
+    "cover_url": "https://i.ytimg.com/vi/h_N4x6JIhu8/hqdefault.jpg"
+  },
+  {
+    "account": "insaneshayne",
+    "account_platform": "tiktok",
+    "views": 115400,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/774/774398.jpg?v=mxy4butv"
+  },
+  {
     "account": "acbcom",
     "account_platform": "instagram",
-    "views": 32908,
+    "views": 45187,
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/750/750205.jpg?v=mxpiztfa"
   },
   {
-    "account": "sunderlandafc",
+    "account": "detroitpistons",
     "account_platform": "instagram",
-    "views": 28483,
-    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/748/748531.jpg?v=mxot8x5g"
+    "views": 23849,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/772/772468.jpg?v=mxwo6cb6"
   },
   {
     "account": "spurs",
     "account_platform": "instagram",
     "views": 16332,
     "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/750/750818.jpg?v=mxpiz0le"
+  },
+  {
+    "account": "timberwolves",
+    "account_platform": "tiktok",
+    "views": 8596,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/774/774562.jpg?v=mxy4boj8"
+  },
+  {
+    "account": "chicagobulls",
+    "account_platform": "tiktok",
+    "views": 6392,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/774/774536.jpg?v=mxy4bnk5"
+  },
+  {
+    "account": "rockies",
+    "account_platform": "instagram",
+    "views": 6173,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/776/776736.jpg?v=mxynfrxt"
+  },
+  {
+    "account": "raptors",
+    "account_platform": "tiktok",
+    "views": 4556,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/769/769774.jpg?v=mxv8p2ce"
+  },
+  {
+    "account": "motorlublin",
+    "account_platform": "instagram",
+    "views": 2874,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/772/772590.jpg?v=mxwo670n"
+  },
+  {
+    "account": "atptour",
+    "account_platform": "tiktok",
+    "views": 2168,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/774/774625.jpg?v=mxy4bm7d"
+  },
+  {
+    "account": "paigeannnewton",
+    "account_platform": "tiktok",
+    "views": 268,
+    "cover_url": "https://wppdbomtiliutpxsimtp.supabase.co/storage/v1/object/public/covers/774/774386.jpg?v=mxy4bvcn"
   }
 ]
