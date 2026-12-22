@@ -21,29 +21,29 @@
     "faq": [],
     "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/2bad337d-b63b-4da6-8d8e-905caf233835/Untitled_Design__12_.png?t=1797815008",
     "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
       "title": "El Arsenal convierte la renovación de Declan Rice en una activación de su socio Meta con dos productos",
+      "tokens": {
+        "in": 1456,
+        "out": 662
+      },
       "excerpt": "",
-      "body_html": "",
-      "meta_title": "",
-      "meta_description": "",
-      "cta_title": "",
       "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
       "image_alt": "",
-      "image_title": "",
+      "takeaways": [],
+      "meta_title": "",
       "paragraphs": [
         "El Arsenal aprovechó la renovación de contrato de Declan Rice para mostrar dos productos de su socio Meta. Rice grabó una nota de voz para los aficionados que se publicó primero en el canal de WhatsApp del club, unas tres horas antes de que el Arsenal publicara en sus otras cuentas sociales imágenes entre bastidores de cómo la grababa. El club también grabó una vista en primera persona de Rice escribiendo un mensaje para los aficionados durante la firma con las gafas Oakley Meta.",
         "El enfoque destaca porque un solo anuncio se convirtió en un escaparate de dos funciones distintas del socio. Publicar antes la nota de voz en WhatsApp muestra a los aficionados el valor de unirse al canal sin necesidad de una venta agresiva, mientras que el punto de vista de las gafas inteligentes da al momento de la firma un ángulo fresco e inmersivo que demuestra de forma natural lo que puede hacer el producto.",
         "Los clubes y las ligas pueden tomar prestada esta fórmula para renovaciones, fichajes o momentos de premios: da a los canales propios, como WhatsApp o las listas de difusión de Instagram, una breve ventana de exclusiva para aumentar el número de miembros y después reutiliza el making-of en plataformas más amplias. La tecnología del socio, como las cámaras wearable, puede integrarse en la propia ceremonia, convirtiendo una noticia administrativa rutinaria en inventario para patrocinadores que resulta útil en lugar de forzado."
       ],
-      "takeaways": [],
-      "faq": [],
-      "source_changed": "2026-12-22T00:27:29.540721+00:00",
-      "model": "claude-sonnet-5-5",
+      "image_title": "",
       "translated_at": "2026-12-22T01:28:49.168Z",
-      "tokens": {
-        "in": 1456,
-        "out": 662
-      }
+      "source_changed": "2026-12-22T00:27:29.540721+00:00",
+      "meta_description": ""
     }
   },
   {
