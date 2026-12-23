@@ -21,29 +21,29 @@
     "faq": [],
     "image_url": "https://imgproxy.divecdn.com/G0Ke62R6kkrjvKRuj98i2MbkxSAobKops4y1JvQHLXk/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9mYl9zZWN1cml0eV81LnBuZw==.webp",
     "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
       "title": "Meta permite a los anunciantes vincular a los visitantes recurrentes de una web con conversiones durante hasta 90 días",
+      "tokens": {
+        "in": 1423,
+        "out": 671
+      },
       "excerpt": "",
-      "body_html": "",
-      "meta_title": "",
-      "meta_description": "",
-      "cta_title": "",
       "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
       "image_alt": "",
-      "image_title": "",
+      "takeaways": [],
+      "meta_title": "",
       "paragraphs": [
         "Meta está lanzando un nuevo ajuste en Events Manager que ayuda a los anunciantes a vincular más eventos de respuesta a los anuncios con clientes concretos. Cuando está activado, puede reconocer a las personas que vuelven a una web en un plazo de 90 días, utilizando los datos de contacto que compartieron en una visita anterior, como el nombre, el email o el teléfono, siempre que esos datos sigan almacenados en la cookie del mismo navegador.",
         "La actualización llega después de la incorporación, el mes pasado, de la medición de conversiones en el dispositivo, y forma parte de un impulso más amplio de Meta para rastrear recorridos de compra más largos y desordenados, en los que alguien puede hacer clic en un anuncio, irse, buscar en otro sitio y volver más tarde. El objetivo es atribuir con mayor precisión a los anuncios de Meta el papel de punto de partida de esos recorridos.",
         "Para los clubes y las ligas que lanzan campañas de pago en Facebook e Instagram, esto es importante en entradas, abonos y merchandising, donde los aficionados suelen navegar varias veces antes de comprar. Un aficionado que compró una camiseta y más tarde consulta las páginas de abonos de temporada ahora puede vincularse con anuncios anteriores, lo que ofrece a los equipos una mejor atribución y audiencias de retargeting más ricas. Los equipos comerciales deberían buscar la opción en Events Manager y revisar los mensajes de consentimiento y privacidad antes de activarla."
       ],
-      "takeaways": [],
-      "faq": [],
-      "source_changed": "2026-12-23T13:37:56.762428+00:00",
-      "model": "claude-sonnet-5-5",
+      "image_title": "",
       "translated_at": "2026-12-23T15:52:27.769Z",
-      "tokens": {
-        "in": 1423,
-        "out": 671
-      }
+      "source_changed": "2026-12-23T13:37:56.762428+00:00",
+      "meta_description": ""
     }
   },
   {
@@ -68,29 +68,29 @@
     "faq": [],
     "image_url": "https://imgproxy.divecdn.com/P-nm8vg2GwaxXAHVn5VDHMssTGzr8Ix_Gw6mwjdbwH8/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9zbmFwY2hhdF9nYW1lcnM2LnBuZw==.webp",
     "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
       "title": "Un informe de Snapchat muestra que sus jugadores son sociales, en su mayoría Gen Z y abiertos a las marcas",
+      "tokens": {
+        "in": 1437,
+        "out": 675
+      },
       "excerpt": "",
-      "body_html": "",
-      "meta_title": "",
-      "meta_description": "",
-      "cta_title": "",
       "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
       "image_alt": "",
-      "image_title": "",
+      "takeaways": [],
+      "meta_title": "",
       "paragraphs": [
         "Snapchat ha publicado un informe, elaborado con GWI a partir de una encuesta a 856 usuarios diarios de redes sociales que juegan al menos una vez al mes, en el que perfila a su audiencia gamer. La Gen Z representa el 51% de los jugadores de Snapchat, el 86% juega más allá del móvil y el 41% afirma que una consola es su dispositivo principal. Además, gastan 1,3 veces más al mes en videojuegos que los jugadores que no usan Snapchat.",
         "Los datos sugieren que jugar en Snapchat es sobre todo una actividad social: los usuarios tienen 2,3 veces más probabilidades de jugar para conectar con otros y 1,8 veces más de jugar por la competición. También están más influidos por sus amigos a la hora de elegir juegos. Cabe destacar que el 51% dijo estar receptivo a los anuncios de videojuegos y que al 82% le gusta que las marcas participen en el mundo gaming, siempre que la colaboración esté bien hecha.",
         "Para los clubes y las ligas con equipos de esports, licencias oficiales de videojuegos o patrocinadores del sector gaming, Snapchat parece un lugar natural para llegar a aficionados jóvenes y competitivos. Los equipos podrían lanzar retos de amigo contra amigo, lentes de AR vinculadas a lanzamientos de juegos o activaciones de patrocinio con socios gaming, diseñadas para compartirse dentro de grupos de amigos cercanos en lugar de difundirse a todo el mundo."
       ],
-      "takeaways": [],
-      "faq": [],
-      "source_changed": "2026-12-23T13:38:03.038659+00:00",
-      "model": "claude-sonnet-5-5",
+      "image_title": "",
       "translated_at": "2026-12-23T15:52:33.710Z",
-      "tokens": {
-        "in": 1437,
-        "out": 675
-      }
+      "source_changed": "2026-12-23T13:38:03.038659+00:00",
+      "meta_description": ""
     }
   },
   {
