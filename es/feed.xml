@@ -6,7 +6,17 @@
     <atom:link href="https://sportscontentplaybook.com/es/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Ideas, tendencias y análisis de contenido deportivo en redes sociales.</description>
     <language>es</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Ideas de Reels deportivos: graba la reacción, no la jugada</title>
+      <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-film-the-reaction-not-the-play.html</link>
+      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/sports-reels-ideas-film-the-reaction-not-the-play.html</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 GMT</pubDate>
+      <dc:creator>Martí Ruiz</dc:creator>
+      <description>En el partido Patriots-Chiefs, el Reel más visto no fue el touchdown de la victoria, sino un aficionado en la grada. Así puedes planificar contenido de reacciones para tus propios partidos.</description>
+      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-film-the-reaction-not-the-play.jpg" length="55255" type="image/jpeg"/>
+      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-film-the-reaction-not-the-play.jpg" medium="image" type="image/jpeg"/>
+    </item>
     <item>
       <title>Ideas de Reels deportivos: monta un set navideño y graba seis piezas</title>
       <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-one-christmas-set-six-reels.html</link>
@@ -296,16 +306,6 @@
       <description>El Reel más visto de la federación española esta semana no fue el del equipo absoluto ni el del sorteo. Fue el de la sub-17. Así puede cualquier club convertir una semana tranquila en un escaparate de su cantera.</description>
       <enclosure url="https://sportscontentplaybook.com/assets/blog/football-social-media-content-ideas-academy-no-match-weeks.jpg" length="180500" type="image/jpeg"/>
       <media:content url="https://sportscontentplaybook.com/assets/blog/football-social-media-content-ideas-academy-no-match-weeks.jpg" medium="image" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Ideas de redes sociales para equipos deportivos: convierte una noche de partido en un mundo al que los aficionados quieran entrar</title>
-      <link>https://sportscontentplaybook.com/es/blog/social-media-ideas-for-sports-teams-themed-night-world.html</link>
-      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/social-media-ideas-for-sports-teams-themed-night-world.html</guid>
-      <pubDate>Fri, 20 Nov 2026 08:00:00 GMT</pubDate>
-      <dc:creator>Martí Ruiz</dc:creator>
-      <description>Un teaser sin balón alcanzó 10,9 millones de visualizaciones. Te contamos por qué funciona una noche temática y cómo puede montar una tu club con un partner.</description>
-      <enclosure url="https://sportscontentplaybook.com/assets/blog/social-media-ideas-for-sports-teams-themed-night-world.jpg" length="348778" type="image/jpeg"/>
-      <media:content url="https://sportscontentplaybook.com/assets/blog/social-media-ideas-for-sports-teams-themed-night-world.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
