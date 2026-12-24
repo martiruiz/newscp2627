@@ -6,7 +6,17 @@
     <atom:link href="https://sportscontentplaybook.com/es/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Ideas, tendencias y análisis de contenido deportivo en redes sociales.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Ideas de Reels deportivos: convierte tu temporada en doce clips que los fans compartan</title>
+      <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-year-end-recap-twelve-clips.html</link>
+      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/sports-reels-ideas-year-end-recap-twelve-clips.html</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+      <dc:creator>Martí Ruiz</dc:creator>
+      <description>Un circuito de pádel sin partidos publicó el Reel más visto de su semana con una frase y doce clips. Así puede copiar tu club el patrón antes de que se cierre la ventana de Recap de TikTok.</description>
+      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-year-end-recap-twelve-clips.jpg" length="61868" type="image/jpeg"/>
+      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-year-end-recap-twelve-clips.jpg" medium="image" type="image/jpeg"/>
+    </item>
     <item>
       <title>Ideas de Reels deportivos: graba la reacción, no la jugada</title>
       <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-film-the-reaction-not-the-play.html</link>
@@ -296,16 +306,6 @@
       <description>La victoria de Inglaterra por 2-3 en Madrid alcanzó un pico de 7,5 millones de espectadores en TV, pero el Reel más visto llegó a 17,8 millones de reproducciones. El patrón: un partido, diez Reels, un protagonista en cada uno.</description>
       <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-one-match-ten-reels-week.jpg" length="127090" type="image/jpeg"/>
       <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-one-match-ten-reels-week.jpg" medium="image" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Ideas de contenido de redes sociales de fútbol: aprovecha la semana tranquila para presentar tu cantera</title>
-      <link>https://sportscontentplaybook.com/es/blog/football-social-media-content-ideas-academy-no-match-weeks.html</link>
-      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/football-social-media-content-ideas-academy-no-match-weeks.html</guid>
-      <pubDate>Sat, 21 Nov 2026 08:00:00 GMT</pubDate>
-      <dc:creator>Martí Ruiz</dc:creator>
-      <description>El Reel más visto de la federación española esta semana no fue el del equipo absoluto ni el del sorteo. Fue el de la sub-17. Así puede cualquier club convertir una semana tranquila en un escaparate de su cantera.</description>
-      <enclosure url="https://sportscontentplaybook.com/assets/blog/football-social-media-content-ideas-academy-no-match-weeks.jpg" length="180500" type="image/jpeg"/>
-      <media:content url="https://sportscontentplaybook.com/assets/blog/football-social-media-content-ideas-academy-no-match-weeks.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
