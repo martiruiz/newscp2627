@@ -21,29 +21,29 @@
     "faq": [],
     "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/61b182fe-ab41-46a1-8d11-7951be409f32/Untitled_Design__18_.png?t=1798086191",
     "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
       "title": "El contenido de votación del All-Star de la NBA rinde más, pero la mitad de la liga no tiene patrocinador",
+      "tokens": {
+        "in": 1497,
+        "out": 748
+      },
       "excerpt": "",
-      "body_html": "",
-      "meta_title": "",
-      "meta_description": "",
-      "cta_title": "",
       "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
       "image_alt": "",
-      "image_title": "",
+      "takeaways": [],
+      "meta_title": "",
       "paragraphs": [
         "Un análisis de SponCon Sports y Mondo Metrics de 9.458 publicaciones de equipos de la NBA entre el 15 y el 21 de diciembre reveló que los 30 equipos promocionaron contenido de votación para el All-Star. Las 631 publicaciones de votación lograron 3,2 M de interacciones y 36,1 M de visualizaciones de vídeo, con un engagement medio un 64 % superior al del resto del contenido. Sin embargo, solo 15 equipos tienen un patrocinador para la votación, y apenas el 33 % de las publicaciones de votación de toda la liga incluía una marca.",
         "En Instagram, las publicaciones de votación patrocinadas lograron una media de 17,2 K interacciones, frente a las 6,8 K del resto del contenido patrocinado. Las publicaciones de votación de Modelo con los Mavericks alcanzaron de media aproximadamente 14 veces más que su otro contenido patrocinado de esa semana. Incluso los equipos con socio dejaron valor sin aprovechar: los Spurs solo incluyeron marca en 12 de 60 publicaciones de votación, y varios logotipos de patrocinadores de los Pistons y los Jazz eran difíciles de leer.",
         "Para los clubes, la lección es plantear los momentos recurrentes de participación de los aficionados como alianzas integradas: una campaña con nombre propio y una URL personalizada, un lockup coherente aplicado a los highlights, códigos QR en el pabellón, recordatorios por SMS, contenido de creadores y sorteos que generen leads. Algunos ejemplos son el livestream Dub the Vote de los Warriors, alimentado con mensajes de texto, y el juego interactivo de papeleta de los Pacers con temática de Backyard Sports."
       ],
-      "takeaways": [],
-      "faq": [],
-      "source_changed": "2026-12-24T22:47:54.973688+00:00",
-      "model": "claude-sonnet-5-5",
+      "image_title": "",
       "translated_at": "2026-12-24T23:29:03.683Z",
-      "tokens": {
-        "in": 1497,
-        "out": 748
-      }
+      "source_changed": "2026-12-24T22:47:54.973688+00:00",
+      "meta_description": ""
     }
   },
   {
