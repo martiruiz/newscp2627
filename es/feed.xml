@@ -6,7 +6,17 @@
     <atom:link href="https://sportscontentplaybook.com/es/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Ideas, tendencias y análisis de contenido deportivo en redes sociales.</description>
     <language>es</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Ideas de redes sociales para equipos deportivos: vende tu camiseta en 1.000 piezas</title>
+      <link>https://sportscontentplaybook.com/es/blog/social-media-ideas-for-sports-teams-sell-shirt-1000-sponsors.html</link>
+      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/social-media-ideas-for-sports-teams-sell-shirt-1000-sponsors.html</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
+      <dc:creator>Martí Ruiz</dc:creator>
+      <description>El Deportivo Municipal dividió su camiseta en 1.000 espacios a 200 soles y los vendió todos en tres meses. Este es el patrón que cualquier club puede copiar.</description>
+      <enclosure url="https://sportscontentplaybook.com/assets/blog/social-media-ideas-for-sports-teams-sell-shirt-1000-sponsors.jpg" length="65395" type="image/jpeg"/>
+      <media:content url="https://sportscontentplaybook.com/assets/blog/social-media-ideas-for-sports-teams-sell-shirt-1000-sponsors.jpg" medium="image" type="image/jpeg"/>
+    </item>
     <item>
       <title>Ideas de Reels deportivos: convierte tu temporada en doce clips que los fans compartan</title>
       <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-year-end-recap-twelve-clips.html</link>
@@ -296,16 +306,6 @@
       <description>Un saludo antes del pitido inicial superó por tres a uno a un gol de remontada. La F1 hizo lo mismo en Las Vegas. Este es el patrón y cómo cualquier equipo puede copiarlo.</description>
       <enclosure url="https://sportscontentplaybook.com/assets/blog/social-media-ideas-for-sports-teams-guests-around-the-game.jpg" length="198053" type="image/jpeg"/>
       <media:content url="https://sportscontentplaybook.com/assets/blog/social-media-ideas-for-sports-teams-guests-around-the-game.jpg" medium="image" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Ideas de Reels deportivos: un partido, diez Reels, un protagonista en cada uno</title>
-      <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-one-match-ten-reels-week.html</link>
-      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/sports-reels-ideas-one-match-ten-reels-week.html</guid>
-      <pubDate>Sun, 22 Nov 2026 08:00:00 GMT</pubDate>
-      <dc:creator>Martí Ruiz</dc:creator>
-      <description>La victoria de Inglaterra por 2-3 en Madrid alcanzó un pico de 7,5 millones de espectadores en TV, pero el Reel más visto llegó a 17,8 millones de reproducciones. El patrón: un partido, diez Reels, un protagonista en cada uno.</description>
-      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-one-match-ten-reels-week.jpg" length="127090" type="image/jpeg"/>
-      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-one-match-ten-reels-week.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
