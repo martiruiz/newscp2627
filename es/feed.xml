@@ -6,7 +6,17 @@
     <atom:link href="https://sportscontentplaybook.com/es/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Ideas, tendencias y análisis de contenido deportivo en redes sociales.</description>
     <language>es</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Ideas de Reels deportivos: cuenta a tus fans lo que están viendo, con texto</title>
+      <link>https://sportscontentplaybook.com/es/blog/sports-reels-ideas-name-the-historic-moment-in-text.html</link>
+      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/sports-reels-ideas-name-the-historic-moment-in-text.html</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 GMT</pubDate>
+      <dc:creator>Martí Ruiz</dc:creator>
+      <description>Un momento de la NBA, tres Reels, una gran diferencia: la versión con texto claro logró unas ocho veces las visualizaciones habituales. Así puedes copiar el patrón.</description>
+      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-name-the-historic-moment-in-text.jpg" length="59694" type="image/jpeg"/>
+      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-name-the-historic-moment-in-text.jpg" medium="image" type="image/jpeg"/>
+    </item>
     <item>
       <title>Ideas de redes sociales para equipos deportivos: vende tu camiseta en 1.000 piezas</title>
       <link>https://sportscontentplaybook.com/es/blog/social-media-ideas-for-sports-teams-sell-shirt-1000-sponsors.html</link>
@@ -296,16 +306,6 @@
       <description>Tres perfiles del análisis diario crecieron con Reels sobre sentimiento, no sobre acción: una ciudad de luto, una grada cantando y una victoria en silencio. Así puedes replicarlo.</description>
       <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-post-what-your-city-feels.jpg" length="63929" type="image/jpeg"/>
       <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-post-what-your-city-feels.jpg" medium="image" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Ideas de redes sociales para equipos deportivos: graba a los invitados, no solo el partido</title>
-      <link>https://sportscontentplaybook.com/es/blog/social-media-ideas-for-sports-teams-guests-around-the-game.html</link>
-      <guid isPermaLink="true">https://sportscontentplaybook.com/es/blog/social-media-ideas-for-sports-teams-guests-around-the-game.html</guid>
-      <pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
-      <dc:creator>Martí Ruiz</dc:creator>
-      <description>Un saludo antes del pitido inicial superó por tres a uno a un gol de remontada. La F1 hizo lo mismo en Las Vegas. Este es el patrón y cómo cualquier equipo puede copiarlo.</description>
-      <enclosure url="https://sportscontentplaybook.com/assets/blog/social-media-ideas-for-sports-teams-guests-around-the-game.jpg" length="198053" type="image/jpeg"/>
-      <media:content url="https://sportscontentplaybook.com/assets/blog/social-media-ideas-for-sports-teams-guests-around-the-game.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
