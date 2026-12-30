@@ -21,29 +21,29 @@
     "faq": [],
     "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/cf316dd7-66dc-4549-b4f9-5eb58c22ccfd/Untitled_Design__21_.png?t=1798395480",
     "es": {
+      "faq": [],
+      "model": "claude-sonnet-5-5",
       "title": "Cinco campañas de contenido patrocinado deportivo destacadas de 2026 y lo que pueden aprender los equipos",
+      "tokens": {
+        "in": 1543,
+        "out": 761
+      },
       "excerpt": "",
-      "body_html": "",
-      "meta_title": "",
-      "meta_description": "",
-      "cta_title": "",
       "cta_text": "",
+      "body_html": "",
+      "cta_title": "",
       "image_alt": "",
-      "image_title": "",
+      "takeaways": [],
+      "meta_title": "",
       "paragraphs": [
         "Sponcon Sports cerró el año con un ranking de las cinco campañas de contenido patrocinado más sólidas de 2026. La serie de YouTube de NASCAR On The Gas with Ryan Blaney, presentada por BODYARMOR, se llevó el primer puesto con unos 3,7 M de visualizaciones en cuatro episodios. Le siguieron el trabajo de Kevin Durant 'New Face of Legs' para CeraVe, la Zillow Draft House de los LA Rams, los StudBudz tiñéndose el pelo del azul de AT&T para el All-Star de la WNBA, y la competición de creadores en el jardín de Bryson DeChambeau con Golf Clash de EA.",
         "Los ejemplos comparten un patrón claro: la marca está integrada en el formato en lugar de añadirse por encima. La No-Spill Zone de BODYARMOR alimentó una clasificación que duró toda la temporada, CeraVe convirtió una broma de los aficionados de largo recorrido en un aumento de las ventas del 43 %, y Golf Clash añadió a su juego el campo del jardín de Bryson. Los Rams llevaron un único tema, Welcome to the Neighborhood, a los gráficos, las ruedas de prensa, la web del equipo, el email y la app del club.",
         "Para clubes y ligas, la conclusión es que cuatro de las cinco campañas giraron en torno a deportistas. Piensa en series patrocinadas recurrentes con un hook competitivo, en colaboraciones que nacen de las conversaciones que los aficionados ya tienen sobre un jugador, y en una única idea creativa que unifique todos los materiales del draft o del evento. Los patrocinadores de eventos también deberían fijarse en deportistas y creadores que ya atraen a su propia audiencia en torno al evento."
       ],
-      "takeaways": [],
-      "faq": [],
-      "source_changed": "2026-12-30T14:09:23.238257+00:00",
-      "model": "claude-sonnet-5-5",
+      "image_title": "",
       "translated_at": "2026-12-30T16:10:08.442Z",
-      "tokens": {
-        "in": 1543,
-        "out": 761
-      }
+      "source_changed": "2026-12-30T14:09:23.238257+00:00",
+      "meta_description": ""
     }
   },
   {
