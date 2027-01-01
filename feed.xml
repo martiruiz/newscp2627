@@ -6,7 +6,17 @@
     <atom:link href="https://sportscontentplaybook.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Sports social media content ideas, trends and analysis.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Sports Reels ideas: announce a new sponsor without making it look like an ad</title>
+      <link>https://sportscontentplaybook.com/blog/sports-reels-ideas-announce-new-sponsor-lift.html</link>
+      <guid isPermaLink="true">https://sportscontentplaybook.com/blog/sports-reels-ideas-announce-new-sponsor-lift.html</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 GMT</pubDate>
+      <dc:creator>Martí Ruiz</dc:creator>
+      <description>A cyclocross team announced its new title sponsor with a lift and the year 2027. It became the most liked post of its week. Here is the structure and ten ideas you can copy.</description>
+      <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-announce-new-sponsor-lift.jpg" length="67295" type="image/jpeg"/>
+      <media:content url="https://sportscontentplaybook.com/assets/blog/sports-reels-ideas-announce-new-sponsor-lift.jpg" medium="image" type="image/jpeg"/>
+    </item>
     <item>
       <title>Sports Reels ideas: tie a joke to a date your fans already know</title>
       <link>https://sportscontentplaybook.com/blog/sports-reels-ideas-date-joke-atletico-innocents-day-calendar.html</link>
@@ -296,16 +306,6 @@
       <description>YouTube has expanded Watch With to creators who go live from their phones. The original channel keeps the views, watch time and concurrent viewers. Here is how clubs can use it.</description>
       <enclosure url="https://sportscontentplaybook.com/assets/blog/sports-social-media-strategy-youtube-watch-with-live-reactions.jpg" length="135436" type="image/jpeg"/>
       <media:content url="https://sportscontentplaybook.com/assets/blog/sports-social-media-strategy-youtube-watch-with-live-reactions.jpg" medium="image" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Social media ideas for sports teams: write the rivalry copy before the derby</title>
-      <link>https://sportscontentplaybook.com/blog/social-media-ideas-for-sports-teams-rivalry-copy.html</link>
-      <guid isPermaLink="true">https://sportscontentplaybook.com/blog/social-media-ideas-for-sports-teams-rivalry-copy.html</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 GMT</pubDate>
-      <dc:creator>Martí Ruiz</dc:creator>
-      <description>A three-word line got 69,100 likes after a US college rivalry win. Here is how any club can prepare witty rivalry copy before the match, without crossing the line.</description>
-      <enclosure url="https://sportscontentplaybook.com/assets/blog/social-media-ideas-for-sports-teams-rivalry-copy.jpg" length="235575" type="image/jpeg"/>
-      <media:content url="https://sportscontentplaybook.com/assets/blog/social-media-ideas-for-sports-teams-rivalry-copy.jpg" medium="image" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
